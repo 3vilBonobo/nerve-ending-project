@@ -34,6 +34,7 @@ export const CASE_EVENTS = [
 ] as const;
 export type CaseEvent = (typeof CASE_EVENTS)[number];
 export type ScenarioScope = "C" | "D" | "E" | "F" | "G" | "severance" | "continuation";
+export type ReadOnlyOffer = 'closure-comparison' | 'notification-comparison';
 export interface ScenarioState {
     version: "1.0";
     observations?: import("../investigation/observations").SourceObservation[];
@@ -45,6 +46,8 @@ export interface ScenarioState {
         objective: string;
         level: number;
     };
+    /** A bounded invitation to retrieve public sources; never a procedure or final choice. */
+    pendingReadOnlyOffer?: ReadOnlyOffer;
     events: CaseEvent[];
     liveService006Observed: boolean;
     historicClosureObserved: boolean;

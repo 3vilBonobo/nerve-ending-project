@@ -4,12 +4,13 @@ import { classify } from './basic/fallback';
 import { DIALOGUE_IDS } from './conversation/dialogue-catalog';
 import { FRESH_INTENTS } from './conversation/fresh-topics';
 import { MOTHER_INTENTS } from './conversation/mother-routing';
+import { PLAIN_INTENTS } from './plain-language/author-pack';
 export { BrowserAIInterpreter } from './local-model/browser-ai';
 export function validateInterpretation(value: unknown, provider: Interpretation['provider']): Interpretation | undefined {
     if (!value || typeof value !== 'object')
         return undefined;
     const candidate = value as Record<string, unknown>;
-    if ((!INTENTS.includes(candidate['intent'] as typeof INTENTS[number]) && !DIALOGUE_IDS.has(String(candidate['intent'])) && !FRESH_INTENTS.has(String(candidate['intent'])) && !MOTHER_INTENTS.has(String(candidate['intent'])) && !/^q_case_[a-z_]+$/.test(String(candidate['intent']))) || typeof candidate['needsClarification'] !== 'boolean')
+    if ((!INTENTS.includes(candidate['intent'] as typeof INTENTS[number]) && !DIALOGUE_IDS.has(String(candidate['intent'])) && !FRESH_INTENTS.has(String(candidate['intent'])) && !MOTHER_INTENTS.has(String(candidate['intent'])) && !PLAIN_INTENTS.has(String(candidate['intent'])) && !/^q_case_[a-z_]+$/.test(String(candidate['intent']))) || typeof candidate['needsClarification'] !== 'boolean')
         return undefined;
     if (candidate['entityId'] !== undefined && !/^service-00[1-8]$/.test(String(candidate['entityId'])))
         return undefined;
@@ -27,7 +28,7 @@ export function validateInterpretation(value: unknown, provider: Interpretation[
         fileId: candidate['fileId'] as string | undefined,
         searchTerm: typeof candidate['searchTerm'] === 'string' ? candidate['searchTerm'].slice(0, 150) : undefined,
         ...(['identity', 'headquarters', 'server', 'local-save', 'biological', 'live-monitor', 'kell'].includes(String(candidate['subject'])) ? { subject: candidate['subject'] as Interpretation['subject'] } : {}),
-        ...(Array.isArray(candidate['choices']) ? { choices: candidate['choices'].filter(c => c && (INTENTS.includes(c.intent) || DIALOGUE_IDS.has(c.intent) || FRESH_INTENTS.has(c.intent) || MOTHER_INTENTS.has(c.intent)) && typeof c.label === 'string').slice(0, 2).map(c => ({ intent: c.intent, label: c.label.slice(0, 150) })) } : {}),
+        ...(Array.isArray(candidate['choices']) ? { choices: candidate['choices'].filter(c => c && (INTENTS.includes(c.intent) || DIALOGUE_IDS.has(c.intent) || FRESH_INTENTS.has(c.intent) || MOTHER_INTENTS.has(c.intent) || PLAIN_INTENTS.has(c.intent)) && typeof c.label === 'string').slice(0, 2).map(c => ({ intent: c.intent, label: c.label.slice(0, 150) })) } : {}),
         ...(typeof candidate['clarification'] === 'string' ? { clarification: candidate['clarification'].slice(0, 180) } : {}),
         ...(typeof candidate['confidence'] === 'number' && Number.isFinite(candidate['confidence']) && candidate['confidence'] >= 0 && candidate['confidence'] <= 1 ? { confidence: candidate['confidence'] } : {}),
     };

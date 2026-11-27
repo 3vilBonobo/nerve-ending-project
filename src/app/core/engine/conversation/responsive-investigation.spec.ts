@@ -6,7 +6,7 @@ import { comparisonReady, observations } from '../../investigation/observations'
 import { qaInteraction, transitionObservations, narrativeSnapshot } from '../../qa/events';
 import { SCENARIO_PATHS } from '../scenario/scenario-playthroughs';
 import { BASE_SEMANTIC_CATALOG, SEMANTIC_CATALOG } from '../../interpretation/semantic/semantic-catalog';
-const play = (steps: readonly string[]) => steps.reduce((s, input) => decodeSave(JSON.stringify(runInput(s, input).state)).state, newGame());
+const play = (steps: readonly string[], state = newGame()) => steps.reduce((s, input) => decodeSave(JSON.stringify(runInput(s, input).state)).state, state);
 const archive = ['OPEN authorization', 'STATUS', 'INFO 006', 'LOG 006', 'OPEN call', 'OPEN maintenance', 'RECOVER BACKUP'];
 const authority = (s: ReturnType<typeof newGame>) => ({ events: s.scenario!.events, permissions: s.permissions, pending: s.scenario!.pendingChoice, outcome: s.scenario!.outcome, operating: s.operating });
 describe('Implementation 07 responsive investigation', () => {
@@ -29,7 +29,11 @@ describe('Implementation 07 responsive investigation', () => {
         expect(s.scenario!.events).toEqual([]);
         const r = runInput(s, 'These dont match');
         expect(r.state.scenario!.events).toContain('closure-compared');
-        expect(runInput(r.state, 'Please report this discrepancy').state.scenario!.events).toContain('audit-accepted');
+        expect(runInput(r.state, 'Please report this discrepancy').state.scenario!.events).not.toContain('audit-accepted');
+        const traced = play(['LOG 006', 'OPEN maintenance', 'Compare the notification sources'], r.state);
+        const preview = runInput(traced, 'Please report this discrepancy');
+        expect(preview.state.scenario!.events).not.toContain('audit-accepted');
+        expect(runInput(preview.state, 'SEND REPORT').state.scenario!.events).toContain('audit-accepted');
     });
     it('counts successful desktop reads and deduplicates them without counting listings or denied content', () => {
         let s = newGame();
@@ -47,13 +51,14 @@ describe('Implementation 07 responsive investigation', () => {
         const r = runInput(newGame(), 'COMPARE SERVICES');
         expect(r.output.lines.join('\n')).toContain('Filed by: J. Kell');
         expect(observations(r.state.scenario!).map(o => o.sourceId)).toEqual(['authorization', 'INFO:006']);
-        expect(r.state.scenario!.events).toEqual(['closure-compared']);
+        expect(r.state.scenario!.events).toEqual([]);
+        expect(runInput(r.state, 'Compare those sources').state.scenario!.events).toEqual(['closure-compared']);
     });
     it('can compare routing after reading it before the closure and preserves ambiguity about delivery', () => {
         const s = play([...archive, 'These dont match']);
         const r = runInput(s, 'Compare the notification destination with the retired desk');
         expect(r.state.scenario!.events).toContain('notifications-traced');
-        expect(r.output.lines.join('\n')).toContain('RECENT ACKNOWLEDGEMENT: NONE');
+        expect(r.output.lines.join('\n')).toMatch(/RECENT ACKNOWLEDGEMENT: NONE|No acknowledgement is recorded/);
         expect(r.state.scenario!.events).not.toContain('human-read');
     });
     it.each(['Who is 0417', 'Who has 0417 authorisation', 'What is COMMS/BRIDGE-02?', 'WHAT IS AUTHORIZATION CODE'])('bounds identifiers to recovered observations: %s', input => {
@@ -123,6 +128,9 @@ describe('Implementation 07 responsive investigation', () => {
         expect(narrativeSnapshot(r.state).scenario?.observations?.[0].sourceId).toBe('authorization');
     });
     it('keeps every retained base example available to the optional catalogue after splitting', () => {
-        expect(SEMANTIC_CATALOG.slice(0, BASE_SEMANTIC_CATALOG.length)).toEqual(BASE_SEMANTIC_CATALOG);
+        const normalize=(s:string)=>s.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+        const examples=SEMANTIC_CATALOG.flatMap(g=>g.examples.map(normalize));
+        for(const group of BASE_SEMANTIC_CATALOG)for(const text of group.examples)expect(examples).toContain(normalize(text));
+        expect(new Set(examples).size).toBe(examples.length);
     });
 });

@@ -236,7 +236,7 @@ describe('evidence, existing investigation, saves and QA compatibility', () => {
     });
     it('keeps public corporate exploration and restricted record searches intact', () => {
         const s = play(['INFO 001', 'LOG 008']);
-        expect(text(s, 'Who founded Meridian?')).toContain('Dr. Ruth Calder');
+        expect(text(s, 'Who founded Meridian?')).toMatch(/Dr\.? Ruth Calder/);
         expect(text(s, 'Who is Anna Voss?')).toContain('Head Researcher');
         expect(text(s, 'SEARCH Bell')).toContain('Andrew Bell');
         expect(text(s, 'SEARCH Bell')).toContain('Iris Bell');

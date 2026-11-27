@@ -39,7 +39,8 @@ export const LEGACY_FRESH_BRIDGE: Readonly<Record<string, FreshTopic | 'restart'
     q_source: 'sources', q_repeat: 'repeat', q_products: 'products', q_funding: 'funding', q_want_player: 'visit', q_personhood: 'identity', q_greeting: 'greeting', q_thanks: 'thanks', q_joke: 'humor', q_functions: 'capabilities', q_answer_changed: 'correction',
     q_designation: 'identity', q_builder: 'identity', q_limits: 'access', q_trust: 'reliability', q_lie: 'reliability', q_mistakes: 'errors', q_editing: 'access', q_unreadable: 'reliability', q_authorship: 'sources', q_staff_timestamp: 'dates', q_goodnight: 'farewell', q_goodbye: 'farewell', q_sorry: 'social', q_plain: 'clarify', q_uncertainty: 'uncertainty', q_next: 'help', q_restart_meaning: 'restart',
 };
-export const freshText = (s: string): string => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+import { normalizeWords } from '../normalization';
+export const freshText = normalizeWords;
 export function freshTopic(input: string, context: QueryContext = {}): FreshTopic | undefined {
     const t = freshText(input);
     const exact = FRESH_TOPICS.find(row => row[1].some(example => freshText(example) === t));

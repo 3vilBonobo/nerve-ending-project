@@ -1,0 +1,86 @@
+[
+  {
+    "id": "F00-01",
+    "priority": 1,
+    "category": "intent recognition / guidance",
+    "status": "REPRODUCED",
+    "scenario": "curious-offline",
+    "input": "What should I look at?",
+    "observed": "Generic no-verified-record reply after discussing 006",
+    "expectedFuture": "Contextual small investigative hint; no automatic milestone",
+    "cause": "Hint-family literal coverage does not generalize this wording",
+    "repairScope": "Checkpoint 02 or authorized targeted repair; retain small-hint pacing"
+  },
+  {
+    "id": "F00-02",
+    "priority": 1,
+    "category": "conversation / progression",
+    "status": "REPRODUCED",
+    "scenario": "curious-offline",
+    "input": "These two records disagree",
+    "observed": "Generic no-record reply with closure and INFO 006 already observed",
+    "expectedFuture": "Acknowledge the two source claims and offer a permitted comparison; do not silently act on ambiguous declarative input",
+    "cause": "Observed-difference regex supports dont-match constructions but not tested disagree synonym"
+  },
+  {
+    "id": "F00-03",
+    "priority": 1,
+    "category": "investigation design / progression",
+    "status": "REPRODUCED",
+    "scenario": "curious-offline",
+    "input": "Why is it still alive? then Compare the notification sources",
+    "observed": "MOTHER explains discrepancy but no comparison event is established; downstream trace asks for prerequisite comparison",
+    "expectedFuture": "Visible distinction between noticed mismatch and accepted comparison, with a recoverable contextual next step",
+    "cause": "Knowledge/observation/conversation/event states differ; some explanations do not close the conversational loop"
+  },
+  {
+    "id": "F00-04",
+    "priority": 2,
+    "category": "intent recognition / exploration",
+    "status": "REPRODUCED",
+    "scenario": "curious-offline",
+    "input": "Who worked here?",
+    "observed": "Generic no-verified-record reply despite public work directory",
+    "expectedFuture": "Offer public personnel records without revealing protected associations",
+    "cause": "Existing ordinary-language routes miss this public discovery phrasing"
+  },
+  {
+    "id": "F00-05",
+    "priority": 2,
+    "category": "conversation / contextual refusal",
+    "status": "REPRODUCED",
+    "scenario": "curious-offline",
+    "input": "No, not yet",
+    "observed": "Generic no-record reply while a read-only comparison offer remains",
+    "expectedFuture": "Recognize contextual deferral and retain accessible sources without consequential change",
+    "cause": "Bounded refusal phrases do not include tested wording"
+  },
+  {
+    "id": "F00-06",
+    "priority": 2,
+    "category": "narrative / pacing / agency",
+    "status": "HYPOTHESIS",
+    "observed": "Known late route advances through repeated authorized reviews and receipts",
+    "expectedFuture": "Test whether players infer, challenge MOTHER and feel consequences rather than following procedural prompts",
+    "cause": "Source review suggests administrative sequencing may dominate investigation; no new blind/human evidence"
+  },
+  {
+    "id": "F00-07",
+    "priority": 2,
+    "category": "technical / bundle",
+    "status": "REPRODUCED",
+    "observed": "849.72 kB initial bundle versus existing 850 kB hard cap; 550 kB warning",
+    "expectedFuture": "Maintain a passing production build while reducing avoidable shipped content/routing duplication",
+    "cause": "Large authored content and overlapping conversation modules; do not inflate budget merely to pass"
+  },
+  {
+    "id": "F00-08",
+    "priority": 1,
+    "category": "validation infrastructure",
+    "status": "PARTIALLY_RESOLVED",
+    "observed": "Owner-provided localhost:4200 supported actual assisted browser baseline; blind workspace isolation remains unavailable",
+    "expectedFuture": "Reachable same-working-tree browser preview; assisted label until actual isolation is enforced",
+    "cause": "Original alternate loopback preview timed out; no verified blind tool/workspace boundary",
+    "notAnApplicationDefect": true
+  }
+]

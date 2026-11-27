@@ -8,6 +8,7 @@ import { corporateInterpretation } from '../basic/corporate-questions';
 import { serviceInterpretation } from '../basic/service-questions';
 import { freshInterpretation, FRESH_INTENTS, LEGACY_FRESH_BRIDGE } from '../conversation/fresh-topics';
 import { MOTHER_INTENTS, canonicalMotherIntent } from '../conversation/mother-routing';
+import { PLAIN_INTENTS } from '../plain-language/author-pack';
 export interface RankedIntent {
     intent: QueryIntent;
     score: number;
@@ -38,12 +39,12 @@ export function selectMeaning(input: string, context: QueryContext, ranked: read
     // retrieval their authored replacements compete directly; generic parents must not drown
     // out narrower current topics. Existing exact rules and public facts still run first.
     const narrowPublicBridges = new Set(['q_personhood', 'q_functions', 'q_designation', 'q_source', 'q_repeat', 'q_plain', 'q_mistakes', 'q_funding', 'q_trust', 'q_lie']);
-    const eligible = context.scenarioVersion === '1.0' ? [...ranked.filter(item => MOTHER_INTENTS.has(item.intent) || FRESH_INTENTS.has(item.intent) || narrowPublicBridges.has(item.intent) || item.intent === 'ask_service_status' || item.intent === 'unknown').reduce((groups, item) => {
+    const eligible = context.scenarioVersion === '1.0' ? [...ranked.filter(item => MOTHER_INTENTS.has(item.intent) || PLAIN_INTENTS.has(item.intent) || FRESH_INTENTS.has(item.intent) || narrowPublicBridges.has(item.intent) || item.intent === 'ask_service_status' || item.intent === 'unknown').reduce((groups, item) => {
             const intent = canonicalMotherIntent(item.intent) ?? item.intent;
             if (!groups.has(intent) || groups.get(intent)!.score < item.score)
                 groups.set(intent, { ...item, intent });
             return groups;
-        }, new Map<QueryIntent, RankedIntent>()).values()].sort((a, b) => b.score - a.score) : ranked.filter(item => !item.intent.startsWith('q_fresh_') && !MOTHER_INTENTS.has(item.intent));
+        }, new Map<QueryIntent, RankedIntent>()).values()].sort((a, b) => b.score - a.score) : ranked.filter(item => !item.intent.startsWith('q_fresh_') && !MOTHER_INTENTS.has(item.intent) && !item.intent.startsWith('q_plain_'));
     const first = eligible[0];
     const second = eligible[1];
     if (!first || !Number.isFinite(first.score) || first.intent === 'unknown' || first.score < .35)

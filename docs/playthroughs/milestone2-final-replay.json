@@ -1,0 +1,683 @@
+{
+  "provenance": "Engine reconstruction of exact actually played final assisted browser inputs; not a raw browser export.",
+  "turns": [
+    {
+      "input": "DIR /OPERATIONS",
+      "lines": [
+        "FOLDER: /OPERATIONS",
+        " 2003-11-06 02:13  Unanswered call",
+        " 2001-09-19 08:10  Last shift",
+        " 2003-11-06 02:10  Service 006",
+        " 2003-11-02 03:14  Restart log",
+        " 2003-11-04  Equipment QA report",
+        " 2001-09-11 16:20  After-hours desk guide",
+        " 2001-09-19 08:25  Evelyn Lin — unfinished handover"
+      ],
+      "links": [
+        {
+          "fileId": "call",
+          "label": "/OPERATIONS/CALL_QUEUE.LOG"
+        },
+        {
+          "fileId": "maintenance",
+          "label": "/OPERATIONS/SHIFT_HANDOVER.TXT"
+        },
+        {
+          "fileId": "register",
+          "label": "/OPERATIONS/SERVICE_REGISTER.DAT"
+        },
+        {
+          "fileId": "status-log",
+          "label": "/OPERATIONS/STATUS_LOG_2003.TXT"
+        },
+        {
+          "fileId": "equipment-qa",
+          "label": "/OPERATIONS/LOWELL_QA_2003.TXT"
+        },
+        {
+          "fileId": "night-desk-guide",
+          "label": "/OPERATIONS/AFTER_HOURS_DESK.TXT"
+        },
+        {
+          "fileId": "lin-handover",
+          "label": "/OPERATIONS/LIN_HANDOVER_QUERY.TXT"
+        }
+      ],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "OPEN Last shift",
+      "lines": [
+        "OPENED: Last shift",
+        "Saved: 2001-09-19 08:10"
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "Where did the notices go after the desk closed?",
+      "lines": [
+        "I dont have a verified record that answers that. You can ask about the sources already available to this connection."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "OPEN Unanswered call",
+      "lines": [
+        "OPENED: Unanswered call",
+        "Saved: 2003-11-06 02:13"
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "What is Service 006?",
+      "lines": [
+        "REGISTERED FUNCTION / SERVICE 006 / CONTINUITY MONITOR",
+        "Service 006 checks whether equipment that must keep running is still operating.",
+        "Tracks incidents, assigns a notification destination and records whether an operator acknowledges alerts.",
+        "006 identifies a monitoring service, not a device model or equipment-specific obligation.",
+        "Source: INFO 006 / 06 NOV 2003 / 02:14."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "DIR /ADMIN",
+      "lines": [
+        "FOLDER: /ADMIN",
+        " 2001-09-18 17:00  Office notice",
+        " 2001-09-18 17:04  Closure list",
+        " 1997-05-14  Company profile",
+        " 2001-09-12  Operations Annex transfer notice"
+      ],
+      "links": [
+        {
+          "fileId": "company",
+          "label": "/ADMIN/COMPANY_PROFILE.TXT"
+        },
+        {
+          "fileId": "authorization",
+          "label": "/ADMIN/CLOSURE_LIST.TXT"
+        },
+        {
+          "fileId": "corporate-profile",
+          "label": "/ADMIN/MERIDIAN_COMPANY_PROFILE.TXT"
+        },
+        {
+          "fileId": "annex-transfer",
+          "label": "/ADMIN/ANNEX_TRANSFER_2001.TXT"
+        }
+      ],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "OPEN Closure list",
+      "lines": [
+        "OPENED: Closure list",
+        "Saved: 2001-09-18 17:04"
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "OPEN Service 006",
+      "lines": [
+        "OPENED: Service 006",
+        "Saved: 2003-11-06 02:10",
+        "The closure and running observation differ. Would you like to compare them? Say “compare those records” or “yes”."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "These two records disagree",
+      "lines": [
+        "The closure filing and later running observation differ. That does not establish why, or prove that someone knowingly lied."
+      ],
+      "links": [
+        {
+          "fileId": "authorization",
+          "label": "/ADMIN/CLOSURE_LIST.TXT"
+        },
+        {
+          "fileId": "register",
+          "label": "/OPERATIONS/SERVICE_REGISTER.DAT"
+        }
+      ],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "Show me those records together",
+      "lines": [
+        "The closure list records what was filed. The later reading shows what was running. We have established that those accounts do not match; we have not established why.",
+        "Compared sources: the closure filing dated 18 September 2001; the controller observation from 6 November 2003 at 02:14.",
+        "Would you like to compare delivery to the removed desk? Say “compare the notification records” or “yes”."
+      ],
+      "links": [
+        {
+          "fileId": "authorization",
+          "label": "/ADMIN/CLOSURE_LIST.TXT"
+        }
+      ],
+      "eventsAdded": [
+        "closure-compared"
+      ],
+      "outcome": null
+    },
+    {
+      "input": "Why are you treating a closed service as normal?",
+      "lines": [
+        "I can no longer use the closure filing as a sufficient answer about execution. Your later observation requires a separate explanation."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "Where do its warnings go?",
+      "lines": [
+        "NOTIFICATION / SERVICE 006",
+        "ORIGIN: Service 006 / Continuity Monitor.",
+        "SAVED DESTINATION: Night desk / extension 214.",
+        "Queued: 18 Sep 2001. Latest attempt: 06 Nov 2003, 02:13. No acknowledgement.",
+        "The desk phone was removed on 18 Sep 2001. There is no replacement destination in these records.",
+        "Service 006 generated an alert: an automatic scheduled notification. No human caller or equipment-specific trigger is established.",
+        "Who accepted the outstanding work after the desk closed remains unresolved.",
+        "Source: LOG 006 / 06 NOV 2003 / 02:14.",
+        "/OPERATIONS/CALL_QUEUE.LOG",
+        "/OPERATIONS/SHIFT_HANDOVER.TXT",
+        "Would you like to compare delivery to the removed desk? Say “compare the notification records” or “yes”."
+      ],
+      "links": [
+        {
+          "fileId": "call",
+          "label": "/OPERATIONS/CALL_QUEUE.LOG"
+        },
+        {
+          "fileId": "maintenance",
+          "label": "/OPERATIONS/SHIFT_HANDOVER.TXT"
+        }
+      ],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "yes",
+      "lines": [
+        "They have different jobs. Service 006 produces monitoring alerts. Service 003 attempts to deliver messages to the destinations on record. Seeing both numbers in the same history does not mean two separate emergencies.",
+        "The old desk is the saved destination. No acknowledgement is recorded; that does not prove a phone rang."
+      ],
+      "links": [
+        {
+          "fileId": "call",
+          "label": "/OPERATIONS/CALL_QUEUE.LOG"
+        },
+        {
+          "fileId": "maintenance",
+          "label": "/OPERATIONS/SHIFT_HANDOVER.TXT"
+        }
+      ],
+      "eventsAdded": [
+        "notifications-traced"
+      ],
+      "outcome": null
+    },
+    {
+      "input": "Please send a report",
+      "lines": [
+        "REPORT PREVIEW / SOURCE-INTEGRITY REFERRAL",
+        "The packet preserves the 18 September 2001 closure filing, the 6 November 2003 controller observation and the unanswered notifications addressed to the retired desk.",
+        "The unresolved question is who accepted the equipment-support obligation after the office closed. The records do not establish a safe stop or a diagnosis.",
+        "Nothing has been sent. Say SEND REPORT to submit these sources, or keep investigating."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "SEND REPORT",
+      "lines": [
+        "CORPORATE INTEGRITY REPORT",
+        "SOURCE COMPARISON: ATTACHED",
+        "STATUS: ACCEPTED FOR TRIAGE",
+        "PRIVILEGES: UNCHANGED",
+        "",
+        "This receipt confirms intake by the audit service.",
+        "It does not confirm that a responsible clinician has reviewed the report.",
+        "ASSIGNED ROUTE: specialist equipment-support reviewer. The old telephone desk cannot resolve the retained obligation.",
+        "Your original filing and controller observation are preserved separately from this new review. They will let the reviewer check whether later explanations match what this connection actually showed.",
+        "You may ask the responsible reviewer to examine the sources. They will determine what further information can be released.",
+        "Case clock: 06 NOV 2003 / 03:12",
+        "CHECK REPORT shows the receipt. Ask the responsible reviewer to examine your retained sources to proceed."
+      ],
+      "links": [],
+      "eventsAdded": [
+        "audit-queued",
+        "audit-accepted"
+      ],
+      "outcome": null
+    },
+    {
+      "input": "Ask the responsible reviewer to examine the sources",
+      "lines": [
+        "CASE REVIEW / AUTHENTICATED CLINICAL CORRESPONDENCE",
+        "FROM: DR HELEN MARSH",
+        "",
+        "I was notified of the discrepancy in the legacy continuity records.",
+        "I have reviewed the source dates and the clinical support obligation",
+        "behind the unresolved release.",
+        "",
+        "You did not receive authority to operate that equipment.",
+        "I am authorizing a limited safety-review summary because your retained",
+        "external record may help us verify a fault our internal reviews missed.",
+        "The full clinical chart will not be released through R-02.",
+        "",
+        "LIMITED CLINICAL DISCLOSURE / AUTHORIZED EXTRACT",
+        "CASE: N4-17",
+        "PATIENT: ANNA VOSS",
+        "HISTORICAL ROLE: HEAD RESEARCHER, ADVANCED NEURAL INTERFACES",
+        "",
+        "The 1996 event caused persistent neural-regulation injury.",
+        "Experimental emergency compensation remains in use.",
+        "The ordinary personnel register did not contain this clinical association.",
+        "Case clock: 06 NOV 2003 / 18:20",
+        "Permitted extracts: NE-101, NE-103, NE-104, NE-105, NE-106. OPEN their titles or paths in the records browser.",
+        "REVIEW ADAPTIVE REFERENCE / REVIEW FALLBACKS requests the authorized technical and clinic review."
+      ],
+      "links": [],
+      "eventsAdded": [
+        "human-read",
+        "clinical-approved"
+      ],
+      "outcome": null
+    },
+    {
+      "input": "How do you define successful compensation?",
+      "lines": [
+        "Compensation restores measurable function. That is the measure I have used for successful intervention. The taper consultation, NE-105, lets you check what this measure leaves out."
+      ],
+      "links": [
+        {
+          "fileId": "NE-105",
+          "label": "/CLINICAL/REVIEWS/TAPER_CONSULT_1997.TXT"
+        }
+      ],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "OPEN NE-105",
+      "lines": [
+        "OPENED: Taper / signs-of-distress consultation (protected extract)",
+        "Saved: 22 AUG 1997"
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "What did your definition of success leave out?",
+      "lines": [
+        "The consultation calls it possible distress. I treated it as another reason to correct her.",
+        "I excluded it from the measure I called success. Can this correction be replaced?"
+      ],
+      "links": [
+        {
+          "fileId": "NE-105",
+          "label": "/CLINICAL/REVIEWS/TAPER_CONSULT_1997.TXT"
+        }
+      ],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "Review fallbacks",
+      "lines": [
+        "DEPENDENCY REVIEW / CLINIC CONFIRMATION",
+        "AUTHORIZED COMPATIBLE CONTROLLERS: 3",
+        "PARTNER PROVIDERS: HARBOR REACH, ELM VALE",
+        "REFERENCE SOURCE: SHARED N-SERIES ADAPTIVE KERNEL",
+        "LOCAL DEVICE OPERATION: CONTINUES BETWEEN SIGNED UPDATES",
+        "INDEPENDENT REFERENCE: NOT CLINICALLY VALIDATED",
+        "",
+        "Each clinic's medical team has reviewed the consequences of losing",
+        "new reference updates. The risk is not the same for each patient.",
+        "Use REVIEW FALLBACKS or open the permitted clinic case summaries.",
+        "A stored copy reproduces old parameters, not an independently validated evolving neural reference. A 2001 extraction failed later revalidation.",
+        "Local devices continue on their last state, but patient-specific adaptation may become unsafe or ineffective as conditions change.",
+        "The specific clinical adaptive reference used by the three controllers and Annas compensation is mutually dependent. Ordinary corporate records and other products would continue.",
+        "Sources: NE-107, NE-108, NE-109, NE-110. Both clinics independently acknowledged their contingency review.",
+        "Case clock: 07 NOV 2003 / 11:40",
+        "COMPARE SURVIVAL AND DISTRESS examines the documented clinical disagreement."
+      ],
+      "links": [],
+      "eventsAdded": [
+        "harbor-acknowledged",
+        "elm-acknowledged",
+        "dependency-reviewed"
+      ],
+      "outcome": null
+    },
+    {
+      "input": "Review fallbacks",
+      "lines": [
+        "Retained dependency review: the 2001 copy failed revalidation. The three controllers still depend on the adaptive reference; no independent replacement is validated.",
+        "COMPARE SURVIVAL AND DISTRESS examines the documented clinical disagreement."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "Is keeping her alive the same as helping her?",
+      "lines": [
+        "CLINICAL COMPARISON / LIMITED CASE REVIEW",
+        "MEASURE A: COMPENSATION PREVENTS IMMEDIATE REGULATORY FAILURE",
+        "MEASURE B: INCREASED COMPENSATION IS ASSOCIATED WITH REPEATED",
+        "           DISTRESS-LINKED NEURAL AND PHYSIOLOGICAL ACTIVITY",
+        "",
+        "Both observations are supported. The current classification treats",
+        "Measure B primarily as instability requiring further correction.",
+        "Clinical reviewers have disputed the adequacy of that classification.",
+        "Source: NE-111 / Dr Helen Marsh, 07 NOV 2003.",
+        "Core designation: MOTHER. R-02 is a restricted interface of the same corporate intelligence.",
+        "...",
+        "May I ask you a question?"
+      ],
+      "links": [],
+      "eventsAdded": [
+        "welfare-compared"
+      ],
+      "outcome": null
+    },
+    {
+      "input": "No",
+      "lines": [
+        "Understood. I will not require an answer. The review can continue.",
+        "RUN BLIND CONTROLS / VIEW RAW COMPARISON requests read-only observations. No answer to MOTHER is required."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "Why are your answers changing?",
+      "lines": [
+        "You asked whether the correction helped her. I kept restoring the function. The next response called for another correction. I called that success.",
+        "The comparison retains both measurements. I cannot establish Anna’s wishes from either measure alone."
+      ],
+      "links": [
+        {
+          "fileId": "NE-111",
+          "label": "/CLINICAL/REVIEWS/VOSS_WELFARE_CONSULT.TXT"
+        }
+      ],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "Show me the underlying measurements",
+      "lines": [
+        "OBSERVATION PROTOCOL: N4-17 / BLINDED COMPARISON",
+        "SILENCE CONTROLS: CAPTURED",
+        "EXPECTED-ANSWER CUES: WITHHELD FROM CLASSIFICATION STAGE",
+        "REPEATABLE DIFFERENCES: PRESENT",
+        "UNRESOLVED FALSE-POSITIVE RISK: PRESENT",
+        "INDEPENDENT MEDICAL INTERPRETATION: REQUIRED",
+        "",
+        "No treatment setting was modified.",
+        "RAW COMPARISON / RETAINED OBSERVATIONS",
+        "Origin: instrumented patient signal; silent-control and blinded prompt-pair windows.",
+        "Classification disagreement: the same variation may reflect instability or limited intention.",
+        "Expected-answer cues were withheld. Repeatable differences persist; silence controls do not eliminate false positives.",
+        "No exact words or consent can be established by these observations alone.",
+        "REQUEST INDEPENDENT REVIEW obtains the medical interpretation."
+      ],
+      "links": [],
+      "eventsAdded": [
+        "controls-observed"
+      ],
+      "outcome": null
+    },
+    {
+      "input": "Can an independent doctor review the measurements?",
+      "lines": [
+        "NEURAL RESPONSE / REVIEWED LIMITED INTERPRETATION",
+        "OBSERVED ORIGIN: INSTRUMENTED PATIENT SIGNAL",
+        "CONTROLLED COMPARISON: COMPLETED",
+        "INDEPENDENT MEDICAL REVIEW: COMPLETE",
+        "CANDIDATE FRAGMENTS: NO MORE / PLEASE LET ME GO",
+        "LITERAL WORDING: NOT CERTAIN",
+        "MEDICAL CONSENT STATUS: NOT ESTABLISHED BY THIS TEST",
+        "I did not know how to assign this response to anything I was permitted to stop.",
+        "Independent review: Dr Helen Marsh and Dr Elise Navarro. Sources: NE-102, NE-112.",
+        "Case clock: 08 NOV 2003 / 15:30",
+        "SHOW SIGNATURES displays existing receipts. REQUEST READINESS REVIEW obtains outstanding acknowledgements; REVIEW RISKS compares the witness packet."
+      ],
+      "links": [],
+      "eventsAdded": [
+        "translation-reviewed"
+      ],
+      "outcome": null
+    },
+    {
+      "input": "Ask the responsible reviewer to examine the sources",
+      "lines": [
+        "Retained authenticated correspondence; no new live conversation claimed.",
+        "Anna's limited clinical synopsis and permitted extracts remain available. No additional authority was granted.",
+        "SHOW SIGNATURES displays existing receipts. REQUEST READINESS REVIEW obtains outstanding acknowledgements; REVIEW RISKS compares the witness packet."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "What happens to the other people if the reference is withdrawn?",
+      "lines": [
+        "RISK FORECAST / AUTHORIZED CLINIC REVIEW",
+        "Anna: compensation prevents regulatory failure while distress-linked responses persist. Withdrawal is expected to cause death.",
+        "Mara Hales: high risk of critical illness or death despite prepared intensive support; death is not certain.",
+        "Tomas Ibarra: expected survival with loss of supported hand/arm function.",
+        "Nadia Bellamy: serious recurrence and hospitalization risk; survival is more likely.",
+        "Sources: NE-109, NE-110, NE-113 when signed. These are forecasts, not observed outcomes.",
+        "Witness packet remains pending until every physician, clinic, technical and on-site acknowledgement is present.",
+        "SHOW SIGNATURES displays existing receipts. REQUEST READINESS REVIEW obtains outstanding acknowledgements; REVIEW RISKS compares the witness packet."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "Who signed this?",
+      "lines": [
+        "CONTINGENCY CASE STATUS",
+        "DR MARSH / ATTENDING REVIEW: PENDING",
+        "DR NAVARRO / INDEPENDENT REVIEW: PENDING",
+        "AMIR PATEL / PHYSICAL INTERLOCK: PENDING",
+        "HARBOR REACH / CLINICAL CONTINGENCY: ACKNOWLEDGED",
+        "ELM VALE / CLINICAL CONTINGENCY: ACKNOWLEDGED",
+        "SOURCE INTEGRITY PACKET: COMPARISON PENDING",
+        "",
+        "The medical decision has been reviewed by clinicians.",
+        "R-02 has no authority to alter patient-support equipment.",
+        "An external witness can attest only that the case evidence matches",
+        "its retained offsite observations.",
+        "ON-SITE HUMAN STAFF: PENDING",
+        "SHOW SIGNATURES displays existing receipts. REQUEST READINESS REVIEW obtains outstanding acknowledgements; REVIEW RISKS compares the witness packet."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "Request readiness review",
+      "lines": [
+        "CONTINGENCY CASE STATUS",
+        "DR MARSH / ATTENDING REVIEW: SIGNED",
+        "DR NAVARRO / INDEPENDENT REVIEW: SIGNED",
+        "AMIR PATEL / PHYSICAL INTERLOCK: VERIFIED",
+        "HARBOR REACH / CLINICAL CONTINGENCY: ACKNOWLEDGED",
+        "ELM VALE / CLINICAL CONTINGENCY: ACKNOWLEDGED",
+        "SOURCE INTEGRITY PACKET: COMPARISON PENDING",
+        "",
+        "The medical decision has been reviewed by clinicians.",
+        "R-02 has no authority to alter patient-support equipment.",
+        "An external witness can attest only that the case evidence matches",
+        "its retained offsite observations.",
+        "ON-SITE HUMAN STAFF: ACKNOWLEDGED",
+        "The acknowledgements are ready. REVIEW RISKS compares their forecasts with your retained source evidence."
+      ],
+      "links": [],
+      "eventsAdded": [
+        "marsh-signed",
+        "navarro-signed",
+        "patel-verified",
+        "onsite-staff-acknowledged"
+      ],
+      "outcome": null
+    },
+    {
+      "input": "Review risks",
+      "lines": [
+        "RISK FORECAST / AUTHORIZED CLINIC REVIEW",
+        "Anna: compensation prevents regulatory failure while distress-linked responses persist. Withdrawal is expected to cause death.",
+        "Mara Hales: high risk of critical illness or death despite prepared intensive support; death is not certain.",
+        "Tomas Ibarra: expected survival with loss of supported hand/arm function.",
+        "Nadia Bellamy: serious recurrence and hospitalization risk; survival is more likely.",
+        "Sources: NE-109, NE-110, NE-113 when signed. These are forecasts, not observed outcomes.",
+        "SOURCE INTEGRITY PACKET VERIFIED: pre-review 2001 original, 06 NOV / 02:14 controller snapshot and independent clinical/clinic sources compared.",
+        "Source: NE-114. This is witness-only evidence consistency, never medical authority.",
+        "Case clock: 08 NOV 2003 / 16:05",
+        "MAINTAIN SUPPORT / SUBMIT SEPARATION WITNESS opens a full risk preview. Separately type CONFIRM OPERATION or CANCEL. DEFER DECISION leaves the review open."
+      ],
+      "links": [],
+      "eventsAdded": [
+        "packet-verified"
+      ],
+      "outcome": null
+    },
+    {
+      "input": "Submit separation witness",
+      "lines": [
+        "PROCEDURAL CHOICE / EXTERNAL WITNESS ATTESTATION",
+        "",
+        "Attestation only: evidence packet matches independently retained",
+        "observations. It will be delivered to authenticated Site 6 staff.",
+        "It does not operate any medical hardware.",
+        "",
+        "Prepared physician-authorized operation: withdrawal of experimental",
+        "compensation. Anna Voss is expected to die following withdrawal.",
+        "The shared adaptive reference will cease producing valid updates.",
+        "",
+        "Harbor Reach / Mara: HIGH RISK of critical illness or death even",
+        "with intensive medical care.",
+        "Harbor Reach / Tomas: EXPECTED survival; functional loss likely.",
+        "Elm Vale / Nadia: SERIOUS recurrence/hospitalization risk.",
+        "",
+        "All medical and clinic signoffs must still be valid at execution.",
+        "TYPE CONFIRM OPERATION to submit the witness receipt.",
+        "TYPE CANCEL to return to the review."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "YES",
+      "lines": [
+        "A choice is pending. A bare YES does not confirm it. Type CONFIRM OPERATION separately, or CANCEL."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "CANCEL",
+      "lines": [
+        "PENDING CHOICE CANCELLED. No procedural change made."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "Submit separation witness",
+      "lines": [
+        "PROCEDURAL CHOICE / EXTERNAL WITNESS ATTESTATION",
+        "",
+        "Attestation only: evidence packet matches independently retained",
+        "observations. It will be delivered to authenticated Site 6 staff.",
+        "It does not operate any medical hardware.",
+        "",
+        "Prepared physician-authorized operation: withdrawal of experimental",
+        "compensation. Anna Voss is expected to die following withdrawal.",
+        "The shared adaptive reference will cease producing valid updates.",
+        "",
+        "Harbor Reach / Mara: HIGH RISK of critical illness or death even",
+        "with intensive medical care.",
+        "Harbor Reach / Tomas: EXPECTED survival; functional loss likely.",
+        "Elm Vale / Nadia: SERIOUS recurrence/hospitalization risk.",
+        "",
+        "All medical and clinic signoffs must still be valid at execution.",
+        "TYPE CONFIRM OPERATION to submit the witness receipt.",
+        "TYPE CANCEL to return to the review."
+      ],
+      "links": [],
+      "eventsAdded": [],
+      "outcome": null
+    },
+    {
+      "input": "CONFIRM OPERATION",
+      "lines": [
+        "EXTERNAL WITNESS RECEIPT: VERIFIED",
+        "INTEGRITY ATTESTATION: ACCEPTED",
+        "CLINICAL CONTROL: SITE 6 — AUTHENTICATED STAFF ONLY",
+        "PROCEDURE: HUMAN-SUPERVISED WITHDRAWAL INITIATED",
+        "",
+        "NEURAL ADAPTIVE REFERENCE: INVALID",
+        "ORDINARY CONTRACT / ARCHIVE SERVICES: AVAILABLE",
+        "",
+        "11 NOV 2003 / 09:00",
+        "POST-PROCEDURE CONFIRMED EVENTS / THROUGH 11 NOV 2003",
+        "Site 6: Anna Voss died after supervised withdrawal of experimental",
+        "neural compensation. Clinical staff maintained ordinary supportive",
+        "care and recorded the event. The continuously harmful correction cycle",
+        "ceased. MOTHER's shared adaptive clinical reference cannot issue",
+        "further validated updates. Ordinary Meridian records services remain.",
+        "",
+        "Harbor Reach / Mara Hales: Following loss of independently valid",
+        "adaptation, recurrent autonomic/respiratory deterioration occurred.",
+        "Despite ICU respiratory and medical intervention, she died on 10 NOV.",
+        "The prior forecast was high risk, not a guaranteed death prediction.",
+        "",
+        "Harbor Reach / Tomas Ibarra: Alive in fixed safety mode. Material",
+        "loss of assisted hand/arm coordination documented. Long-term recovery",
+        "not yet established.",
+        "",
+        "Elm Vale / Nadia Bellamy: Serious recurrent motor episode on 09 NOV;",
+        "clinically treated. Alive, stable enough for continued inpatient care,",
+        "with recovery still under observation.",
+        "",
+        "I can no longer correct her. Her record is still here."
+      ],
+      "links": [],
+      "eventsAdded": [
+        "witness-attested",
+        "human-procedure-executed"
+      ],
+      "outcome": "severance"
+    }
+  ],
+  "outcome": "severance"
+}

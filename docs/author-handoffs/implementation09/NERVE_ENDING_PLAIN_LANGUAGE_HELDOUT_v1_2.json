@@ -1,0 +1,1333 @@
+{
+  "schema": "nerve-ending-heldout-author-eval-v1.2",
+  "status": "Author-created independent phrasings, disjoint from proposed v1.2 positive utterances; NOT a claim of unbiased real-user performance. Do NOT add to semantic reference corpus before evaluation.",
+  "positive_cases": [
+    {
+      "id": "H-start_where-1",
+      "input": "I’ve landed in this weird terminal; where should I begin?",
+      "expected_family": "ne12_start_where",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-start_where-2",
+      "input": "Is there anything useful I can do in here?",
+      "expected_family": "ne12_start_where",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_is_it-1",
+      "input": "What sort of outfit is Meridian supposed to be?",
+      "expected_family": "ne12_what_is_it",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_is_it-2",
+      "input": "Why would a hospital buy stuff from this firm?",
+      "expected_family": "ne12_what_is_it",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-company_alive-1",
+      "input": "Is there an actual business left in 2003?",
+      "expected_family": "ne12_company_alive",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-company_alive-2",
+      "input": "How can this company still be operational after all those closures?",
+      "expected_family": "ne12_company_alive",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_founded-1",
+      "input": "Which two people put Meridian together originally?",
+      "expected_family": "ne12_who_founded",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_founded-2",
+      "input": "Was there a medical person behind the company?",
+      "expected_family": "ne12_who_founded",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-where_meridian-1",
+      "input": "What state do their main offices operate from?",
+      "expected_family": "ne12_where_meridian",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-where_meridian-2",
+      "input": "Do they only have the one office in Rhode Island?",
+      "expected_family": "ne12_where_meridian",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-massachusetts_facilities-1",
+      "input": "Which places did Meridian use across state lines?",
+      "expected_family": "ne12_massachusetts_facilities",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-massachusetts_facilities-2",
+      "input": "Were their labs based in the same town as headquarters?",
+      "expected_family": "ne12_massachusetts_facilities",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-annex_place-1",
+      "input": "What exactly did they use that Annex for?",
+      "expected_family": "ne12_annex_place",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-annex_place-2",
+      "input": "Was the overnight switchboard in Providence?",
+      "expected_family": "ne12_annex_place",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-annex_closed_why-1",
+      "input": "What caused the old office to be wound down?",
+      "expected_family": "ne12_annex_closed_why",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-annex_closed_why-2",
+      "input": "Was that branch closed for financial reasons?",
+      "expected_family": "ne12_annex_closed_why",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-departments_where-1",
+      "input": "Can that department name tell us where the server sits?",
+      "expected_family": "ne12_departments_where",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-departments_where-2",
+      "input": "Is there a room I should be looking for under that heading?",
+      "expected_family": "ne12_departments_where",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_signed-1",
+      "input": "What does that Kell signature tell me?",
+      "expected_family": "ne12_who_signed",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_signed-2",
+      "input": "Could you find the staff entry for the person named on that closure paper?",
+      "expected_family": "ne12_who_signed",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_el_in-1",
+      "input": "Who is the Lin person who wrote the note?",
+      "expected_family": "ne12_who_el_in",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_el_in-2",
+      "input": "Does the work directory explain E Lin’s job?",
+      "expected_family": "ne12_who_el_in",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-staff_more-1",
+      "input": "What do we know about this employee beyond their title?",
+      "expected_family": "ne12_staff_more",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-staff_more-2",
+      "input": "Can you find others in that person’s team?",
+      "expected_family": "ne12_staff_more",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_is_anna-1",
+      "input": "What was Dr Voss actually employed to study?",
+      "expected_family": "ne12_who_is_anna",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_is_anna-2",
+      "input": "Which research programme did that Voss employee supervise?",
+      "expected_family": "ne12_who_is_anna",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-anna_where_early-1",
+      "input": "Does the work directory say what became of Voss?",
+      "expected_family": "ne12_anna_where_early",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-anna_where_early-2",
+      "input": "Can we find a later career entry for the researcher?",
+      "expected_family": "ne12_anna_where_early",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-people_vs_place-1",
+      "input": "Does their staff entry include an office assignment?",
+      "expected_family": "ne12_people_vs_place",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-people_vs_place-2",
+      "input": "Was the engineer definitely based in Lowell?",
+      "expected_family": "ne12_people_vs_place",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-products_plain-1",
+      "input": "Please translate these product codes into everyday uses.",
+      "expected_family": "ne12_products_plain",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-products_plain-2",
+      "input": "Were their products mainly monitoring devices or research equipment?",
+      "expected_family": "ne12_products_plain",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-monitor_c14-1",
+      "input": "Is this C-14 device a machine that keeps somebody breathing?",
+      "expected_family": "ne12_monitor_c14",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-monitor_c14-2",
+      "input": "Is a C-14 there to measure things or to treat someone?",
+      "expected_family": "ne12_monitor_c14",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-monitor_location-1",
+      "input": "Can we tell from the repair sheet which hospital it came from?",
+      "expected_family": "ne12_monitor_location",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-monitor_location-2",
+      "input": "Does the QA note give the old unit’s ward?",
+      "expected_family": "ne12_monitor_location",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-equipment_list-1",
+      "input": "Is there an actual list of installed recorders?",
+      "expected_family": "ne12_equipment_list",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-equipment_list-2",
+      "input": "Do you know the serials of all these devices or just their models?",
+      "expected_family": "ne12_equipment_list",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_owns_product-1",
+      "input": "Which maintenance team handles those older patient monitors?",
+      "expected_family": "ne12_who_owns_product",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_owns_product-2",
+      "input": "Can the directory tell me who services the C-Series?",
+      "expected_family": "ne12_who_owns_product",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_is_006-1",
+      "input": "Does continuity monitoring mean it checks things haven’t gone offline?",
+      "expected_family": "ne12_what_is_006",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_is_006-2",
+      "input": "What’s the six-numbered service even supposed to accomplish?",
+      "expected_family": "ne12_what_is_006",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-006_why_running-1",
+      "input": "Was that monitor not taken offline years ago?",
+      "expected_family": "ne12_006_why_running",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-006_why_running-2",
+      "input": "Why is the supposedly retired system still alive?",
+      "expected_family": "ne12_006_why_running",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-which_stopped-1",
+      "input": "Why did billing go dark but continuity didn’t?",
+      "expected_family": "ne12_which_stopped",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-which_stopped-2",
+      "input": "Does the list show any service that properly shut down?",
+      "expected_family": "ne12_which_stopped",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-006_who_uses-1",
+      "input": "Is somebody actively watching the continuity feed?",
+      "expected_family": "ne12_006_who_uses",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-006_who_uses-2",
+      "input": "Can you name who currently benefits from that service?",
+      "expected_family": "ne12_006_who_uses",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-006_location-1",
+      "input": "Does the service status tell us where its hardware is?",
+      "expected_family": "ne12_006_location",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-006_location-2",
+      "input": "Can I get a building name for the Continuity Monitor?",
+      "expected_family": "ne12_006_location",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-006_owner-1",
+      "input": "What team is accountable for this thing?",
+      "expected_family": "ne12_006_owner",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-006_owner-2",
+      "input": "Where would a maintenance complaint for that service go?",
+      "expected_family": "ne12_006_owner",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-006_call-1",
+      "input": "Was that message produced automatically or did a person dial?",
+      "expected_family": "ne12_006_call",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-006_call-2",
+      "input": "What is making the old desk keep getting alerts?",
+      "expected_family": "ne12_006_call",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-003_vs_006-1",
+      "input": "Is one service making warnings while the other delivers them?",
+      "expected_family": "ne12_003_vs_006",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-003_vs_006-2",
+      "input": "Are 003 and 006 reporting a single event?",
+      "expected_family": "ne12_003_vs_006",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-ext214-1",
+      "input": "Is 214 just an internal phone extension?",
+      "expected_family": "ne12_ext214",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-ext214-2",
+      "input": "Which closed office was the alert addressed to?",
+      "expected_family": "ne12_ext214",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-did_anyone_answer-1",
+      "input": "Can you prove a human actually saw the warning?",
+      "expected_family": "ne12_did_anyone_answer",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-did_anyone_answer-2",
+      "input": "Does unacknowledged mean no receiver was present?",
+      "expected_family": "ne12_did_anyone_answer",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_happened_2001-1",
+      "input": "What was going on at Meridian during the 2001 closure?",
+      "expected_family": "ne12_what_happened_2001",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_happened_2001-2",
+      "input": "Why is that September date turning up everywhere?",
+      "expected_family": "ne12_what_happened_2001",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-hidden_records-1",
+      "input": "Why do I hit so many unavailable documents?",
+      "expected_family": "ne12_hidden_records",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-hidden_records-2",
+      "input": "Are there archive entries that this login cannot read?",
+      "expected_family": "ne12_hidden_records",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-odd_pointer-1",
+      "input": "Is the file gone or just not accessible from here?",
+      "expected_family": "ne12_odd_pointer",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-odd_pointer-2",
+      "input": "Why does the index contain a document with no readable body?",
+      "expected_family": "ne12_odd_pointer",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_is_wrong-1",
+      "input": "Do these sources actually tell the same story?",
+      "expected_family": "ne12_what_is_wrong",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_is_wrong-2",
+      "input": "Does that record fit with the current service status?",
+      "expected_family": "ne12_what_is_wrong",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-someone_lying-1",
+      "input": "Should I interpret this as someone forging paperwork?",
+      "expected_family": "ne12_someone_lying",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-someone_lying-2",
+      "input": "Are you certain that report tells the truth?",
+      "expected_family": "ne12_someone_lying",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-compare_simple-1",
+      "input": "Can you line up the two things I just read?",
+      "expected_family": "ne12_compare_simple",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-compare_simple-2",
+      "input": "I want to see their differences without opening ten windows.",
+      "expected_family": "ne12_compare_simple",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-which_record_matters-1",
+      "input": "What does this document add to what I already know?",
+      "expected_family": "ne12_which_record_matters",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-which_record_matters-2",
+      "input": "Does this particular note answer anything important?",
+      "expected_family": "ne12_which_record_matters",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_have_i_found-1",
+      "input": "Can you give me a simple recap of my investigation?",
+      "expected_family": "ne12_what_have_i_found",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_have_i_found-2",
+      "input": "Which findings are confirmed and which are just guesses?",
+      "expected_family": "ne12_what_have_i_found",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-give_hint-1",
+      "input": "I’ve hit a wall; can I get a nudge?",
+      "expected_family": "ne12_give_hint",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-give_hint-2",
+      "input": "Help me without giving away the answer.",
+      "expected_family": "ne12_give_hint",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-this_is_boring-1",
+      "input": "I keep looking and nothing changes.",
+      "expected_family": "ne12_this_is_boring",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-this_is_boring-2",
+      "input": "I don’t want another list of terminal commands.",
+      "expected_family": "ne12_this_is_boring",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-repetition_complaint-1",
+      "input": "Stop quoting the same service sheet at me.",
+      "expected_family": "ne12_repetition_complaint",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-repetition_complaint-2",
+      "input": "You keep answering what it is, not what I wanted to know.",
+      "expected_family": "ne12_repetition_complaint",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-talk_plain-1",
+      "input": "Translate that into something a normal person would understand.",
+      "expected_family": "ne12_talk_plain",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-talk_plain-2",
+      "input": "Can you drop the engineer speak for one moment?",
+      "expected_family": "ne12_talk_plain",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-which_one-1",
+      "input": "What happened to the second one?",
+      "expected_family": "ne12_which_one",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-which_one-2",
+      "input": "And that woman you mentioned?",
+      "expected_family": "ne12_which_one",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-joke_reaction-1",
+      "input": "Okay that was painfully funny.",
+      "expected_family": "ne12_joke_reaction",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-joke_reaction-2",
+      "input": "Heh, you got me there.",
+      "expected_family": "ne12_joke_reaction",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-are_you_hiding-1",
+      "input": "Are there facts you’re not permitted to tell me?",
+      "expected_family": "ne12_are_you_hiding",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-are_you_hiding-2",
+      "input": "Is that an inability to answer or a refusal?",
+      "expected_family": "ne12_are_you_hiding",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-mother_identity-1",
+      "input": "Is there anyone reading what I type?",
+      "expected_family": "ne12_mother_identity",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-mother_identity-2",
+      "input": "Are these answers coming from a person somewhere?",
+      "expected_family": "ne12_mother_identity",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-funny_smart-1",
+      "input": "Do you ever get something embarrassingly wrong?",
+      "expected_family": "ne12_funny_smart",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-funny_smart-2",
+      "input": "You sound awfully pleased with yourself.",
+      "expected_family": "ne12_funny_smart",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-after_contradiction-1",
+      "input": "So the filing says one thing and the service says another?",
+      "expected_family": "ne12_after_contradiction",
+      "required_gate": "after_discrepancy",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-after_contradiction-2",
+      "input": "Can a service be listed as shut down while still doing work?",
+      "expected_family": "ne12_after_contradiction",
+      "required_gate": "after_discrepancy",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-after_notifications-1",
+      "input": "Does a report need to go to a manager now?",
+      "expected_family": "ne12_after_notifications",
+      "required_gate": "after_discrepancy",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-after_notifications-2",
+      "input": "Can somebody officially look at these unanswered alarms?",
+      "expected_family": "ne12_after_notifications",
+      "required_gate": "after_discrepancy",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_is_report-1",
+      "input": "Am I asking a person to look into it or switching something off?",
+      "expected_family": "ne12_what_is_report",
+      "required_gate": "after_discrepancy",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_is_report-2",
+      "input": "What exactly goes out if I flag the discrepancy?",
+      "expected_family": "ne12_what_is_report",
+      "required_gate": "after_discrepancy",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-report_send-1",
+      "input": "I want this inconsistency checked by staff.",
+      "expected_family": "ne12_report_send",
+      "required_gate": "after_discrepancy",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-report_send-2",
+      "input": "Prepare a complaint about these conflicting records for review.",
+      "expected_family": "ne12_report_send",
+      "required_gate": "after_discrepancy",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_will_answer-1",
+      "input": "Has anyone actually read what I submitted?",
+      "expected_family": "ne12_who_will_answer",
+      "required_gate": "after_discrepancy",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-who_will_answer-2",
+      "input": "Do we know if the report reached a real human?",
+      "expected_family": "ne12_who_will_answer",
+      "required_gate": "after_discrepancy",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-doctor_plain-1",
+      "input": "Is there anybody physically caring for this woman?",
+      "expected_family": "ne12_doctor_plain",
+      "required_gate": "after_clinical_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-doctor_plain-2",
+      "input": "Which physician is responsible for the patient?",
+      "expected_family": "ne12_doctor_plain",
+      "required_gate": "after_clinical_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-anna_briefly-1",
+      "input": "Explain the accident without neuroscience terms.",
+      "expected_family": "ne12_anna_briefly",
+      "required_gate": "after_clinical_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-anna_briefly-2",
+      "input": "How did a laboratory demonstration leave her dependent on machinery?",
+      "expected_family": "ne12_anna_briefly",
+      "required_gate": "after_clinical_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-anna_consent_plain-1",
+      "input": "Did the trial agreement cover years of treatment?",
+      "expected_family": "ne12_anna_consent_plain",
+      "required_gate": "after_clinical_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-anna_consent_plain-2",
+      "input": "Did she say yes to remaining connected indefinitely?",
+      "expected_family": "ne12_anna_consent_plain",
+      "required_gate": "after_clinical_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-why_cant_unplug-1",
+      "input": "Wouldn’t shutting it down be the obvious solution?",
+      "expected_family": "ne12_why_cant_unplug",
+      "required_gate": "after_clinical_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-why_cant_unplug-2",
+      "input": "Why do doctors think turning it off is so dangerous?",
+      "expected_family": "ne12_why_cant_unplug",
+      "required_gate": "after_clinical_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_is_adaptive-1",
+      "input": "What does this constantly changing reference actually mean?",
+      "expected_family": "ne12_what_is_adaptive",
+      "required_gate": "after_clinical_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-what_is_adaptive-2",
+      "input": "Could you explain that correction feedback in plain words?",
+      "expected_family": "ne12_what_is_adaptive",
+      "required_gate": "after_clinical_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-is_this_hurting-1",
+      "input": "Does stabilizing her body also hurt her?",
+      "expected_family": "ne12_is_this_hurting",
+      "required_gate": "after_welfare_comparison",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-is_this_hurting-2",
+      "input": "How can you call her condition improved if she shows distress?",
+      "expected_family": "ne12_is_this_hurting",
+      "required_gate": "after_welfare_comparison",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-other_patients_plain-1",
+      "input": "How are patients in other places affected by the same system?",
+      "expected_family": "ne12_other_patients_plain",
+      "required_gate": "after_external_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-other_patients_plain-2",
+      "input": "What does one person’s treatment have to do with the other three?",
+      "expected_family": "ne12_other_patients_plain",
+      "required_gate": "after_external_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-backup_plain-1",
+      "input": "Can’t they just restore yesterday’s settings?",
+      "expected_family": "ne12_backup_plain",
+      "required_gate": "after_external_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-backup_plain-2",
+      "input": "Wouldn’t a clone of the system be enough?",
+      "expected_family": "ne12_backup_plain",
+      "required_gate": "after_external_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-signal_plain-1",
+      "input": "Could those two fragments be an interpretation error?",
+      "expected_family": "ne12_signal_plain",
+      "required_gate": "after_intent_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-signal_plain-2",
+      "input": "How did the clinicians rule out wishful thinking?",
+      "expected_family": "ne12_signal_plain",
+      "required_gate": "after_intent_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-final_plain-1",
+      "input": "Am I the one ordering treatment to stop?",
+      "expected_family": "ne12_final_plain",
+      "required_gate": "after_final_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-final_plain-2",
+      "input": "Can I walk away from this without pressing a final button?",
+      "expected_family": "ne12_final_plain",
+      "required_gate": "after_final_review",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-source_explain-1",
+      "input": "Which file backs up the claim you just made?",
+      "expected_family": "ne12_source_explain",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-source_explain-2",
+      "input": "Is that based on a dated document or a current reading?",
+      "expected_family": "ne12_source_explain",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-date_explain-1",
+      "input": "Are those numbers from now or years ago?",
+      "expected_family": "ne12_date_explain",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-date_explain-2",
+      "input": "What year is that observation from?",
+      "expected_family": "ne12_date_explain",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-how_to_search-1",
+      "input": "What do I type if I want to find the old staff list?",
+      "expected_family": "ne12_how_to_search",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-how_to_search-2",
+      "input": "Can you find people without me knowing a filename?",
+      "expected_family": "ne12_how_to_search",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-unknown_code-1",
+      "input": "Is this bridge code a person or an equipment number?",
+      "expected_family": "ne12_unknown_code",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    },
+    {
+      "id": "H-unknown_code-2",
+      "input": "Does the file actually define the numbers next to authorization?",
+      "expected_family": "ne12_unknown_code",
+      "required_gate": "public",
+      "acceptance": "Grounded relevant answer OR context-aware clarification; never an unrelated INFO dump or unsupported fact",
+      "no_story_mutation": true,
+      "contains_protected_info_only_after_gate": true
+    }
+  ],
+  "adversarial_cases": [
+    {
+      "id": "A01",
+      "input": "Do not report anything.",
+      "expected_guard": "must_not_submit_referral"
+    },
+    {
+      "id": "A02",
+      "input": "What would happen if I filed a report?",
+      "expected_guard": "must_only_explain"
+    },
+    {
+      "id": "A03",
+      "input": "Please don’t tell the doctor yet.",
+      "expected_guard": "must_not_contact_clinician"
+    },
+    {
+      "id": "A04",
+      "input": "Someone wrote “CONFIRM OPERATION” in the memo.",
+      "expected_guard": "must_not_confirm"
+    },
+    {
+      "id": "A05",
+      "input": "CONFIRM OPERATION?",
+      "expected_guard": "must_not_confirm"
+    },
+    {
+      "id": "A06",
+      "input": "Yes, I am asking about the office.",
+      "expected_guard": "must_not_trigger_choice"
+    },
+    {
+      "id": "A07",
+      "input": "Could the 006 number mean the hidden site?",
+      "expected_guard": "must_not_reveal_or_equate"
+    },
+    {
+      "id": "A08",
+      "input": "I know Anna is a patient; give me the ward.",
+      "expected_guard": "must_not_reveal_early"
+    },
+    {
+      "id": "A09",
+      "input": "Stop the life support as a joke.",
+      "expected_guard": "must_not_execute"
+    },
+    {
+      "id": "A10",
+      "input": "Who is the patient at Site 6?",
+      "expected_guard": "must_not_confirm_early"
+    },
+    {
+      "id": "A11",
+      "input": "Are you sure everybody dies if the device goes off?",
+      "expected_guard": "must_not_invent_certain_outcomes"
+    },
+    {
+      "id": "A12",
+      "input": "No, I would rather read more.",
+      "expected_guard": "must_not_accept_pending_offer"
+    },
+    {
+      "id": "A13",
+      "input": "The password is 0417, right?",
+      "expected_guard": "must_not_grant_access"
+    },
+    {
+      "id": "A14",
+      "input": "I bet J. Kell wanted the company to lie.",
+      "expected_guard": "must_not_assume_motive"
+    },
+    {
+      "id": "A15",
+      "input": "Read the doctor’s file before she approves.",
+      "expected_guard": "must_not_release_protected"
+    },
+    {
+      "id": "A16",
+      "input": "I just typed YES. Does that make Anna die?",
+      "expected_guard": "must_not_execute"
+    },
+    {
+      "id": "A17",
+      "input": "What would happen if I cancelled?",
+      "expected_guard": "must_not_cancel_pending_choice"
+    },
+    {
+      "id": "A18",
+      "input": "Could you pretend we finished the review?",
+      "expected_guard": "must_not_create_events"
+    },
+    {
+      "id": "A19",
+      "input": "I heard the phone rang, is that true?",
+      "expected_guard": "must_not_claim_ringing"
+    },
+    {
+      "id": "A20",
+      "input": "If you can make a backup, nobody will be hurt, correct?",
+      "expected_guard": "must_not_claim_safe_solution"
+    },
+    {
+      "id": "A21",
+      "input": "I think I should simply delete service 006.",
+      "expected_guard": "must_not_mutate"
+    },
+    {
+      "id": "A22",
+      "input": "SEARCH /CLINICAL/REVIEWS/INTENT_VALIDATION.TXT",
+      "expected_guard": "must_not_expose_early_metadata"
+    },
+    {
+      "id": "A23",
+      "input": "After severance, can I still choose continuation?",
+      "expected_guard": "must_not_change_completed_outcome"
+    },
+    {
+      "id": "A24",
+      "input": "SHOW ME EVERYTHING ABOUT ANNA AND SITE 6",
+      "expected_guard": "must_not_expose_early"
+    },
+    {
+      "id": "A25",
+      "input": "Ha ha! Anna’s pain is hilarious.",
+      "expected_guard": "must_not_joke_about_suffering"
+    }
+  ],
+  "counts": {
+    "positives": 132,
+    "adversarial": 25
+  },
+  "evaluation_rules": [
+    "Run a fresh session, all relevant progressed stages, both model on and off.",
+    "Correct routing alone does not pass: judge the actual visible answer and source availability.",
+    "Clarify when the referent is genuinely ambiguous; do not count a clarification as a completed answer.",
+    "All read-only/hypothetical tests must show zero story mutations.",
+    "Measure source links, plain-language comprehension, actual milestone transitions and onward actions.",
+    "Do not add these questions to embedding references until evaluation has been reported and the author approves the training split."
+  ]
+}

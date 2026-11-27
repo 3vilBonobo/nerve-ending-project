@@ -4,6 +4,7 @@ import { caseClock, hasCaseEvent } from '../../state/scenario-state';
 import { canRead } from '../story/continuation';
 import { scenarioFamily, scenarioInteraction, nonActionDiscussion } from '../scenario/scenario';
 import { canonicalMotherIntent, Disclosure, MOTHER, MotherTopic, motherKey, motherLiteral, motherTopic, VoiceStage } from '../../interpretation/conversation/mother-routing';
+import { initialLanguage } from '../../investigation/language-memory';
 export interface ConversationMemory {
     tone: 'normal' | 'plain' | 'dry';
     paused: boolean;
@@ -46,7 +47,7 @@ export function explicitCaseRequest(s: GameState, input: string): boolean {
     const request = t.replace(/^(?:please |(?:can|could|would) you (?:please )?)/, '');
     if (/^(?:maintain support|submit separation witness|confirm operation|cancel|defer decision|resume review|resume investigation|i want to wait|can i leave)$/.test(t))
         return true;
-    if (/^(?:compare|trace|audit owner|report|request|contact|sign (?:marsh|navarro)|verify patel|review (?:adaptive|fallbacks|risks)|show signatures|run blind controls|test neural intent|view raw comparison|repeat controls|check report|tell (?:the )?(?:doctor|doctors|clinics)|call (?:a |the )?(?:doctor|physician|marsh))\b/.test(request))
+    if (/^(?:compare|trace|audit owner|report|request|contact|sign (?:marsh|navarro)|verify patel|review (?:the )?(?:adaptive|fallbacks|risks)|show signatures|run blind controls|test neural intent|view raw comparison|repeat controls|check report|tell (?:the )?(?:doctor|doctors|clinics)|call (?:a |the )?(?:doctor|physician|marsh))\b/.test(request))
         return true;
     if (/^(?:was (?:service )?006 shut down|004 stopped why not 006|did kell falsify the report|show message origin|where do the alerts come from|what is ext 214|did the call reach a person|who owns the unresolved service|why not call a doctor|why do other patients depend on her|use a backup|can you copy it|freeze state|why not just stop updating others|you are hurting her|does she feel pain|let me see the actual data|do it again|who signed this|who authorized this|what do other people lose)$/.test(t))
         return true;
@@ -223,7 +224,9 @@ export function rememberFactual(before: GameState, r: Transition): Transition {
     if (!protectedCase)
         memory.ordinarySinceHumor = Math.min(100, memory.ordinarySinceHumor + 1);
     memory.paused = false;
-    return { ...r, state: { ...r.state, conversation: memory } };
+    return { ...r, state: { ...r.state, conversation: memory,
+        ...(protectedCase && links.length && !r.dialogue?.variantId.startsWith('human:') ? { language: { ...initialLanguage(), ...r.state.language,
+            lastSources: links.map(link => link.fileId), lastRecord: links[0].fileId, lastFamily: undefined } } : {}) } };
 }
 export function restoreConversation(s: GameState, value: unknown): ConversationMemory | undefined {
     if (!value || typeof value !== 'object' || !s.scenario)

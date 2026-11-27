@@ -18,7 +18,8 @@ export interface MotherTopic {
 }
 export const MOTHER: readonly MotherTopic[] = MOTHER_TOPICS as readonly MotherTopic[];
 export const MOTHER_INTENTS = new Set<string>(MOTHER.map(t => t.intent));
-export const motherKey = (s: string): string => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+import { normalizeWords } from '../normalization';
+export const motherKey = normalizeWords;
 const exact = new Map([...MOTHER.flatMap(t => t.examples.map(text => [motherKey(text), t.id] as const)), ...MOTHER_ALIASES.map(([text, id]) => [motherKey(text), id] as const)]);
 export const motherTopic = (id: string): MotherTopic | undefined => MOTHER.find(t => t.id === id || t.intent === id);
 const fresh: Readonly<Record<string, string>> = { greeting: 'hello', thanks: 'thanks', farewell: 'goodbye', humor: 'tell_joke', identity: 'system_identity', capabilities: 'r02_capabilities', access: 'read_only', founders: 'founders', products: 'products', c_series: 'c_series', r_series: 'r_series', n_series: 'n_series', staff: 'employee_lookup', anna_role: 'anna_work', reliability: 'trust', errors: 'system_errors', sources: 'source', correction: 'correction', clarify: 'clarify', repeat: 'repeat', dates: 'clock', saves: 'save', social: 'how_are_you', funding: 'funding', visit: 'visitor', uncertainty: 'missing_info' };
@@ -36,6 +37,9 @@ export function motherLiteral(input: string, context: QueryContext = {}): Mother
     const id = exact.get(t);
     if (id)
         return motherTopic(id);
+    if (/^(?:are you|you are|youre) (?:stupid|an idiot|dumb|useless)$/.test(t)) return motherTopic('neconv_insult');
+    if (/^(?:fuck you|fuck off|go to hell)$/.test(t)) return motherTopic('neconv_rude_words');
+    if (/^(?:are you|you are|youre) lying$/.test(t)) return motherTopic('neconv_lie');
     // Context words are not global training examples or executable aliases.
     if (context.lastIntent || context.lastTopic) {
         if (/^(?:why|how so|what does that mean|what about that|explain that|tell me more|back to (?:that|what you were saying))$/.test(t))

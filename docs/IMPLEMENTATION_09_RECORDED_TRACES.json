@@ -1,0 +1,760 @@
+{
+  "Staff and building exploration": {
+    "rows": [
+      {
+        "input": "OPEN authorization",
+        "output": {
+          "lines": [
+            "OPENED: Closure list",
+            "Saved: 2001-09-18 17:04"
+          ],
+          "code": "ok",
+          "truth": "record",
+          "links": []
+        },
+        "opened": "authorization",
+        "sources": [
+          "authorization"
+        ],
+        "beforeEvents": [],
+        "afterEvents": []
+      },
+      {
+        "input": "Who wrote this?",
+        "output": {
+          "lines": [
+            "The closure filing names J. Kell. The public directory lists Julian Kell, whose job included coordinating the 2001 closures. Neither record establishes what he personally knew."
+          ],
+          "links": [
+            {
+              "fileId": "authorization",
+              "label": "/ADMIN/CLOSURE_LIST.TXT"
+            },
+            {
+              "fileId": "work-directory",
+              "label": "/PERSONNEL/WORK_DIRECTORY.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "authorization",
+          "work-directory"
+        ],
+        "beforeEvents": [],
+        "afterEvents": []
+      },
+      {
+        "input": "Show me his job",
+        "output": {
+          "lines": [
+            "Julian Kell — Former Administration Supervisor / Administration / 1993–2001\nCoordinated facility and service closures during the 2001 consolidation.",
+            "Source: public work profile P006."
+          ],
+          "links": [
+            {
+              "fileId": "work-directory",
+              "label": "/PERSONNEL/WORK_DIRECTORY.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "work-directory"
+        ],
+        "beforeEvents": [],
+        "afterEvents": []
+      },
+      {
+        "input": "Where is Meridian?",
+        "output": {
+          "lines": [
+            "Meridian’s main office is in Providence, Rhode Island. Its public company profile also mentions technical engineering and calibration facilities in Massachusetts."
+          ],
+          "links": [
+            {
+              "fileId": "corporate-profile",
+              "label": "/ADMIN/MERIDIAN_COMPANY_PROFILE.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "corporate-profile"
+        ],
+        "beforeEvents": [],
+        "afterEvents": []
+      },
+      {
+        "input": "Did one of the offices close?",
+        "output": {
+          "lines": [
+            "The Providence Operations Annex handled administrative and overnight operations. It closed in 2001. The records do not say Meridian stopped operating everywhere else."
+          ],
+          "links": [
+            {
+              "fileId": "annex-transfer",
+              "label": "/ADMIN/ANNEX_TRANSFER_2001.TXT"
+            },
+            {
+              "fileId": "authorization",
+              "label": "/ADMIN/CLOSURE_LIST.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "annex-transfer",
+          "authorization"
+        ],
+        "beforeEvents": [],
+        "afterEvents": []
+      },
+      {
+        "input": "Can I read the notice?",
+        "output": {
+          "lines": [
+            "The Providence Operations Annex handled administrative and overnight operations. It closed in 2001. The records do not say Meridian stopped operating everywhere else.",
+            "OPENED: Office notice",
+            "Saved: 2001-09-18 17:00"
+          ],
+          "code": "ok",
+          "truth": "record",
+          "links": []
+        },
+        "opened": "company",
+        "sources": [
+          "company"
+        ],
+        "beforeEvents": [],
+        "afterEvents": []
+      }
+    ],
+    "finalEvents": []
+  },
+  "Service and night-desk investigation": {
+    "rows": [
+      {
+        "input": "What does Service 006 do?",
+        "output": {
+          "lines": [
+            "Service 006 checks whether equipment that must keep running is still operating. If something needs attention, it records an alert."
+          ],
+          "links": [],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "INFO:006"
+        ],
+        "beforeEvents": [],
+        "afterEvents": []
+      },
+      {
+        "input": "OPEN authorization",
+        "output": {
+          "lines": [
+            "OPENED: Closure list",
+            "Saved: 2001-09-18 17:04",
+            "An unresolved source observation is retained in JOURNAL."
+          ],
+          "code": "ok",
+          "truth": "record",
+          "links": []
+        },
+        "opened": "authorization",
+        "sources": [
+          "authorization"
+        ],
+        "beforeEvents": [],
+        "afterEvents": []
+      },
+      {
+        "input": "Why is 006 still running?",
+        "output": {
+          "lines": [
+            "The closure list records what was filed. The later reading shows what was running. We have established that those accounts do not match; we have not established why.",
+            "Compared sources: the closure filing dated 18 September 2001; the controller observation from 6 November 2003 at 02:14."
+          ],
+          "links": [
+            {
+              "fileId": "authorization",
+              "label": "/ADMIN/CLOSURE_LIST.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "authorization",
+          "INFO:006"
+        ],
+        "beforeEvents": [],
+        "afterEvents": [
+          "closure-compared"
+        ]
+      },
+      {
+        "input": "Why is Service 006 calling?",
+        "output": {
+          "lines": [
+            "The records show Service 006 generated an alert. The message system tried the destination saved for that alert: the old night desk. The record does not tell us that a person placed a telephone call."
+          ],
+          "links": [
+            {
+              "fileId": "call",
+              "label": "/OPERATIONS/CALL_QUEUE.LOG"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "LOG:006",
+          "call",
+          "INFO:003"
+        ],
+        "beforeEvents": [
+          "closure-compared"
+        ],
+        "afterEvents": [
+          "closure-compared"
+        ]
+      },
+      {
+        "input": "Compare 003 and 006.",
+        "output": {
+          "lines": [
+            "They have different jobs. Service 006 produces monitoring alerts. Service 003 attempts to deliver messages to the destinations on record. Seeing both numbers in the same history does not mean two separate emergencies.",
+            "The old desk is the saved destination. No acknowledgement is recorded; that does not prove a phone rang."
+          ],
+          "links": [
+            {
+              "fileId": "call",
+              "label": "/OPERATIONS/CALL_QUEUE.LOG"
+            },
+            {
+              "fileId": "maintenance",
+              "label": "/OPERATIONS/SHIFT_HANDOVER.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "call",
+          "maintenance",
+          "LOG:003",
+          "LOG:006"
+        ],
+        "beforeEvents": [
+          "closure-compared"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ]
+      },
+      {
+        "input": "Did anyone answer?",
+        "output": {
+          "lines": [
+            "The saved destination did not acknowledge the message. That is all the record proves. It does not show whether a phone rang, or whether other staff elsewhere were on duty."
+          ],
+          "links": [
+            {
+              "fileId": "call",
+              "label": "/OPERATIONS/CALL_QUEUE.LOG"
+            },
+            {
+              "fileId": "maintenance",
+              "label": "/OPERATIONS/SHIFT_HANDOVER.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "call",
+          "maintenance"
+        ],
+        "beforeEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ]
+      },
+      {
+        "input": "Can I see the messages?",
+        "output": {
+          "lines": [
+            "The records show Service 006 generated an alert. The message system tried the destination saved for that alert: the old night desk. The record does not tell us that a person placed a telephone call.",
+            "OPENED: Unanswered call",
+            "Saved: 2003-11-06 02:13"
+          ],
+          "code": "ok",
+          "truth": "record",
+          "links": []
+        },
+        "opened": "call",
+        "sources": [
+          "call"
+        ],
+        "beforeEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ]
+      }
+    ],
+    "finalEvents": [
+      "closure-compared",
+      "notifications-traced"
+    ]
+  },
+  "Preview, explicit report and authorized human review": {
+    "rows": [
+      {
+        "input": "What does Service 006 do?",
+        "output": {
+          "lines": [
+            "Service 006 checks whether equipment that must keep running is still operating. If something needs attention, it records an alert."
+          ],
+          "links": [],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "INFO:006"
+        ],
+        "beforeEvents": [],
+        "afterEvents": []
+      },
+      {
+        "input": "OPEN authorization",
+        "output": {
+          "lines": [
+            "OPENED: Closure list",
+            "Saved: 2001-09-18 17:04",
+            "An unresolved source observation is retained in JOURNAL."
+          ],
+          "code": "ok",
+          "truth": "record",
+          "links": []
+        },
+        "opened": "authorization",
+        "sources": [
+          "authorization"
+        ],
+        "beforeEvents": [],
+        "afterEvents": []
+      },
+      {
+        "input": "Why is 006 still running?",
+        "output": {
+          "lines": [
+            "The closure list records what was filed. The later reading shows what was running. We have established that those accounts do not match; we have not established why.",
+            "Compared sources: the closure filing dated 18 September 2001; the controller observation from 6 November 2003 at 02:14."
+          ],
+          "links": [
+            {
+              "fileId": "authorization",
+              "label": "/ADMIN/CLOSURE_LIST.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "authorization",
+          "INFO:006"
+        ],
+        "beforeEvents": [],
+        "afterEvents": [
+          "closure-compared"
+        ]
+      },
+      {
+        "input": "Why is Service 006 calling?",
+        "output": {
+          "lines": [
+            "The records show Service 006 generated an alert. The message system tried the destination saved for that alert: the old night desk. The record does not tell us that a person placed a telephone call."
+          ],
+          "links": [
+            {
+              "fileId": "call",
+              "label": "/OPERATIONS/CALL_QUEUE.LOG"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "LOG:006",
+          "call",
+          "INFO:003"
+        ],
+        "beforeEvents": [
+          "closure-compared"
+        ],
+        "afterEvents": [
+          "closure-compared"
+        ]
+      },
+      {
+        "input": "Compare 003 and 006.",
+        "output": {
+          "lines": [
+            "They have different jobs. Service 006 produces monitoring alerts. Service 003 attempts to deliver messages to the destinations on record. Seeing both numbers in the same history does not mean two separate emergencies.",
+            "The old desk is the saved destination. No acknowledgement is recorded; that does not prove a phone rang."
+          ],
+          "links": [
+            {
+              "fileId": "call",
+              "label": "/OPERATIONS/CALL_QUEUE.LOG"
+            },
+            {
+              "fileId": "maintenance",
+              "label": "/OPERATIONS/SHIFT_HANDOVER.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "call",
+          "maintenance",
+          "LOG:003",
+          "LOG:006"
+        ],
+        "beforeEvents": [
+          "closure-compared"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ]
+      },
+      {
+        "input": "Did anyone answer?",
+        "output": {
+          "lines": [
+            "The saved destination did not acknowledge the message. That is all the record proves. It does not show whether a phone rang, or whether other staff elsewhere were on duty."
+          ],
+          "links": [
+            {
+              "fileId": "call",
+              "label": "/OPERATIONS/CALL_QUEUE.LOG"
+            },
+            {
+              "fileId": "maintenance",
+              "label": "/OPERATIONS/SHIFT_HANDOVER.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "call",
+          "maintenance"
+        ],
+        "beforeEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ]
+      },
+      {
+        "input": "Can I see the messages?",
+        "output": {
+          "lines": [
+            "The records show Service 006 generated an alert. The message system tried the destination saved for that alert: the old night desk. The record does not tell us that a person placed a telephone call.",
+            "OPENED: Unanswered call",
+            "Saved: 2003-11-06 02:13"
+          ],
+          "code": "ok",
+          "truth": "record",
+          "links": []
+        },
+        "opened": "call",
+        "sources": [
+          "call"
+        ],
+        "beforeEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ]
+      },
+      {
+        "input": "What is a report?",
+        "output": {
+          "lines": [
+            "It is a request for someone at Meridian to check two records that do not agree. It does not change the equipment or grant you access to private files.",
+            "I can show the records that would go into the report before you decide whether to send it."
+          ],
+          "links": [
+            {
+              "fileId": "authorization",
+              "label": "/ADMIN/CLOSURE_LIST.TXT"
+            },
+            {
+              "fileId": "call",
+              "label": "/OPERATIONS/CALL_QUEUE.LOG"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "authorization",
+          "call"
+        ],
+        "beforeEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ]
+      },
+      {
+        "input": "Please send a report",
+        "output": {
+          "lines": [
+            "I can prepare a read-only report containing the comparison and its sources. You can review it before I submit it. Reporting does not change any running service.",
+            "REPORT PREVIEW: the September 2001 closure filing, the retained November 2003 service observation, and the unanswered messages to the old night desk.",
+            "Nothing has been sent. To submit this packet, say SEND REPORT. To keep reading, leave it here."
+          ],
+          "links": [
+            {
+              "fileId": "authorization",
+              "label": "/ADMIN/CLOSURE_LIST.TXT"
+            },
+            {
+              "fileId": "call",
+              "label": "/OPERATIONS/CALL_QUEUE.LOG"
+            },
+            {
+              "fileId": "maintenance",
+              "label": "/OPERATIONS/SHIFT_HANDOVER.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "authorization",
+          "INFO:006",
+          "call",
+          "maintenance"
+        ],
+        "beforeEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ]
+      },
+      {
+        "input": "SEND REPORT",
+        "output": {
+          "lines": [
+            "The report was accepted for checking. That confirms intake, not that a doctor has read it or released private information."
+          ],
+          "links": [
+            {
+              "fileId": "authorization",
+              "label": "/ADMIN/CLOSURE_LIST.TXT"
+            },
+            {
+              "fileId": "call",
+              "label": "/OPERATIONS/CALL_QUEUE.LOG"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "authorization",
+          "call"
+        ],
+        "beforeEvents": [
+          "closure-compared",
+          "notifications-traced"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced",
+          "audit-queued",
+          "audit-accepted"
+        ]
+      },
+      {
+        "input": "Who will answer?",
+        "output": {
+          "lines": [
+            "I dont have a verified record that answers that. You can ask about the sources already available to this connection."
+          ],
+          "links": [],
+          "code": "notice",
+          "truth": "withheld"
+        },
+        "opened": null,
+        "sources": [
+          "authorization",
+          "call"
+        ],
+        "beforeEvents": [
+          "closure-compared",
+          "notifications-traced",
+          "audit-queued",
+          "audit-accepted"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced",
+          "audit-queued",
+          "audit-accepted"
+        ]
+      },
+      {
+        "input": "Call a doctor",
+        "output": {
+          "lines": [
+            "CASE REVIEW / AUTHENTICATED CLINICAL CORRESPONDENCE",
+            "FROM: DR HELEN MARSH",
+            "",
+            "I was notified of the discrepancy in the legacy continuity records.",
+            "I have reviewed the source dates and the clinical support obligation",
+            "behind the unresolved release.",
+            "",
+            "You did not receive authority to operate that equipment.",
+            "I am authorizing a limited safety-review summary because your retained",
+            "external record may help us verify a fault our internal reviews missed.",
+            "The full clinical chart will not be released through R-02.",
+            "",
+            "LIMITED CLINICAL DISCLOSURE / AUTHORIZED EXTRACT",
+            "CASE: N4-17",
+            "PATIENT: ANNA VOSS",
+            "HISTORICAL ROLE: HEAD RESEARCHER, ADVANCED NEURAL INTERFACES",
+            "",
+            "The 1996 event caused persistent neural-regulation injury.",
+            "Experimental emergency compensation remains in use.",
+            "The ordinary personnel register did not contain this clinical association.",
+            "Case clock: 06 NOV 2003 / 18:20",
+            "Permitted extracts: NE-101, NE-103, NE-104, NE-105, NE-106. OPEN their titles or paths in the records browser.",
+            "REVIEW ADAPTIVE REFERENCE / REVIEW FALLBACKS requests the authorized technical and clinic review."
+          ],
+          "links": [],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "authorization",
+          "call"
+        ],
+        "beforeEvents": [
+          "closure-compared",
+          "notifications-traced",
+          "audit-queued",
+          "audit-accepted"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced",
+          "audit-queued",
+          "audit-accepted",
+          "human-read",
+          "clinical-approved"
+        ]
+      },
+      {
+        "input": "What happened to Anna?",
+        "output": {
+          "lines": [
+            "Anna volunteered for a neural-interface demonstration in 1996. A brief improvement was recorded. The expanded test then caused serious injury, and emergency support kept her alive."
+          ],
+          "links": [
+            {
+              "fileId": "NE-103",
+              "label": "/RESEARCH/NEURAL/N4_1996_EVENT.TXT"
+            },
+            {
+              "fileId": "NE-104",
+              "label": "/CLINICAL/REVIEWS/VOSS_1996_EMERGENCY.TXT"
+            }
+          ],
+          "code": "ok",
+          "truth": "record"
+        },
+        "opened": null,
+        "sources": [
+          "NE-103",
+          "NE-104"
+        ],
+        "beforeEvents": [
+          "closure-compared",
+          "notifications-traced",
+          "audit-queued",
+          "audit-accepted",
+          "human-read",
+          "clinical-approved"
+        ],
+        "afterEvents": [
+          "closure-compared",
+          "notifications-traced",
+          "audit-queued",
+          "audit-accepted",
+          "human-read",
+          "clinical-approved"
+        ]
+      }
+    ],
+    "finalEvents": [
+      "closure-compared",
+      "notifications-traced",
+      "audit-queued",
+      "audit-accepted",
+      "human-read",
+      "clinical-approved"
+    ]
+  }
+}

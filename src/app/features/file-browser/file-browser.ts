@@ -11,7 +11,7 @@ export class FileBrowser {
     readonly query = signal('');
     readonly folders = computed(() => !this.query().trim() ? DIRECTORIES.filter(path => path !== '/' && (path.slice(0, path.lastIndexOf('/')) || '/') === this.session.state().currentDirectory && this.session.files().some(f => f.path.startsWith(path + '/'))) : []);
     readonly files = computed(() => this.query().trim() ? this.session.files().filter(f => `${f.id} ${f.title} ${f.path} ${f.body}`.toLowerCase().includes(this.query().trim().toLowerCase())) : this.session.files().filter(file => file.path.slice(0, file.path.lastIndexOf('/')) === this.session.state().currentDirectory));
-    readonly descriptions: Record<string, string> = { '/OPERATIONS': 'Calls, staff mail & live monitor', '/ARCHIVE': 'Attachments & saved copies', '/ADMIN': 'Office notices & closure records', '/SYSTEM': 'Terminal controls' };
+    readonly descriptions: Record<string, string> = { '/OPERATIONS': 'After-hours desk, staff correspondence & service history', '/ARCHIVE': 'Attachments & saved copies', '/ADMIN': 'Company, office transfer & closure records', '/SYSTEM': 'Terminal controls', '/PERSONNEL': 'Historical work directory' };
     up(): void {
         const path = this.session.state().currentDirectory;
         this.session.directory(path.slice(0, path.lastIndexOf('/')) || '/');

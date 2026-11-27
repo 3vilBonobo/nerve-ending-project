@@ -22,6 +22,11 @@ export interface Interpretation {
     method?: 'deterministic' | 'semantic' | 'ollama';
 }
 export interface QueryContext {
+    lastPerson?: string;
+    lastLocation?: string;
+    lastService?: string;
+    lastRecord?: string;
+    scenarioEvents?: readonly string[];
     lastTopic?: string;
     lastFileId?: string;
     lastIntent?: QueryIntent;
@@ -80,6 +85,7 @@ export interface TerminalEntry extends TerminalOutput {
     input: string;
 }
 export interface GameState extends StoryState {
+    language?: import('./investigation/language-memory').LanguageMemory;
     schemaVersion: 5 | 6;
     scenario?: import('./state/scenario-state').ScenarioState;
     investigation: OpeningInvestigation;

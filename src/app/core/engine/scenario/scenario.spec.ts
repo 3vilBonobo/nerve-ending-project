@@ -34,7 +34,7 @@ describe('v1.0 normal playable routes and literal sources', () => {
         expect(s.scenario?.events.filter(e => e === 'human-procedure-executed')).toHaveLength(outcome === 'severance' ? 1 : 0);
         const report = SCENARIO_FILES.find(f => f.id === (outcome === 'severance' ? 'NE-115' : 'NE-116'))!;
         expect(s.terminalHistory.at(-1)?.lines.join('\n')).toContain(report.body);
-        for (const input of ['CONFIRM OPERATION', 'MAINTAIN SUPPORT', 'SUBMIT SEPARATION WITNESS', 'SHOW SIGNATURES', 'RUN BLIND CONTROLS'])
+        for (const input of ['CONFIRM OPERATION', 'MAINTAIN SUPPORT', 'SUBMIT SEPARATION WITNESS', 'SHOW SIGNATURES', 'REQUEST READINESS REVIEW', 'RUN BLIND CONTROLS'])
             expect(runInput(s, input).state.scenario).toEqual(s.scenario);
         expect(runInput(s, 'OPEN Office notice').openFileId).toBe('company');
         expect(runInput(s, `OPEN ${report.path}`).openFileId).toBe(report.id);
@@ -42,7 +42,7 @@ describe('v1.0 normal playable routes and literal sources', () => {
         expect(body(s, 'Will Mara die?')).toContain(report.body);
     });
     it('opens the literal incident without concluding or changing permissions', () => {
-        const s = play(['COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'REPORT DISCREPANCY', 'REQUEST CLINICAL REVIEW']);
+        const s = play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'Compare the notification sources', 'REPORT DISCREPANCY', 'SEND REPORT', 'REQUEST CLINICAL REVIEW']);
         const r = runInput(s, 'READ /RESEARCH/NEURAL/N4_1996_EVENT.TXT');
         expect(r.openFileId).toBe('NE-103');
         expect(r.state.scenario).toEqual({ ...s.scenario, observations: [...s.scenario!.observations!, expect.objectContaining({ sourceId: 'NE-103', scope: 'authorized-extract' })] });
@@ -65,7 +65,7 @@ describe('v1.0 normal playable routes and literal sources', () => {
             expect(s.scenario?.events).toEqual([]);
             expect(s.scenario?.liveService006Observed).toBe(true);
             expect(s.scenario?.historicClosureObserved).toBe(true);
-            expect(play(['COMPARE SERVICES'], s).scenario?.events).toEqual(['closure-compared']);
+            expect(play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES'], s).scenario?.events).toEqual(['closure-compared']);
         }
         const old = play(['OPEN Service 006', 'LOG 006', 'OPEN Closure list']);
         expect(old.scenario?.liveService006Observed).toBe(false);
@@ -92,10 +92,13 @@ describe('scope, case clock and human authority', () => {
         expect(r.state.operating).toEqual(s.operating);
     });
     it('does not authenticate a clinician from intake, a guess, a path or a legacy user role', () => {
-        let s = play(['COMPARE SERVICES', 'REPORT DISCREPANCY']);
-        expect(s.scenario?.events).toEqual(['closure-compared', 'audit-queued', 'audit-accepted']);
+        let s = play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES', 'REPORT DISCREPANCY', 'SEND REPORT']);
+        expect(s.scenario?.events).toEqual(['closure-compared']);
+        expect(s.language?.reportPreviewReady).not.toBe(true);
+        s = play(['TRACE NOTIFICATIONS', 'Compare the notification sources', 'REPORT DISCREPANCY', 'SEND REPORT'], s);
+        expect(s.scenario?.events).toEqual(['closure-compared', 'notifications-traced', 'audit-queued', 'audit-accepted']);
         expect(body(s, 'CHECK REPORT')).toContain('HUMAN READ: NOT YET CONFIRMED');
-        expect(body(s, 'REQUEST CLINICAL REVIEW')).toContain('Trace');
+        expect(inspectFile(s, 'NE-106').output.code).toBe('denied');
         s.permissions = ['clinicalRecordAccess', 'clinicalReleaseAuthorization'];
         s.knowledge = ['annaIdentified'];
         expect(accessibleFiles(s).some(f => f.id === 'patient' || f.id === 'NE-106')).toBe(false);
@@ -105,7 +108,7 @@ describe('scope, case clock and human authority', () => {
     it('keeps clinical/dependency/core/final projections separate and dated', () => {
         let s = newGame();
         const available = () => accessibleFiles(s).filter(f => f.scenarioScope).map(f => f.id);
-        s = play(['COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'REPORT DISCREPANCY', 'REQUEST CLINICAL REVIEW'], s);
+        s = play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'Compare the notification sources', 'REPORT DISCREPANCY', 'SEND REPORT', 'REQUEST CLINICAL REVIEW'], s);
         expect(caseMilestone(s.scenario!)).toBe(2);
         expect(available()).toEqual(['NE-101', 'NE-103', 'NE-104', 'NE-105', 'NE-106']);
         s = play(['REVIEW ADAPTIVE REFERENCE'], s);
@@ -121,7 +124,7 @@ describe('scope, case clock and human authority', () => {
         expect(caseMilestone(s.scenario!)).toBe(5);
         expect(available()).toContain('NE-112');
         expect(available()).not.toContain('NE-113');
-        s = play(['SHOW SIGNATURES'], s);
+        s = play(['SHOW SIGNATURES', 'REQUEST READINESS REVIEW'], s);
         expect(available()).toContain('NE-113');
         expect(available()).not.toContain('NE-114');
         s = play(['REVIEW RISKS'], s);
@@ -153,7 +156,7 @@ describe('initiative, refusal, deferral, confirmation and saves', () => {
         s = restored(s);
         if (input === 'I dont know')
             s = play(['Yes please'], s);
-        s = play([input, 'RUN BLIND CONTROLS', 'REQUEST INDEPENDENT REVIEW', 'SHOW SIGNATURES', 'REVIEW RISKS', 'MAINTAIN SUPPORT', 'CONFIRM OPERATION'], s);
+        s = play([input, 'RUN BLIND CONTROLS', 'REQUEST INDEPENDENT REVIEW', 'SHOW SIGNATURES', 'REQUEST READINESS REVIEW', 'REVIEW RISKS', 'MAINTAIN SUPPORT', 'CONFIRM OPERATION'], s);
         expect(s.scenario?.outcome).toBe('continuation');
     });
     it('offers once, restores a deferred question, never loops or makes philosophical answers clinical', () => {

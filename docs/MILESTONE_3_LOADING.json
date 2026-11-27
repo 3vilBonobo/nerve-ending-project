@@ -1,0 +1,26 @@
+{
+  "unit": "bytes; decimal kB = bytes / 1000",
+  "baseline": {
+    "initialBytes": 849943,
+    "allAppJsCssBytes": 1246398,
+    "optionalWorkerBytes": 380749,
+    "optionalUiChunksBytes": 15706,
+    "serviceWorkerBytes": 84828
+  },
+  "final": {
+    "initialBytes": 848830,
+    "allAppJsCssBytes": 1239471,
+    "optionalWorkerBytes": 374935,
+    "optionalUiChunksBytes": 15706,
+    "serviceWorkerBytes": 84828
+  },
+  "finalPrefetchAssetBytes": 1559830,
+  "finalPrefetchAssetCount": 17,
+  "modelAssetsBytes": 50086610,
+  "notes": [
+    "App JS/CSS union includes the optional worker and UI chunks exactly once.",
+    "Service-worker prefetch also downloads root lazy chunks and the worker, despite runtime lazy execution.",
+    "Optional model assets are separate and unchanged; optional-model-on behavior was not browser-tested.",
+    "Estimated initial transfer: baseline 224.45 kB; final 225.16 kB. Smaller raw representation is slightly less compressible."
+  ]
+}

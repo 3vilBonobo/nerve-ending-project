@@ -8,6 +8,7 @@ import { scenarioHint, scenarioInteraction } from '../scenario/scenario';
 import { serviceDetails, serviceLog } from '../services/services';
 import { motherTopic } from '../../interpretation/conversation/mother-routing';
 import { disclosureAllowed, motherConversation } from './mother-conversation';
+import { PLAIN_FAMILIES } from '../../interpretation/plain-language/author-pack';
 /** Explicit allowlist. Legacy answerDialogue is never called from this adapter. */
 const previous = (s: GameState) => s.terminalHistory.at(-1);
 export function freshConversation(state: GameState, input: string, predicted?: Interpretation): Transition | undefined {
@@ -19,7 +20,7 @@ export function freshConversation(state: GameState, input: string, predicted?: I
     if (/\b(?:restart|restarted|reboot|boot back up)\b/i.test(input) && (/\b006\b/.test(input) || state.lastTopic === 'service-006'))
         return { state, output: { lines: ['RETAINED LOG 006 / 02 NOV 2003', '03:14:07 Stop requested / scheduled maintenance', '03:14:08 Service stopped', '03:14:09 Service restarted automatically', 'These events do not establish who requested the restart.'], links: [], code: 'ok', truth: 'record' }, resolvedInterpretation: { intent: 'ask_service_status', provider: 'fallback', method: 'deterministic', entityId: 'service-006', needsClarification: false } };
     const literal = freshTopic(input, state);
-    const allowed = (intent: string): boolean => intent.startsWith('q_fresh_') && FRESH_TOPICS.some(row => freshIntent(row[0]) === intent) || intent in LEGACY_FRESH_BRIDGE || !!motherTopic(intent) && disclosureAllowed(state, motherTopic(intent)!.gate);
+    const allowed = (intent: string): boolean => intent.startsWith('q_plain_') && PLAIN_FAMILIES.some(f=>f.intent===intent&&disclosureAllowed(state,f.gate)) || intent.startsWith('q_fresh_') && FRESH_TOPICS.some(row => freshIntent(row[0]) === intent) || intent in LEGACY_FRESH_BRIDGE || !!motherTopic(intent) && disclosureAllowed(state, motherTopic(intent)!.gate);
     const emit = (topic: string, lines: string[], query?: Interpretation, links: Transition['output']['links'] = []): Transition => ({
         state: { ...state, lastTopic: topic === 'sources' || topic === 'clarify' || topic === 'repeat' ? state.lastTopic : `fresh:${topic}`, lastIntent: query?.intent ?? `q_fresh_${topic}`, pendingClarification: undefined },
         output: { lines, links, code: 'ok', truth: 'record' }, resolvedInterpretation: query ?? { intent: `q_fresh_${topic}`, provider: 'fallback', method: 'deterministic', needsClarification: false },
@@ -32,7 +33,7 @@ export function freshConversation(state: GameState, input: string, predicted?: I
     if (choice && motherTopic(choice.intent))
         return motherConversation(state, pending!.input, query);
     if (!literal && query?.needsClarification) {
-        const choices = query.choices?.filter(choice => allowed(choice.intent)).map(choice => ({ intent: choice.intent, label: motherTopic(choice.intent)?.examples[0] ?? (LEGACY_FRESH_BRIDGE[choice.intent] ?? choice.intent.replace('q_fresh_', '')).replaceAll('_', ' ') }));
+        const choices = query.choices?.filter(choice => allowed(choice.intent)).map(choice => ({ intent: choice.intent, label: motherTopic(choice.intent)?.examples[0] ?? PLAIN_FAMILIES.find(f=>f.intent===choice.intent)?.examples[0] ?? (LEGACY_FRESH_BRIDGE[choice.intent] ?? choice.intent.replace('q_fresh_', '')).replaceAll('_', ' ') }));
         if (choices?.length) {
             const safe = { ...query, choices };
             return { state: { ...state, pendingClarification: { input, interpretation: safe } }, resolvedInterpretation: safe, output: { lines: ['Which subject do you mean?', ...choices.map((choice, i) => `${i + 1}. ${choice.label}`), 'You can also ask a different question.'], links: [], code: 'notice', truth: 'system' } };

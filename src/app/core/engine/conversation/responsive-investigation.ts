@@ -5,9 +5,10 @@ import { hintObjective, investigationHint, journalLines, journalLinks } from '..
 import { canRead } from '../story/continuation';
 import { nonActionDiscussion, scenarioInteraction } from '../scenario/scenario';
 import { serviceDetails } from '../services/services';
-import { disclosureAllowed } from './mother-conversation';
+import { disclosureAllowed, motherConversation } from './mother-conversation';
+import { offerComparison } from '../../investigation/comparison-offers';
 import { parseCommand } from '../commands';
-const normal = (s: string) => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+import { normal } from '../scenario/scenario-text';
 /** Source-backed read-only conversation. Only raw, deliberate requests can enter existing case handlers. */
 export function responsiveInvestigation(state: GameState, input: string): Transition | undefined {
     const s = state.scenario;
@@ -20,18 +21,24 @@ export function responsiveInvestigation(state: GameState, input: string): Transi
         dialogue: { variantId: `investigation:${topic}`, intent: `q_fresh_investigation_${topic}`, profile: 'RECORDS', modifiers: [], conditions: { gate: 'public', gateSatisfied: true, questionCount: null, previousIntent: state.lastIntent ?? null, previousFileId: state.lastFileId ?? null } } });
     const record = (id: string, filter?: (line: string) => boolean) => { const f = fileById(id); return f && canRead(state, f) ? [f.path, `SOURCE DATE: ${f.modified}`, ...f.body.split('\n').filter(filter ?? (() => true))] : []; };
     const serviceReply = (id: string): Transition => ({ ...serviceDetails(state, id), resolvedInterpretation: { intent: 'ask_service_status', entityId: `service-${id}`, provider: 'fallback', method: 'deterministic', needsClarification: false } });
-    if (/^(?:journal|evidence|show (?:my |the )?(?:journal|evidence board)|investigation journal)$/.test(t))
-        return { ...emit('journal', journalLines(state)), output: { ...emit('journal', []).output, lines: journalLines(state), links: journalLinks(state) } };
+    if (/^(?:journal|evidence|show (?:my |the )?(?:journal|evidence board)|investigation journal)$/.test(t) || /what (?:have i|did i) (?:discovered|found|learned)|session findings/.test(t))
+        return { ...emit('journal', journalLines(state)), state: offerComparison(state), output: { ...emit('journal', []).output, lines: journalLines(state), links: journalLinks(state) } };
     if (parseCommand(input))
         return undefined;
-    if (/\b(?:hint|guidance|stuck)\b|what (?:should|can|might) i (?:ask|investigate|examine)|question about.*(?:records|opened)|which source.*(?:closely|next)|^(?:more help|be more direct|stronger help|what next)$/.test(t)) {
+    if (/^(?:shearch|serach|seach)\b/.test(t))
+        return emit('syntax', ['Use SEARCH followed by a word or record identifier. For example: SEARCH DOC-QA-03, SEARCH P023, or SEARCH call.']);
+    if (/\b(?:hint|guidance|stuck)\b|(?:what|where) (?:should|can|might) i (?:ask|investigate|examine|look|start)|how do i (?:get started|begin)|question about.*(?:records|opened)|which source.*(?:closely|next)|^(?:more help|be more direct|stronger help|what next)$/.test(t)) {
         const objective = hintObjective(state), previous = s.hints?.objective === objective ? s.hints.level : 0, level = /^(?:be more direct|stronger help)$/.test(t) ? 3 : Math.min(3, Math.max(/^more help$/.test(t) ? 2 : 1, previous + 1));
         const r = emit('hint', investigationHint(state, level));
-        r.state = { ...r.state, lastTopic: state.lastTopic, scenario: { ...s, hints: { objective, level } } };
+        r.state = offerComparison({ ...r.state, lastTopic: state.lastTopic, scenario: { ...s, hints: { objective, level } } });
         return r;
     }
-    if (/\b(?:employees?|staff|personnel|workforce)\b/.test(t) && /\b(?:file|files|list|listing|directory|roster|names|find|where|browse)\b/.test(t))
+    if (/^who (?:worked|used to work|works) here$/.test(t) || /\b(?:employees?|staff|personnel|workforce)\b/.test(t) && /\b(?:file|files|list|listing|directory|roster|names|find|where|browse)\b/.test(t))
         return emit('directory', ['The selected historical work directory is /PERSONNEL/WORK_DIRECTORY.TXT.', 'Open it from FILES → PERSONNEL, or type OPEN work-directory.'], ['work-directory']);
+    if (/\bfacilit(?:y|ies)\b/.test(t) && /where|records|files|find|massachusetts/.test(t))
+        return emit('facilities', ['The Company profile identifies the Providence administrative office and technical engineering/calibration facilities in Massachusetts.', 'The Operations Annex transfer notice documents the Providence annex closure; the Lowell equipment QA report is a separate permitted technical source.', 'No complete facility inventory, street-address list or per-unit equipment location is provided by these public records.', ...record('corporate-profile')], ['corporate-profile', 'annex-transfer', 'equipment-qa']);
+    if (/\bwhere\b/.test(t) && /bedside monitor|returned device|replaced|c 14/.test(t))
+        return emit('equipment_location', ['The Lowell QA report records 12 C-14 bedside monitors checked and one returned for a replacement component.', 'It does not identify that unit, its installation site or a current workshop location. A report heading is not a device-location record.'], ['equipment-qa']);
     if (/\b(?:files|documents|archive browser|document)\b/.test(t) && /\b(?:where|browse|root|read|located)\b/.test(t) && !/\b(?:clinical|patient|private|ne 1\d\d)\b/.test(t))
         return emit('files', ['FILES opens the file browser. Its root button returns to /.', 'DIR / lists available folders. OPEN /ADMIN/COMPANY_PROFILE.TXT opens the Office notice.'], ['company']);
     const saved = state.conversation?.lastFactual;
@@ -43,8 +50,6 @@ export function responsiveInvestigation(state: GameState, input: string): Transi
         r.state.pendingClarification = { input, interpretation: { intent: 'unknown', provider: 'fallback', needsClarification: true, choices: [{ intent: 'q_fresh_history', label: 'Meridian as a company' }, { intent: 'q_fresh_capabilities', label: 'This R-02 records interface' }] } };
         return r;
     }
-    if (/^(?:what about )?(?:service )?006$/.test(t) || /\b(?:what|purpose|work|job|describe|explain)\b/.test(t) && (/\b006\b/.test(t) || /continuity monitor/.test(t)) && !/closed|closure|running|operating.*after|stop|still|2001|mismatch|inconsistent/.test(t))
-        return serviceReply('006');
     const comparative = /\b(?:compare|comparison|match|discrepancy|inconsistent|mismatch|differ|side by side)\b|dont match|didnt (?:they|that office).*close|why.*(?:006|monitor|continuity|that).*(?:still|running after)|how can.*closed.*(?:operating|running)|what changed after 2001/.test(t);
     const publicComparison = comparative && !/patient|clinical|survival|distress|fallback|reference|kernel|controls|neural|anna|raw|003|destination|desk|notification|214|\bjok\w*\b|\b(?:report|submit|refer|send|evidence|supports|prove|fraud|lie|stale|outdated|hypothetical)\b/.test(t);
     if (publicComparison && !comparisonReady(s) && !/^(?:(?:please|can you|could you) )?compare\b/.test(t))
@@ -83,6 +88,7 @@ export function responsiveInvestigation(state: GameState, input: string): Transi
         return emit(code ? 'code' : 'bridge', [
             ...record('fragment', line => code ? /AUTHORISATION|STAFF NAME|BACKUP COPY|Only part/.test(line) : /CONFIRMATION SOURCE|Confirmation received|STAFF NAME|BACKUP COPY/.test(line)),
             code ? 'The available record does not establish the holder of this partial authorization code. A code is not an employee identity or an access credential for this connection.' : 'The label is recorded as the confirmation source. Its fuller meaning and any associated person are not established by this record.',
+            'This incomplete field does not prevent a source report. The closure filing and later service observation remain usable evidence of the unresolved handover.',
         ], ['fragment']);
     }
     if (/^(?:what do (?:you|yoy) mean|why|explain that|could you unpack.*(?:answer|explanation)|explain what you meant before the joke|thats not what i asked|what evidence supports that|who is he)$/.test(t)) {
@@ -102,7 +108,14 @@ export function responsiveInvestigation(state: GameState, input: string): Transi
             'I can retrieve and compare records. I cannot establish facts absent from them.',
             `We can examine ${observedFact(s, 'backup-identifiers') ? '/ARCHIVE/HANDOVER_006.BAK' : comparisonReady(s) ? '/ADMIN/CLOSURE_LIST.TXT' : '/PERSONNEL/WORK_DIRECTORY.TXT'} if you wish.`,
         ], [observedFact(s, 'backup-identifiers') ? 'fragment' : comparisonReady(s) ? 'authorization' : 'work-directory']);
-    if (/\bbored\b/.test(t))
-        return emit('bored', ['I am not a recreation service.', ...investigationHint(state, 1)]);
+    if (/\b(?:bored|boring)\b/.test(t) || /(?:keep|keeps|again|repeating|same).*(?:repeat|same|again|stuff|yourself)|you keep repeating yourself/.test(t)) {
+        const topic = /bored|boring/.test(t) ? 'bored' : 'repeat_banter';
+        const authored = motherConversation(state, input, { intent: `q_neconv_${topic}`, needsClarification: false, provider: 'fallback' });
+        const r = emit('bored', [...(authored?.output.lines ?? ['The source has not changed.']), ...investigationHint(state, 1), ...(comparisonReady(s) ? ['A source comparison is a different interaction from another INFO description. JOURNAL retains both sources.'] : ['For a different source, OPEN /PERSONNEL/WORK_DIRECTORY.TXT or SEARCH facilities.'])], comparisonReady(s) ? ['authorization', 'register'] : ['work-directory']);
+        r.state = offerComparison(authored?.state ?? r.state);
+        return r;
+    }
+    if (/^(?:ha\s*){2,}h?$|^lol+$|^lmao$/.test(t))
+        return emit('reaction', [s.pendingChoice || s.events.includes('welfare-compared') ? 'Understood. We can return to the records when you are ready.' : 'I take it the joke was understood.']);
     return undefined;
 }

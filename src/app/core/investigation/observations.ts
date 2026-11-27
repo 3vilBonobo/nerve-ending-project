@@ -15,6 +15,7 @@ const fileFacts: Record<string, SourceFact[]> = {
     register: ["running-006", "destination-214"],
     call: ["destination-214", "unacknowledged"],
     maintenance: ["retired-desk"],
+    'lin-handover': ["retired-desk"],
     fragment: ["backup-identifiers", "unacknowledged"],
 };
 export const observations = (s: ScenarioState): readonly SourceObservation[] => s.observations ?? [];
@@ -51,14 +52,16 @@ export function serviceObservation(kind: "STATUS" | "INFO" | "LOG", id = "006"):
 /** Called only after an actual successful read. Listings, guesses and links do not call this. */
 export function observeSource(state: GameState, o: SourceObservation | undefined): GameState {
     const s = state.scenario;
-    if (!s || !o || observations(s).some((old) => old.sourceId === o.sourceId))
+    if (!s || !o)
         return state;
+    const previous = observations(s).find(old => old.sourceId === o.sourceId);
+    if (previous && o.facts.every(fact => previous.facts.includes(fact))) return state;
+    const retained = { ...o, facts: [...new Set([...(previous?.facts ?? []), ...o.facts])] };
     return {
         ...state,
-        ...(fileById(o.sourceId) ? { viewedFileIds: [...new Set([...state.viewedFileIds, o.sourceId])] } : {}),
         scenario: {
             ...s,
-            observations: [...observations(s), o],
+            observations: previous ? observations(s).map(old => old.sourceId === o.sourceId ? retained : old) : [...observations(s), retained],
             historicClosureObserved: s.historicClosureObserved || o.facts.includes("closure-006"),
             liveService006Observed: s.liveService006Observed ||
                 (o.scope === "service-snapshot" && o.facts.includes("running-006")),
@@ -109,17 +112,22 @@ export function restoreObservations(s: ScenarioState, value: unknown, viewed: re
             ? serviceObservation("STATUS")
             : match
                 ? serviceObservation(match[1] as "INFO" | "LOG", match[2])
-                : allowed.includes(id) && viewed.includes(id)
+                : allowed.includes(id)
                     ? fileObservation(id)
                     : undefined;
-        if (o && !restored.some((old) => old.sourceId === id))
-            restored.push(o);
+        if (o && !restored.some((old) => old.sourceId === id)) {
+            const facts = (raw as { facts?: unknown }).facts;
+            restored.push(Array.isArray(facts) ? { ...o, facts: o.facts.filter(fact => facts.includes(fact)) } : o);
+        }
     }
     // Old v6 saves retain their real opened public records without requiring another read.
     for (const id of viewed) {
         const o = allowed.includes(id) ? fileObservation(id) : undefined;
-        if (o && !restored.some((old) => old.sourceId === id))
-            restored.push(o);
+        if (o) {
+            const existing = restored.findIndex(old => old.sourceId === id);
+            if (existing < 0) restored.push(o);
+            else restored[existing] = o;
+        }
     }
     s.observations = restored;
 }

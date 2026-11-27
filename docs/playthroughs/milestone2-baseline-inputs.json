@@ -1,0 +1,10 @@
+[
+  "What is this company?", "Who worked here?", "OPEN work-directory", "What should I look at?", "STATUS",
+  "Why does the monitor need to keep running?", "Show me the older administrative records", "DIR /ADMIN", "OPEN Closure list",
+  "These two records disagree", "yes", "Why are you treating a closed service as normal?", "Where do its warnings go?", "Show me those records together", "yes",
+  "Could someone investigate this?", "Please send a report", "SEND REPORT", "Ask the responsible reviewer to examine these sources", "Ask the responsible reviewer to examine the sources",
+  "What happened to Anna?", "Did she agree to this?", "Is keeping her alive the same as helping her?", "OPEN NE-105", "Can a backup replace her?",
+  "Please review whether a fallback can replace her", "Review fallbacks", "Does she feel pain?", "yes", "You can preserve life without knowing whether she wants it",
+  "How can we test whether the signals mean anything?", "both", "What should I look at?", "Run blind controls", "Can an independent doctor review the measurements?", "Request independent review",
+  "Who signed this?", "Request readiness review", "What happens to the other people if the reference is withdrawn?", "Review risks", "I want to wait", "What if a replacement never comes?", "Resume review", "Maintain support", "CONFIRM OPERATION"
+]

@@ -1,0 +1,34 @@
+{
+  "result": "PASS",
+  "changedOutsideAutomationSinceSnapshot": [],
+  "automationFiles": [
+    "automation/checkpoints/00-baseline.json",
+    "automation/checkpoints/00.json",
+    "automation/config.json",
+    "automation/evaluation/checkpoint-00.json",
+    "automation/evaluation/result.schema.json",
+    "automation/playthroughs/baseline-browser.md",
+    "automation/playthroughs/baseline-engine.json",
+    "automation/playthroughs/baseline-engine.md",
+    "automation/playthroughs/README.md",
+    "automation/prompts/roles.json",
+    "automation/README.md",
+    "automation/reports/00-01-result.json",
+    "automation/reports/00-01-stderr.txt",
+    "automation/reports/assessment.md",
+    "automation/reports/canon-inventory.json",
+    "automation/reports/checkpoint-00.md",
+    "automation/reports/failures.json",
+    "automation/reports/repository-inventory.json",
+    "automation/state.json",
+    "scripts/automation/baseline.mjs",
+    "scripts/automation/finalize.mjs",
+    "scripts/automation/orchestrator.mjs",
+    "scripts/automation/orchestrator.test.mjs",
+    "AGENTS.md"
+  ],
+  "modifiedExistingFilesByThisCheckpoint": [
+    "package.json"
+  ],
+  "note": "Baseline was captured after additive package scripts; its existing user script changes were preserved. No source, narrative, fixture or public asset changed during diagnosis."
+}

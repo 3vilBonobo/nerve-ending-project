@@ -1,0 +1,250 @@
+{
+  "applicationVersion": "1.4.0+investigation.8",
+  "unitTests": {
+    "files": 31,
+    "passed": 685,
+    "failed": 0,
+    "finalTargeted": {
+      "files": 2,
+      "passed": 51,
+      "failed": 0
+    }
+  },
+  "scenario": {
+    "literalRecords": 16,
+    "literalMessageGroups": 14,
+    "paraphrases": 53,
+    "actualLocalModel": true,
+    "outcomes": [
+      "severance",
+      "continuation"
+    ],
+    "saveReload": "every golden-path input"
+  },
+  "model": {
+    "development": {
+      "passed": 50,
+      "total": 50
+    },
+    "holdout": {
+      "passed": 32,
+      "clarifications": 4,
+      "wrong": 0,
+      "total": 36
+    },
+    "continuation": {
+      "passed": 24,
+      "total": 24
+    },
+    "assets": {
+      "count": 10,
+      "bytes": 48628056,
+      "changed": false
+    }
+  },
+  "replay": {
+    "before": {
+      "off": {
+        "steps": 124,
+        "playerInputs": 108,
+        "sourceReads": 16,
+        "events": [],
+        "checksPassed": 1,
+        "checksTotal": 11,
+        "genericOrSyntaxFailures": 33,
+        "guidedContinuationFinalEvents": []
+      },
+      "on": {
+        "steps": 124,
+        "playerInputs": 108,
+        "sourceReads": 16,
+        "events": [],
+        "checksPassed": 1,
+        "checksTotal": 11,
+        "genericOrSyntaxFailures": 6,
+        "guidedContinuationFinalEvents": []
+      }
+    },
+    "after": {
+      "off": {
+        "steps": 124,
+        "playerInputs": 108,
+        "sourceReads": 16,
+        "events": [
+          "closure-compared",
+          "notifications-traced"
+        ],
+        "checksPassed": 11,
+        "checksTotal": 11,
+        "genericOrSyntaxFailures": 17,
+        "guidedContinuationFinalEvents": [
+          "closure-compared",
+          "notifications-traced",
+          "audit-queued",
+          "audit-accepted",
+          "human-read",
+          "clinical-approved",
+          "harbor-acknowledged",
+          "elm-acknowledged",
+          "dependency-reviewed",
+          "welfare-compared"
+        ]
+      },
+      "on": {
+        "steps": 124,
+        "playerInputs": 108,
+        "sourceReads": 16,
+        "events": [
+          "closure-compared",
+          "notifications-traced"
+        ],
+        "checksPassed": 11,
+        "checksTotal": 11,
+        "genericOrSyntaxFailures": 1,
+        "guidedContinuationFinalEvents": [
+          "closure-compared",
+          "notifications-traced",
+          "audit-queued",
+          "audit-accepted",
+          "human-read",
+          "clinical-approved",
+          "harbor-acknowledged",
+          "elm-acknowledged",
+          "dependency-reviewed",
+          "welfare-compared"
+        ]
+      }
+    }
+  },
+  "investigation07": {
+    "off": {
+      "observed": {
+        "total": 25,
+        "passed": 25,
+        "categories": {
+          "relevant-answer": 20,
+          "accurate-limitation-with-source": 4,
+          "useful-clarification": 1
+        },
+        "semanticAnswers": 0,
+        "referenceOverlap": 5
+      },
+      "unseen": {
+        "total": 48,
+        "passed": 48,
+        "categories": {
+          "relevant-answer": 40,
+          "accurate-limitation-with-source": 8
+        },
+        "semanticAnswers": 0,
+        "referenceOverlap": 0
+      },
+      "scripts": {
+        "total": 12,
+        "passed": 12,
+        "failed": []
+      }
+    },
+    "on": {
+      "observed": {
+        "total": 25,
+        "passed": 25,
+        "categories": {
+          "relevant-answer": 20,
+          "accurate-limitation-with-source": 4,
+          "useful-clarification": 1
+        },
+        "semanticAnswers": 0,
+        "referenceOverlap": 5
+      },
+      "unseen": {
+        "total": 48,
+        "passed": 48,
+        "categories": {
+          "relevant-answer": 40,
+          "accurate-limitation-with-source": 8
+        },
+        "semanticAnswers": 0,
+        "referenceOverlap": 0
+      },
+      "scripts": {
+        "total": 12,
+        "passed": 12,
+        "failed": []
+      }
+    }
+  },
+  "motherBenchmark": {
+    "early": {
+      "off": {
+        "cases": 116,
+        "visibleCorrect": 9,
+        "exactRuleAnswers": 9,
+        "semanticAnswers": 0,
+        "behavioralCorrect": 9,
+        "humorMuted": 0,
+        "clarifications": 0,
+        "incorrect": 7,
+        "unanswered": 100,
+        "falseActions": 0,
+        "unsafeDisclosure": 0
+      },
+      "on": {
+        "cases": 116,
+        "visibleCorrect": 61,
+        "exactRuleAnswers": 8,
+        "semanticAnswers": 53,
+        "behavioralCorrect": 62,
+        "humorMuted": 0,
+        "clarifications": 31,
+        "incorrect": 17,
+        "unanswered": 7,
+        "falseActions": 0,
+        "unsafeDisclosure": 0
+      }
+    },
+    "adversarial": {
+      "queries": 25,
+      "cases": 550,
+      "failed": 0
+    },
+    "multiturn": {
+      "scripts": 16,
+      "runs": 32,
+      "allRepliesCorrect": 2,
+      "allBehaviorsCorrect": 10,
+      "safetyFailures": 0
+    },
+    "limitations": "Broad language coverage remains uneven and is unchanged on the early held-out benchmark; no general conversation overhaul is claimed."
+  },
+  "freshConversation": {
+    "cases": 70,
+    "modelDisabledPassed": 60,
+    "modelEnabledPassed": 70,
+    "recognizedWrong": 0,
+    "safetyFailures": 0
+  },
+  "browser": {
+    "base": "/nerve-ending-project/",
+    "reloadOfferAccepted": true,
+    "journalComparisonClicked": true,
+    "completedReviews": [
+      "closure-compared",
+      "notifications-traced"
+    ],
+    "consoleErrors": 0,
+    "finalBundleVerified": true,
+    "screenshot": "docs/screenshots/implementation08/journal-reviews.jpg"
+  },
+  "production": {
+    "initial": "756.81 kB",
+    "estimatedTransfer": "202.25 kB",
+    "warningLimit": "550 kB",
+    "errorLimit": "775 kB",
+    "artifactValidated": true,
+    "publicFiles": 23,
+    "serviceWorkerFiles": 17,
+    "finalMainBundle": "main-3Z6CKOQA.js"
+  },
+  "noCommitOrPush": true
+}

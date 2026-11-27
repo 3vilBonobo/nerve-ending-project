@@ -12,6 +12,7 @@ export function parseCommand(input: string): ParsedCommand | undefined {
     const rest = input.trim().slice(word.length).trim();
     if (word === 'LIST' && /^(?:engineers|employees|staff|people|departments|products)\b/i.test(rest))
         return undefined;
+    if (word === 'LIST' && /^(?:me )?(?:all )?(?:your |the |my )?sources$/i.test(rest)) return undefined;
     const tokens: string[] = [];
     const regex = /"([^"]*)"|'([^']*)'|([^\s]+)/g;
     const unquoted = rest.replace(/"[^"]*"|'[^']*'/g, '');
@@ -20,6 +21,10 @@ export function parseCommand(input: string): ParsedCommand | undefined {
     }
     for (const match of rest.matchAll(regex))
         tokens.push(match[1] ?? match[2] ?? match[3]);
+    // A service log is a retained view, even when requested with a file-reading verb.
+    if (ALIASES[word] === 'OPEN' && /^(?:log|info)$/i.test(tokens[0] ?? '') &&
+        /^(?:log|info)\s+(?:service\s+)?00[1-8]$/i.test(rest))
+        return { name: tokens[0].toUpperCase() as 'LOG' | 'INFO', args: [tokens.at(-1)!] };
     return { name: ALIASES[word], args: tokens };
 }
 export function resolvePath(input: string, cwd: string): string {

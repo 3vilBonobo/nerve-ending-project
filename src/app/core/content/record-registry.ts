@@ -3,6 +3,7 @@ import { STORY_FILES } from './story-records';
 import { CORPORATE_FILES } from './corporate-records';
 import { BITMAP_FILES } from './bitmap-records';
 import { SCENARIO_FILES } from './scenario-records';
+import { OPENING_FILES } from './opening-records';
 
 export const DIRECTORIES = ['/', '/OPERATIONS', '/ARCHIVE', '/ADMIN', '/SYSTEM', '/COMMS', '/POLICY', '/FINANCE', '/STAFF', '/PERSONNEL', '/RESEARCH', '/INCIDENT', '/CLINICAL', '/VENDOR', '/CONTROL', '/RESEARCH/NEURAL', '/CLINICAL/REVIEWS', '/CLINICAL/OPERATIONS', '/CLINICAL/EXTERNAL', '/ENGINEERING', '/ENGINEERING/NEURAL', '/AUDIT'] as const;
 // Stable archive IDs and bodies are data, separate from interpretation and progression.
@@ -161,10 +162,14 @@ Original records cannot be edited.`,
   ...STORY_FILES.map(file => ({ ...file, legacyOnly: true })),
   ...SCENARIO_FILES,
   ...CORPORATE_FILES,
+  ...OPENING_FILES,
   ...BITMAP_FILES,
 ];
 export const fileById = (id: string): ArchiveFile | undefined => FILES.find(file => file.id === id);
 export const FILE_ALIASES: Readonly<Record<string, string>> = {
+  'evelyn notes': 'lin-handover', 'evelyn correspondence': 'lin-handover', 'evelyn reports': 'lin-handover',
+  'lin handover': 'lin-handover', 'unfinished handover': 'lin-handover', 'monitoring office': 'night-desk-guide',
+  'night desk guide': 'night-desk-guide', 'after hours desk': 'night-desk-guide',
   'about meridian': 'corporate-profile', 'company profile': 'corporate-profile', 'company information': 'corporate-profile',
   'public directory': 'work-directory', 'work directory': 'work-directory', 'staff directory': 'work-directory',
   'annex transfer': 'annex-transfer', 'office transfer': 'annex-transfer', 'equipment qa': 'equipment-qa',
@@ -177,7 +182,13 @@ export const FILE_ALIASES: Readonly<Record<string, string>> = {
   'start here': 'readme', 'remote access notice': 'readme',
 };
 export function fileByName(value: string): ArchiveFile | undefined {
-  const name = value.toLowerCase().trim().replace(/^the\s+/, '');
-  return fileById(FILE_ALIASES[name] ?? '') ?? FILES.find(file =>
-    [file.id, file.title, file.path, file.path.split('/').pop()].some(candidate => candidate?.toLowerCase() === name));
+  const name = value.toLowerCase().trim().replace(/^the\s+/, '').replace(/\\/g, '/').replace(/^(?:\.\/)+/, '');
+  const alias = fileById(FILE_ALIASES[name] ?? '');
+  if (alias) return alias;
+  const matches = FILES.filter(file => {
+    const basename = file.path.split('/').pop()!.toLowerCase();
+    return [file.id, file.title, file.path, basename, basename.replace(/\.[^.]+$/, ''), file.provenance?.split(' / ')[0]]
+      .some(candidate => candidate?.toLowerCase() === name) || name.includes('/') && file.path.toLowerCase() === '/' + name;
+  });
+  return matches.length === 1 ? matches[0] : undefined;
 }

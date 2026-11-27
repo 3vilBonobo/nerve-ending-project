@@ -11,6 +11,9 @@ import { FRESH_INTENTS, LEGACY_FRESH_BRIDGE } from '../interpretation/conversati
 import { MOTHER_INTENTS, motherTopic } from '../interpretation/conversation/mother-routing';
 import { disclosureAllowed, restoreConversation } from '../engine/conversation/mother-conversation';
 import { restoreObservations, observations } from '../investigation/observations';
+import { validOffer } from '../investigation/comparison-offers';
+import { restoreLanguage } from '../investigation/language-memory';
+import { PLAIN_INTENTS } from '../interpretation/plain-language/author-pack';
 export const SAVE_KEY = 'nerve-ending.save.v5';
 export const SCENARIO_SAVE_KEY = 'nerve-ending.save.v6';
 export const PREVIOUS_SAVE_KEY = 'nerve-ending.save.v4';
@@ -56,13 +59,15 @@ export function decodeSave(raw: string | null): LoadResult {
             state.serviceClarification = data.serviceClarification;
         const pending = data.pendingClarification;
         const query = validateInterpretation(pending?.interpretation, pending?.interpretation?.provider === 'browser-ai' ? 'browser-ai' : 'fallback');
-        if (typeof pending?.input === 'string' && query?.needsClarification && query.choices?.length && query.choices.every(c => FRESH_INTENTS.has(c.intent) || c.intent in LEGACY_FRESH_BRIDGE || !!motherTopic(c.intent) && disclosureAllowed(state, motherTopic(c.intent)!.gate)))
+        if (typeof pending?.input === 'string' && query?.needsClarification && query.choices?.length && query.choices.every(c => FRESH_INTENTS.has(c.intent) || PLAIN_INTENTS.has(c.intent) || c.intent in LEGACY_FRESH_BRIDGE || !!motherTopic(c.intent) && disclosureAllowed(state, motherTopic(c.intent)!.gate)))
             state.pendingClarification = { input: pending.input.slice(0, 1000), interpretation: query };
         const allowed = FILES.filter(f => canRead(state, f)).map(f => f.id);
         state.viewedFileIds = strings(data.viewedFileIds).filter(id => allowed.includes(id));
         restoreObservations(scenario, data.scenario?.observations, state.viewedFileIds, allowed);
         if (scenario.liveService006Observed && !observations(scenario).some(o => o.scope === 'service-snapshot'))
             restoreObservations(scenario, [...observations(scenario), { sourceId: 'INFO:006' }], state.viewedFileIds, allowed);
+        if (validOffer(state, data.scenario?.pendingReadOnlyOffer))
+            scenario.pendingReadOnlyOffer = data.scenario.pendingReadOnlyOffer;
         scenario.hypotheses = [];
         for (const [id, event] of [['closure', 'closure-compared'], ['routing', 'notifications-traced']] as const)
             if (hasCaseEvent(scenario, event))
@@ -70,9 +75,10 @@ export function decodeSave(raw: string | null): LoadResult {
         const hints = data.scenario?.hints;
         if (hints && typeof hints.objective === 'string' && ['closure', 'routing', 'referral', 'human-review', 'dependency', 'welfare', 'controls', 'interpretation', 'signatures', 'witness', 'completed'].includes(hints.objective) && Number.isFinite(hints.level))
             scenario.hints = { objective: hints.objective, level: Math.max(0, Math.min(3, Math.floor(hints.level))) };
+        state.language = restoreLanguage(state,data.language);
         state.openFileIds = strings(data.openFileIds).filter(id => allowed.includes(id)).slice(-5);
         state.lastFileId = allowed.includes(data.lastFileId) ? data.lastFileId : undefined;
-        state.lastIntent = typeof data.lastIntent === 'string' && (/^q_case_[a-z_]+$/.test(data.lastIntent) || FRESH_INTENTS.has(data.lastIntent) || MOTHER_INTENTS.has(data.lastIntent)) ? data.lastIntent : legacy.lastIntent;
+        state.lastIntent = typeof data.lastIntent === 'string' && (/^q_case_[a-z_]+$/.test(data.lastIntent) || FRESH_INTENTS.has(data.lastIntent) || MOTHER_INTENTS.has(data.lastIntent) || PLAIN_INTENTS.has(data.lastIntent)) ? data.lastIntent : legacy.lastIntent;
         if (Array.isArray(data.terminalHistory))
             state.terminalHistory = data.terminalHistory.slice(-80).flatMap((e: TerminalEntry) => e && typeof e.input === 'string' && Array.isArray(e.lines) ? [{ input: e.input.slice(0, 1000), lines: strings(e.lines).slice(0, 120).map(l => l.slice(0, 16000)), links: Array.isArray(e.links) ? e.links.filter(l => allowed.includes(l?.fileId)).map(l => ({ fileId: l.fileId, label: FILES.find(f => f.id === l.fileId)!.path })) : [], code: ['ok', 'notice', 'denied', 'error'].includes(e.code) ? e.code : 'ok', truth: ['record', 'interpretation', 'withheld', 'system'].includes(e.truth) ? e.truth : 'system' }] : []);
         return { state };

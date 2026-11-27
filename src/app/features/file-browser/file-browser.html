@@ -7,7 +7,7 @@
           <button class="file-row folder-row" (click)="session.directory(path)"><span class="folder-icon" aria-hidden="true"></span><span>{{ path.slice(1) }}<small>{{ descriptions[path] }}</small></span><span class="file-type">DIR</span></button>
         }
         @for (file of files(); track file.id) {
-          <button class="file-row" (click)="opened.emit(file.id)"><span class="page-icon" aria-hidden="true"></span><span>{{ file.title }}<small>{{ file.modified }}{{ session.state().viewedFileIds.includes(file.id) ? ' / READ' : '' }}@if (file.backupAvailable) { <br>Original unavailable / backup held }</small></span><span class="file-type">{{ file.bitmap ? 'BITMAP' : file.path.split('.').pop() }}</span></button>
+          <button class="file-row" (click)="opened.emit(file.id)"><span class="page-icon" aria-hidden="true"></span><span>{{ file.title }}<small>{{ file.modified }}{{ session.state().viewedFileIds.includes(file.id) ? ' / OPENED' : '' }}@if (file.backupAvailable) { <br>Original unavailable / backup held }</small></span><span class="file-type">{{ file.bitmap ? 'BITMAP' : file.path.split('.').pop() }}</span></button>
         }
       </div>
       <footer class="browser-footer">{{ folders().length + files().length }} ITEMS <span>CANNOT EDIT</span></footer>

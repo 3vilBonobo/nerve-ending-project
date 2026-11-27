@@ -51,7 +51,14 @@
 
   @if (showEnding() && stage() === 'desktop') {
     <section class="ending-card" aria-label="Session report" role="region" tabindex="-1"><div class="eyebrow">MERIDIAN / INTERVENTION RECORD</div>
-      @if (finalText().length) { <h2>{{ finalText()[0] }}</h2>@for (line of finalText().slice(1); track $index) { <p>{{ line }}</p> } }
+      @if (finalText().length) {
+        <h2>{{ finalText()[0] }}</h2>
+        @for (line of finalText().slice(1, finalAudit().length ? -1 : undefined); track $index) { <p>{{ line }}</p> }
+        @if (finalAudit().length) {
+          <details><summary>Inspect the receipt and full clinical follow-up</summary>@for (line of finalAudit(); track $index) { <p>{{ line }}</p> }</details>
+          <p>{{ finalText().at(-1) }}</p>
+        }
+      }
       @else { <h2>SESSION FINDINGS</h2>@for (finding of findings(); track finding) { <p>{{ finding }}</p> }<p>Use available terminal operations to continue the investigation. Records access remains active.</p> }
       <div><button class="primary-button" (click)="review()">RETURN TO RECORDS</button><button class="text-button" (click)="resetDialog.showModal()">START AGAIN</button></div>
     </section>

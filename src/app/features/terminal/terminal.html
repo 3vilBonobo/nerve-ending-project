@@ -11,7 +11,13 @@
     @for (entry of entries(); track $index) {
       <article class="terminal-entry" [class.initial-entry]="!entry.input" [class.entry-notice]="entry.code === 'denied' || entry.code === 'error' || entry.code === 'notice'" [attr.data-output]="entry.truth">
         @if (entry.input) { <div class="input-echo"><span class="muted">SYS&gt;</span> {{ entry.input }}</div> }
-        @for (line of entry.lines; track $index; let lastLine = $last) { <div class="output-line">{{ line || ' ' }}@if (entry.printing && lastLine) { <span class="reply-caret" aria-hidden="true"></span> }</div> }
+        @if (entry.aftermath) {
+          @for (line of entry.aftermath.slice(0,-1); track $index) { <div class="output-line">{{ line }}</div> }
+          <details><summary>Inspect the receipt and full clinical follow-up</summary>@for (line of entry.lines; track $index) { <div class="output-line">{{ line || ' ' }}</div> }</details>
+          <div class="output-line">{{ entry.aftermath.at(-1) }}</div>
+        } @else {
+          @for (line of entry.lines; track $index; let lastLine = $last) { <div class="output-line">{{ line || ' ' }}@if (entry.printing && lastLine) { <span class="reply-caret" aria-hidden="true"></span> }</div> }
+        }
         @if (entry.links.length) {
           <div class="record-links">
             @for (link of entry.links; track link.fileId) { <code class="record-reference">{{ link.label }}</code> }
@@ -54,5 +60,5 @@
     <button type="submit" [disabled]="session.busy() || !input.trim()" aria-label="Submit command">ENTER ↵</button>
   </form>
   <footer class="terminal-footer"><span>HELP <span class="muted">commands</span></span>@if (session.busy()) { <button class="show-reply" (click)="showAll()">SHOW FULL REPLY <span class="muted">[ESC]</span></button> } @else { <span>↑ ↓ <span class="muted">previous commands</span></span> }</footer>
-  <span class="sr-only" aria-live="polite">{{ session.busy() ? (session.playback.current()?.phase === 'processing' ? 'Working.' : 'Reply arriving. Press Escape to show the full reply.') : 'Ready for input. ' + (session.state().terminalHistory.at(-1)?.lines?.join(' ') ?? '') }}</span>
+  <span class="sr-only" aria-live="polite">{{ session.busy() ? (session.playback.current()?.phase === 'processing' ? 'Working.' : 'Reply arriving. Press Escape to show the full reply.') : 'Ready for input. ' + (entries().at(-1)?.aftermath?.join(' ') ?? session.state().terminalHistory.at(-1)?.lines?.join(' ') ?? '') }}</span>
 </section>

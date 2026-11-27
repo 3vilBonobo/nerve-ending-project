@@ -17,8 +17,14 @@ import { freshTopic } from '../interpretation/conversation/fresh-topics';
 import { motherConversation, rememberFactual, explicitCaseRequest } from './conversation/mother-conversation';
 import { corporateQuestion } from '../interpretation/basic/corporate-questions';
 import { motherLiteral } from '../interpretation/conversation/mother-routing';
-import { observeSource, fileObservation, comparisonReady } from '../investigation/observations';
+import { observeSource, fileObservation } from '../investigation/observations';
 import { responsiveInvestigation } from './conversation/responsive-investigation';
+import { sourceComparison } from './conversation/source-comparisons';
+import { serviceFact } from './conversation/service-facts';
+import { validOffer, presentComparison } from '../investigation/comparison-offers';
+import { humanLanguage } from './conversation/human-language';
+import { initialLanguage } from '../investigation/language-memory';
+import { investigationConversation } from './conversation/investigation-conversation';
 export const OPENING = [
     'MERIDIAN SYSTEMS', 'REMOTE ACCESS CLIENT 2.04', '', '06 NOV 2003', '',
     'Connection established.', 'Records and service interface ready.', '', 'Type HELP for instructions.',
@@ -60,10 +66,13 @@ export function inspectFile(state: GameState, fileId: string): Transition {
         // A saved monitor reading is historical evidence, never a fresh controller query.
     }, file.evidence.filter(id => id !== 'EV_SERVICE_ACTIVE'));
     const observed = observeSource(next, fileObservation(file.id));
-    return {
+    if (observed.scenario) observed.language = { ...initialLanguage(), ...observed.language, lastRecord:file.id, lastSources:[file.id], lastFamily:undefined };
+    return presentComparison(state, {
         state: observed,
-        output: output([`OPENED: ${file.title}`, `Saved: ${file.modified}`], [], 'ok', 'record'), openFileId: file.id,
-    };
+        output: output([`OPENED: ${file.title}`, `Saved: ${file.modified}`,
+            ...(file.id === 'NE-105' && state.scenario && !state.scenario.outcome && !state.viewedFileIds.includes(file.id)
+                ? ['R-02: The reductions are in that same record. What would replace the function they interrupted?'] : [])], [], 'ok', 'record'), openFileId: file.id,
+    });
 }
 export function recover(state: GameState): Transition {
     const restored = !state.archive006Recovered;
@@ -78,7 +87,8 @@ function search(state: GameState, term: string): TerminalOutput {
     if (!term.trim())
         return output(['Enter a word after SEARCH.', 'Example: SEARCH company'], [], 'error');
     const needle = term.toUpperCase();
-    const matches = accessibleFiles(state).filter(file => `${file.path} ${file.title} ${file.body}`.toUpperCase().includes(needle));
+    const known = fileByName(term);
+    const matches = accessibleFiles(state).filter(file => file === known || `${file.path} ${file.title} ${file.body} ${file.provenance ?? ''}`.toUpperCase().includes(needle));
     const excerpts = matches.map(file => `${file.title}\n  ${file.body.split('\n').find(line => line.toUpperCase().includes(needle))?.trim() ?? file.title}${file.bitmap ? '\n  TYPE: BITMAP / ' + file.bitmap.category.toUpperCase() + (file.bitmap.artwork === 'placeholder' ? ' / PLACEHOLDER' : '') : ''}`);
     const people = findPublicPersonnel(term);
     return output([`SEARCH: ${term} / FILES FOUND: ${matches.length}`, ...excerpts, ...(people.length ? [`PUBLIC WORK PROFILES: ${people.length}`, ...publicPersonnelLines(people)] : [])], matches.map(file => file.id));
@@ -261,7 +271,7 @@ export function runInput(state: GameState, raw: string, interpretation?: Interpr
     const input = raw.trim().slice(0, 1000);
     if (!input)
         return { state, output: output([]) };
-    const responsive = responsiveInvestigation(state, input);
+    const responsive = serviceFact(state, input) ?? investigationConversation(state, input) ?? humanLanguage(state, input, interpretation) ?? sourceComparison(state, input) ?? responsiveInvestigation(state, input);
     if (responsive)
         return finishInput(state, input, responsive);
     const literalTopic = state.scenario ? motherLiteral(input, { ...state, conversationSubject: state.conversation?.lastFactual?.subject }) : undefined;
@@ -389,9 +399,17 @@ export function runInput(state: GameState, raw: string, interpretation?: Interpr
     return finishInput(state, input, result);
 }
 function finishInput(state: GameState, input: string, result: Transition): Transition {
+    result = presentComparison(state, result, input);
+    if (result.state.language && result.state.scenario && (result.state.scenario.pendingChoice || result.state.scenario.outcome))
+        result.state = { ...result.state, language: { ...result.state.language, pendingSource: undefined, reportPreviewReady: undefined } };
+    const serviceRead = parseCommand(input);
+    if (result.state.scenario && serviceRead && ['INFO', 'LOG'].includes(serviceRead.name) && result.output.code === 'ok') {
+        const id = serviceRead.args.at(-1);
+        if (id && /^00[1-8]$/.test(id)) result.state.language = { ...initialLanguage(), ...result.state.language, lastService:id, lastRecord:undefined, lastFamily:undefined, lastSources:[serviceRead.name+':'+id] };
+    }
+    if (result.state.scenario?.pendingReadOnlyOffer && !validOffer(result.state, result.state.scenario.pendingReadOnlyOffer))
+        result.state = { ...result.state, scenario: { ...result.state.scenario, pendingReadOnlyOffer: undefined } };
     if (state.scenario && /^HELP$/i.test(input)) result = { ...result, output: { ...result.output, lines: [...result.output.lines, 'JOURNAL / EVIDENCE retains observed sources, unresolved questions and review status.'] } };
-    if (state.scenario && result.state.scenario && !comparisonReady(state.scenario) && comparisonReady(result.state.scenario) && !result.state.scenario.events.includes('closure-compared'))
-        result = { ...result, output: { ...result.output, lines: [...result.output.lines, 'An unresolved source observation is retained in JOURNAL.'] } };
     const history = result.clear ? [] : result.state.terminalHistory;
     result = rememberFactual(state, result);
     if (result.state.scenario)

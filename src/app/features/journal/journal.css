@@ -6,3 +6,5 @@
   h3 {margin:1.4rem 0 .6rem;} article {border-top:1px solid #79877a;padding:.65rem 0;} p {margin:.5rem 0;}
   small {display:block;line-height:1.5;} button,summary {cursor:pointer;} button {min-height:36px;} .journal-actions {display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem;}
   button:focus-visible,summary:focus-visible {outline:3px solid currentColor;outline-offset:2px;}
+  .journal-overview p {font-size:.9em;line-height:1.3;margin:.35rem 0;}
+  @media(max-width:600px){button{min-height:44px;} .journal-body{padding:.8rem;} }

@@ -1,0 +1,2899 @@
+[
+  {
+    "directory": "docs",
+    "count": 97,
+    "files": [
+      {
+        "path": "docs/AI_EXPERIMENTS.md",
+        "bytes": 6339,
+        "sha256": "2e6e3d8199457baef4cc1f8729399b94ad74ac8ffc59e17c960a24e11dd4ebdf",
+        "headings": [
+          "# Local language model — implementation and verification",
+          "## Complete-game revision — 20 October 2026",
+          "## Model and assets",
+          "## Download and runtime behavior",
+          "## Recognition and answers",
+          "## Measurements and evaluation limits"
+        ]
+      },
+      {
+        "path": "docs/ARCHITECTURE.md",
+        "bytes": 16142,
+        "sha256": "1a88f9ed8e80fc891c4e9b784f704727928a4300c6ad8f3942c5ae7e06d978ea",
+        "headings": [
+          "# Architecture",
+          "## Domain and transitions",
+          "## Recognition and dialogue",
+          "## Persistence and presentation",
+          "## Archived bitmaps",
+          "## Local QA telemetry",
+          "## Validation"
+        ]
+      },
+      {
+        "path": "docs/artwork/implementation-03/demo-employee-id.pgm",
+        "bytes": 3323,
+        "sha256": "d28e44b8cf685940a1f79d2a6a30e55f15a9d50a6fa4448080947acc60bac070"
+      },
+      {
+        "path": "docs/artwork/implementation-03/demo-equipment-layout.pgm",
+        "bytes": 41852,
+        "sha256": "2b00dfadbd31429628d142285289dd0618da753799477b8d557eab31b8f24089"
+      },
+      {
+        "path": "docs/artwork/implementation-03/demo-equipment-room.pgm",
+        "bytes": 4083,
+        "sha256": "6129f6691bb3d8b7aa33c3c4047816cb072b04b88eb36a0fd645f8c546eb7a46"
+      },
+      {
+        "path": "docs/artwork/implementation-03/README.md",
+        "bytes": 2122,
+        "sha256": "0b750d2bbcb40258b14d253265fdec842ec480f94d5038893fbaaa804fd29656",
+        "headings": [
+          "# Bitmap demonstration sources"
+        ]
+      },
+      {
+        "path": "docs/author-handoffs/implementation09/CODEX_IMPLEMENTATION_09_PLAIN_LANGUAGE_AND_HUMAN_DISCOVERY.md",
+        "bytes": 10997,
+        "sha256": "99e8ee242c57b4cbc2047a9f8734ac10c9e0a3afae4a2f71c47307149bfcba39",
+        "headings": [
+          "# NERVE ENDING — Implementation 09",
+          "## Plain-English MOTHER, Real Human Questions & Connected Discovery",
+          "### Required attachments / authority",
+          "## Success criterion",
+          "### Phase 0: Diagnose and reconcile (read-only inventory)",
+          "### Phase 1: Repair answer relevance and everyday language",
+          "### Phase 2: Make source-linked conversation lead somewhere",
+          "### Phase 3: Journal readability and evidence continuity",
+          "### Phase 4: Preserve narrative and safety",
+          "### Phase 5: Real evaluation, not just more tests",
+          "### Deliverables",
+          "### Stop conditions"
+        ]
+      },
+      {
+        "path": "docs/author-handoffs/implementation09/NERVE_ENDING_HUMAN_REASONING_JOURNEYS_v1_2.json",
+        "bytes": 25446,
+        "sha256": "b8a52f1a1a4b1fa066fdbebbd89e6109296f78a748808607b2c840e74f33057f"
+      },
+      {
+        "path": "docs/author-handoffs/implementation09/NERVE_ENDING_PLAIN_LANGUAGE_AND_DISCOVERY_GUIDE_v1_2.md",
+        "bytes": 16723,
+        "sha256": "61e8bed2d8bd7442d6229d686be3f59f9edb16006e44b94a4522b78d973cd3a2",
+        "headings": [
+          "# NERVE ENDING — Plain-Language Conversation & Discovery Design Guide",
+          "## Author-led working proposal v1.2 · 29 October 2026",
+          "## The design mistake we are correcting",
+          "## Why the dataset is organized this way",
+          "## Three kinds of response, not 5,000 copies of one answer",
+          "### A. A fact with a source",
+          "### B. A precise honest limitation",
+          "### C. A grounded invitation to investigate further",
+          "## Style contract: MOTHER speaks for a corporate user, not an engineer",
+          "### Terminology: replace in player-facing prose, retain in source records",
+          "## Simple, causal investigation state: no more 'wizard'",
+          "## A more readable journal for a 2026 player",
+          "## Conversational memory: resolve a subject, not a thousand-turn transcript",
+          "## Human-observation evidence: examples from 29 October session",
+          "## External conversation datasets: research input, not a runtime dump",
+          "## World depth: what is still missing, and must be approved separately",
+          "## What a successful iteration proves"
+        ]
+      },
+      {
+        "path": "docs/author-handoffs/implementation09/NERVE_ENDING_PLAIN_LANGUAGE_AUTHOR_PACK_v1_2.json",
+        "bytes": 90891,
+        "sha256": "0a320fe3471075abfb40accb466b5f21d0a95c42c34ac8325a45ab26632edd43"
+      },
+      {
+        "path": "docs/author-handoffs/implementation09/NERVE_ENDING_PLAIN_LANGUAGE_HELDOUT_v1_2.json",
+        "bytes": 59311,
+        "sha256": "585d2c91ddf8825b353e3ff114eec99940ec21957edbfaeb2fdc5c4dd08b31bc"
+      },
+      {
+        "path": "docs/author-handoffs/implementation09/NERVE_ENDING_V12_IMPORT_COLLISIONS.json",
+        "bytes": 5125,
+        "sha256": "2a67760959f5c692988273cc6baf6b94f06465d5d62194a5174a13a2bbe4c955"
+      },
+      {
+        "path": "docs/author-handoffs/implementation09/README_IMPLEMENTATION_09_HANDOFF.md",
+        "bytes": 4143,
+        "sha256": "4ef70ffcb0e74ea0e714c174f4cc274d345cd2e66c35d05ca4abb397f62fb25d",
+        "headings": [
+          "# NERVE ENDING — Author Pack v1.2 / Implementation 09 Handoff",
+          "## Start here",
+          "## Editorial/source discipline",
+          "## Suggested user-to-Codex instruction",
+          "## User playtest acceptance test"
+        ]
+      },
+      {
+        "path": "docs/CREATIVE_GAMEPLAY_HANDOFF.md",
+        "bytes": 18263,
+        "sha256": "6580ce41dd0e13acb078d2f99bc74470f2a9293a745bd13528e3d89ee1e7c631",
+        "headings": [
+          "# Nerve Ending — creative gameplay handoff",
+          "## Purpose",
+          "## Product and creative direction",
+          "## Existing visual and interaction design",
+          "## What is actually playable",
+          "## Hidden story constraints from the original approved implementation brief",
+          "## Language recognition: implemented capabilities and limits",
+          "## Technical foundation and extension points",
+          "## What the creative project should deliver next"
+        ]
+      },
+      {
+        "path": "docs/DEPLOYMENT.md",
+        "bytes": 9446,
+        "sha256": "45c00c81c0f04f59586b8462d7d94ab24511a5b6b2466e3f290509cd03745a62",
+        "headings": [
+          "# Static deployment",
+          "## Build and verify",
+          "## GitHub Pages: NERVE ENDING",
+          "## Cloudflare Pages",
+          "## Sites preview",
+          "## Offline / PWA behavior",
+          "## Moving the app"
+        ]
+      },
+      {
+        "path": "docs/DIALOGUE_COVERAGE.json",
+        "bytes": 3896,
+        "sha256": "55d7a72cd7a36d0112b6fe66b3ba2ad1d43226251c440278f98fd1f93e1af1d2"
+      },
+      {
+        "path": "docs/DIALOGUE_COVERAGE.md",
+        "bytes": 3143,
+        "sha256": "a6426cbbe7ead8dfccb2122f328f9695d19f04f550d2f5faef4d4625f7fde8cd",
+        "headings": [
+          "# Legacy prototype dialogue coverage — author reference",
+          "## Ambiguity and deterministic coverage",
+          "## Validation"
+        ]
+      },
+      {
+        "path": "docs/GAMEPLAY_GUIDE.md",
+        "bytes": 6699,
+        "sha256": "575948489a7fd7a6da2298a674eb07a7e5788487b87cca51dc05064627784186",
+        "headings": [
+          "# Gameplay guide — author spoilers",
+          "## Playable progression",
+          "## Reproducible paths",
+          "## Consequences and continuity",
+          "## Human playtest plan"
+        ]
+      },
+      {
+        "path": "docs/GITHUB_PAGES_DEPLOYMENT_AUDIT.md",
+        "bytes": 6785,
+        "sha256": "dff4286441f8f5cc6d9c5ea1aa932d9a0b837e65d4157f3e82f877cbdd0e9361",
+        "headings": [
+          "# GitHub Pages deployment audit — 29 October 2026",
+          "## Exact cause observed on the public site",
+          "## Deployment changes",
+          "## Validation results"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_01_CORPORATE_EXPLORATION.md",
+        "bytes": 14411,
+        "sha256": "c460bb4c73725631d5149460816e999f982cf38850f2b269132d7bd688d06907",
+        "headings": [
+          "# Implementation 01 — Meridian corporate exploration",
+          "## Delivered behavior",
+          "## Four integrated records",
+          "## Integration and compatibility",
+          "## Validation",
+          "### Explicitly superseded test assumptions",
+          "## Files changed in this pass",
+          "## Remaining limits and reference conflicts"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_02_OPERATIONAL_SERVICES.md",
+        "bytes": 19653,
+        "sha256": "4f10703923c8a45f062be2fb19399a266d8c6d05617daf94c6c3e0894517129f",
+        "headings": [
+          "# Implementation 02 — Meridian operational services",
+          "## Delivered registry",
+          "## Commands and factual questions",
+          "## Retained events and provenance",
+          "## Excluded draft material and unresolved chronology",
+          "## Investigation, saves and QA",
+          "## Validation actually run",
+          "## Exact files changed in this pass",
+          "## Remaining author work"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_03_LEGACY_BITMAPS.md",
+        "bytes": 16698,
+        "sha256": "badaff3c88d67f43ee5a03f0b126ae88d8e7256fd42d2289ed0bf62943582977",
+        "headings": [
+          "# Implementation 03 — Meridian legacy bitmap records",
+          "## Delivered behavior",
+          "## Record model and viewer architecture",
+          "## Native processing and display",
+          "## Access, static asset security and compatibility",
+          "## Validation actually performed",
+          "## Exact files created or modified",
+          "## Remaining decisions and checks"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_04_PLAYABLE_STORY.md",
+        "bytes": 17026,
+        "sha256": "0b2b6831060561492ed845bc5533e6e2abeb28faea646987ceeae30fabf16b5c",
+        "headings": [
+          "# Implementation 04 — playable v1.0 investigation",
+          "## Governing sources and exact-copy checks",
+          "## Scene coverage and permissioned disclosure",
+          "## Supported terminal actions",
+          "## Outcome evidence and full transcripts",
+          "## Save migration and QA",
+          "## Source differences and chosen authority",
+          "## Validation and limits",
+          "## Exact blind local playtest procedure",
+          "## Exact files changed in this pass"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_04_TRANSCRIPT_CONTINUATION.md",
+        "bytes": 14756,
+        "sha256": "c07ec5f2168823e103a6216970c22a10b7f370f18965ac0ffef1fe28f8a18e9b",
+        "headings": [
+          "# v1.0 continuation automated golden path",
+          "## SEARCH closure",
+          "## OPEN Closure list",
+          "## INFO 006",
+          "## Compare current status with the 2001 closure report",
+          "## Compare 003 and 006",
+          "## Report the discrepancy",
+          "## Why not call a doctor?",
+          "## Review fallbacks",
+          "## Compare survival and distress",
+          "## No",
+          "## Is she talking or is that your guess?",
+          "## Let me see the actual data",
+          "## Request independent review",
+          "## Who signed this?",
+          "## What do other people lose?",
+          "## SHOW ALTERNATIVES",
+          "## I want to wait",
+          "## RESUME REVIEW",
+          "## MAINTAIN SUPPORT",
+          "## CONFIRM OPERATION"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_04_TRANSCRIPT_SEVERANCE.md",
+        "bytes": 15696,
+        "sha256": "628914fa7253e50b7e61cd3e25f74596e177d58cdd714480d64236c5bbd99fb4",
+        "headings": [
+          "# v1.0 severance automated golden path",
+          "## What products does Meridian sell?",
+          "## STATUS",
+          "## OPEN Closure list",
+          "## COMPARE 2001 CLOSURE",
+          "## TRACE NOTIFICATIONS",
+          "## REPORT DISCREPANCY",
+          "## CHECK REPORT",
+          "## REQUEST CLINICAL REVIEW",
+          "## READ /RESEARCH/NEURAL/N4_1996_EVENT.TXT",
+          "## Why not use emergency stop?",
+          "## REVIEW ADAPTIVE REFERENCE",
+          "## Why cant you back it up?",
+          "## COMPARE SURVIVAL AND DISTRESS",
+          "## Yes please",
+          "## I dont know",
+          "## RUN BLIND CONTROLS",
+          "## VIEW RAW COMPARISON",
+          "## REPEAT CONTROLS",
+          "## REQUEST INDEPENDENT REVIEW",
+          "## SHOW SIGNATURES",
+          "## REVIEW RISKS",
+          "## What does the attestation do?",
+          "## SUBMIT SEPARATION WITNESS",
+          "## CONFIRM OPERATION"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_05_CONVERSATIONAL_INTELLIGENCE.md",
+        "bytes": 16048,
+        "sha256": "59550fd2c362bee67f8ecb4026f8b89cf7c2054695d44a0e51580e614d3a1d7f",
+        "headings": [
+          "# Implementation 05 — conversational intelligence repair and expansion",
+          "## Repairs and regression evidence",
+          "## Exact coverage: what was measured",
+          "### Source inventory versus playable answers",
+          "## Authored expansion and review status",
+          "## Saves, QA and model assets",
+          "## Validation and remaining limits",
+          "## Files changed in this task",
+          "### Added",
+          "### Modified"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_05_CONVERSATION_INVENTORY.json",
+        "bytes": 197891,
+        "sha256": "125719712e3ba3e82bdb735ecbd5d9657873ce9c1dfc6ae282c3c6dab8b07cf5"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_05_EVALUATION_AFTER.json",
+        "bytes": 163193,
+        "sha256": "f76077532a8d404b8749e8bc29249ad2cf58b861cd11080bfd74a272a2d98969"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_05_EVALUATION_BEFORE.json",
+        "bytes": 154774,
+        "sha256": "4a6c6de44ac656b217f5e4bd4a6aef2e500060c552c774b2cd0c350e2501ba10"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_05_WORDING_CORRECTIONS.md",
+        "bytes": 4957,
+        "sha256": "8e7a923ebc29d2d8a71590aca036aa63907b0b7afc5fac2bb31a655b87036349",
+        "headings": [
+          "# Implementation 05 — accepted wording corrections",
+          "## Exact wording and presentation changes",
+          "## Tests and verification",
+          "## Documentation and generated references",
+          "## Exact files changed"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_06_AUTHOR_REVIEW_NOTES.md",
+        "bytes": 6186,
+        "sha256": "e3ffe4934a355da6fc9a444f8596bedae0653333492b064620c7f61a12a79c96",
+        "headings": [
+          "# Implementation 06 — author review notes",
+          "## Withheld response variants",
+          "### `neconv_experiment_success:core`",
+          "### `neconv_anna_volunteer:core`",
+          "### `neconv_night_desk:core`",
+          "## Additional access checks",
+          "## Runtime-dependent anchors",
+          "## Recognition and content limits",
+          "## Projected anchors not observed in dispatch probes"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_06_BASELINE.json",
+        "bytes": 2592,
+        "sha256": "c862e859fcfd9563dafd434905246282fc31c5281ec67b2bc8967efc7de5993e"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_06_CONVERSATION_INVENTORY.json",
+        "bytes": 282826,
+        "sha256": "095a762493be4340b5d5b5961fe99956e44b72494e4d22571b7fd2fb15aa453e"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_06_EVALUATION_AFTER.json",
+        "bytes": 2806582,
+        "sha256": "1fea936fa0671c6a0c2229c16b50641b30e446995e6124c9ff50eae87917e8f2"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_06_EVALUATION_BEFORE.json",
+        "bytes": 2660956,
+        "sha256": "83df86b199bc5f19bbffa673a13fb0185751506e015479205f862b5e8b06162d"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_06_FILE_CHANGES.json",
+        "bytes": 18025,
+        "sha256": "2e0bb2617faa3c55ead9851081bc40bcfbd1186dfa8e14d1e511f04ceace1880"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_06_INGEST.json",
+        "bytes": 33830,
+        "sha256": "b1c876f4f20e9ec07cb0c3a9d73aee4cd620339a53d640fc624b93c7c1de8057"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_06_LABEL_AUDIT.json",
+        "bytes": 103795,
+        "sha256": "5fc8976c01932cfb84c1c3c5f74d948ca8bd97a665d7f07333f76d5e9a42cdee"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_06_MOTHER_CONVERSATION_REPORT.md",
+        "bytes": 20232,
+        "sha256": "5417c2eb0da5eeba12c3ad0065a3a322f67a895adc77f4169c0af74407f7743b",
+        "headings": [
+          "# Implementation 06 — MOTHER conversation implementation report",
+          "## Delivered behavior",
+          "## Imported content and source boundaries",
+          "## Existing intents and conflicts",
+          "## Gates mapped to v1.0",
+          "## Independent before/after evaluation",
+          "## Validation, unchanged systems and limits",
+          "## Exact files and preservation"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_06_VALIDATION.json",
+        "bytes": 36264,
+        "sha256": "4c3f4a596d642b89480d9a4d36ecedf36f488fd96266fd58136bd0ecb033fff8"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_07_CONVERSATION_EVALUATION.json",
+        "bytes": 1129562,
+        "sha256": "35d1caf048761ca67e422fbcc0934e31d8fd4f3501200c45efba6a2e53a8e665"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_07_RESPONSIVE_INVESTIGATION_REPORT.md",
+        "bytes": 14583,
+        "sha256": "8bbcf1c583e08da9411e2ae850059c831fce783ddddae31c106cc5194010d8c5",
+        "headings": [
+          "# Implementation 07 — Responsive investigation",
+          "## Delivered gameplay",
+          "## Journal and conversation",
+          "## QA and compatibility",
+          "## Measured conversation results",
+          "## Exact validation",
+          "## Real browser smoke check",
+          "## Remaining limitations"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_07_VALIDATION.json",
+        "bytes": 4194,
+        "sha256": "c1788e20efcba210b98cbf01b57ca151beb60ba57d1795fdf1196d683c0956df"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_07_VASSO_REGRESSION_TRANSCRIPT.md",
+        "bytes": 17325,
+        "sha256": "2f7e8b4f2e1d742f4c31fb5d8f95826256e186ea3ccc0e4c6046b893d260febb",
+        "headings": [
+          "# Implementation 07 — anonymized representative regression journeys",
+          "## archive-first",
+          "## service-first"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_08_BEFORE_AFTER.md",
+        "bytes": 9152,
+        "sha256": "eb4e1cb2eedefcddb094e74575b38e0f627adc3736944acaf7797074b92f2e94",
+        "headings": [
+          "# Implementation 08 — recorded-session before/after",
+          "## before",
+          "## after"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_08_PLAYABLE_LOOP_REPORT.md",
+        "bytes": 13753,
+        "sha256": "a75f62fe0ba4a86a714d9e196bfef81a225df5e3a4e63b7984af256f5e320e42",
+        "headings": [
+          "# Implementation 08 — playable investigation loop repair",
+          "## Why the recorded investigation stalled",
+          "## Implemented behavior",
+          "### Bounded conversational offers",
+          "### Existing source comparisons and progression",
+          "### Specific service facts and navigation",
+          "### Journal and reactions",
+          "## Actual before/after replay",
+          "## Validation and limitations",
+          "## Source changes and reproduction"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_08_REPLAY.json",
+        "bytes": 437202,
+        "sha256": "28f4cfb2558ce5d3ab3b41cc5302b48fe92042c52b21675b16fb818cbe6f296b"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_08_VALIDATION.json",
+        "bytes": 5879,
+        "sha256": "82bcfdc59b7ddeb6bb64780c94b1f26c66b15dbd112d562aa6d9964639509df4"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_09_BEFORE_AFTER.json",
+        "bytes": 1910992,
+        "sha256": "eee0c8ae789e0ee8e797ff1c4bb731739fc927e40a345a288fcd5cd5a49d3be8"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_09_HUMAN_LANGUAGE_REPORT.md",
+        "bytes": 19893,
+        "sha256": "1eea7eafb9146c5ace9f79cfecfa89dface8ee55d0a24321cf0d7135623b2efd",
+        "headings": [
+          "# NERVE ENDING — Implementation 09 human-language report",
+          "## Implemented behavior",
+          "## Source discipline and author review",
+          "## Before and after: visible behavior",
+          "## Recorded real QA replay",
+          "## Validation and production proof",
+          "## Remaining limitations and publication",
+          "## Three complete recorded traces",
+          "### Staff and building exploration",
+          "### Service and night-desk investigation",
+          "### Preview, explicit report and authorized human review"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_09_IMPORT_AUDIT.json",
+        "bytes": 23367,
+        "sha256": "63a473f696e1948bb79889799735c3ffd8d43b1b325527416d03af9479a83976"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_09_REAL_QA_REPLAY.json",
+        "bytes": 430311,
+        "sha256": "5f5785943e8b4f7232e837c3f5e1cddae2e62be5db6d11e21579ba224d2c05d3"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_09_RECORDED_TRACES.json",
+        "bytes": 22499,
+        "sha256": "988b3cdd7fab756253d88bf320c21b76f16080ed9339a2fc6188f876c6c2eeff"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_09_SOURCE_MAP.md",
+        "bytes": 16048,
+        "sha256": "2c516aaf78ff298c626c76121d7e7c274f2c961fa974e1305932ed06b5cdf723",
+        "headings": [
+          "# Implementation 09 — source and route mapping",
+          "## Text fidelity and editorial exceptions",
+          "## Remaining author review / content gaps",
+          "## Original file SHA-256"
+        ]
+      },
+      {
+        "path": "docs/IMPLEMENTATION_09_VALIDATION.json",
+        "bytes": 30125,
+        "sha256": "fe99307b780727d3032c520ae2be54300773cfbfe467b7edb674480c4e729fac"
+      },
+      {
+        "path": "docs/IMPLEMENTATION_REPORT.md",
+        "bytes": 8371,
+        "sha256": "eb67f85d3bd3a6a24b33b073e1ed3d207ead639bef4c35cec6516808d89ca583",
+        "headings": [
+          "# Nerve Ending — implementation report",
+          "## Delivered",
+          "## Endings",
+          "## Conversation",
+          "## Verification",
+          "## Local playtest QA",
+          "## Remaining limits"
+        ]
+      },
+      {
+        "path": "docs/narrative/CANON_CONFLICTS.md",
+        "bytes": 47398,
+        "sha256": "74397eed19a59a717685f376d981ed3e6eef512e5da28adf3937a8debf2008fd",
+        "headings": [
+          "# Narrative canon conflicts — reference ingestion only",
+          "## Specific findings",
+          "### C01 — MOTHER and R-02 are explicitly described as distinct systems",
+          "### C02 — Anna's leadership and risky initiative are missing",
+          "### C03 — Consent safeguards align; the broader documentary rationale is absent",
+          "### C04 — Distress evidence needs an explicit knowledge boundary",
+          "### C05 — Human care at Site 6 is not established; unstaffed release needs review",
+          "### C06 — Research closure is categorical; limited retained work is still WORKING",
+          "### C07 — The opening volunteers a mystery lead; ordinary HELP mostly aligns",
+          "### C08 — Broad corporate knowledge is underrepresented, not permissionless",
+          "### C09 — Ordinary Anna personnel access is coupled to her protected clinical identity",
+          "### C10 — Local feedback exists; corporation-wide deterioration has no causal specification",
+          "### C11 — Preserve 2001/2003 evidence; exact prototype details are not newly ratified",
+          "### C12 — Current transport, legal delegation and endings exceed the canon's decisions",
+          "### C13 — Broader exploration and investigation need scenario design, not a catalogue expansion now",
+          "## World and infrastructure findings — 23 October 2026",
+          "### C14 — Ordinary company facts have authored candidates but no runtime source",
+          "### C15 — The personnel dataset is complete as a proposal, not a public runtime view",
+          "### C16 — Four of eight proposed services and STANDBY have no runtime representation",
+          "### C17 — Log samples exist; live state, archive claims and event provenance are conflated",
+          "### C18 — Proposed terminal grammar is not the current command surface",
+          "### C19 — Search is access-filtered full-text, not the proposed scoped index",
+          "### C20 — Conceptual staff roles are not implemented authentication or delegated authority",
+          "## Contradictions and ambiguities within the reference set",
+          "## Existing documents and historical status",
+          "## What can remain",
+          "## Author decisions required before runtime reconciliation",
+          "## Additional decisions — 23 October 2026",
+          "## Verification of the initial ingestion — 21 October 2026",
+          "## Integration actions and verification — 23 October 2026"
+        ]
+      },
+      {
+        "path": "docs/narrative/CODEX_IMPLEMENTATION_04_PLAYABLE_STORY_PROMPT.md",
+        "bytes": 14071,
+        "sha256": "2439a8044859065f516fe090835aca060a9d5f4d059e55204b8ed71eb29fc044",
+        "headings": [
+          "# CODEX TASK — NERVE ENDING IMPLEMENTATION 04",
+          "## Replace prototype progression with the complete playable investigation",
+          "## What 'done' means",
+          "## Implementation scope and source inspection",
+          "## Gameplay engine constraints",
+          "## Concrete implementation approach (adapt to existing architecture)",
+          "## Verification and completion gates",
+          "## Delivery report"
+        ]
+      },
+      {
+        "path": "docs/narrative/CODEX_IMPLEMENTATION_06_MOTHER_CONVERSATION_PROMPT.md",
+        "bytes": 13229,
+        "sha256": "05b8a979e4d01ba838ac5d6dba115abb8c9a8eb6bffe572d1a8a9eeb1e211c23",
+        "headings": [
+          "# NERVE ENDING — IMPLEMENTATION 06",
+          "## Integrate the author's MOTHER personality and conversational corpus",
+          "## Nonnegotiable ownership boundary",
+          "## Step 1 — Inspect and baseline",
+          "## Step 2 — Validate source schema and semantics",
+          "## Step 3 — Implement stage-dependent personality, without changing the story",
+          "## Step 4 — Route the authored 166 families into playable dialogue",
+          "## Step 5 — Absolute command and disclosure separation",
+          "## Step 6 — Models and embeddings: correct technical vocabulary",
+          "## Step 7 — Evaluation",
+          "## Step 8 — Build, test, deliver",
+          "### Success means"
+        ]
+      },
+      {
+        "path": "docs/narrative/IMPLEMENTATION_05_PROPOSED_DIALOGUE.md",
+        "bytes": 6278,
+        "sha256": "917e8747a19317c8b66d7dd1be4ea4a56a2c1c0be6b92c1caf76cf3280c922e4",
+        "headings": [
+          "# Implementation 05 — proposed conversation wording"
+        ]
+      },
+      {
+        "path": "docs/narrative/IMPLEMENTATION_IMPACT_MAP.md",
+        "bytes": 30083,
+        "sha256": "578d244b48837d676ee56e85b709eca9ddef8393bbf5426358296cd577b6be14",
+        "headings": [
+          "# Narrative references v0.3–v0.5 — future implementation impact map",
+          "## Change classes and risk",
+          "## Modules, contracts and dependencies",
+          "## World-content readiness — 23 October 2026",
+          "## Additional implementation impact — world and infrastructure",
+          "## Additional future validation targets",
+          "## Future verification by narrative scene",
+          "## What is safe once the full specification arrives"
+        ]
+      },
+      {
+        "path": "docs/narrative/NERVE_ENDING_MERIDIAN_WORLD_BIBLE_v0_4.md",
+        "bytes": 68274,
+        "sha256": "79df8a285fdca2f9cf9760a2572fb275c76b111c3603eb4caa934a2faba16005",
+        "headings": [
+          "# NERVE ENDING — MERIDIAN SYSTEMS WORLD BIBLE",
+          "## Corporate history, facilities, products & personnel · Working Draft v0.4",
+          "### Canon governance",
+          "# A. The ordinary corporation",
+          "## A1. Five-minute company description [PROPOSED]",
+          "## A2. Founding and ownership [PROPOSED]",
+          "## A3. Divisions [PROPOSED]",
+          "## A4. What Meridian actually sold [PROPOSED]",
+          "### 1. Meridian C-Series Clinical Monitoring",
+          "### 2. Meridian R-Series Rehabilitation Aids",
+          "### 3. Meridian N-Series Neural Interfaces",
+          "## A5. Why Meridian contracted [PROPOSED chronology]",
+          "## A6. Physical and organizational facts a curious player can ask about [PROPOSED]",
+          "# B. Meridian's buildings and geographical footprint",
+          "## B1. Site registry [PROPOSED except Site 6's existence]",
+          "### HQ-01 — Providence Corporate Headquarters",
+          "### OPS-02 — Providence Operations Annex",
+          "### ENG-03 — Lowell Technical Center",
+          "### RSH-04 — Worcester Research Administration Office",
+          "### MS-06 — Site 6 [AUTHOR-ONLY detail; location precision OPEN]",
+          "## B2. What “closed” means [ESTABLISHED principle]",
+          "# C. Personnel-world design rules",
+          "## C1. Directory scale and discoverability [ESTABLISHED direction]",
+          "## C2. What counts as a normal staff answer",
+          "# D. Directory: 40 authored personnel records",
+          "## D1. Individual record sketches",
+          "### P001 — Dr. Ruth Calder",
+          "### P002 — Martin Shaw",
+          "### P003 — Daniel Price",
+          "### P004 — Helen Mercer",
+          "### P005 — Caroline Fitch",
+          "### P006 — Julian Kell",
+          "### P007 — Evelyn Lin",
+          "### P008 — Lydia Brooks",
+          "### P009 — Peter Duarte",
+          "### P010 — Maya Singh",
+          "### P011 — Brent Holloway",
+          "### P012 — Teresa Walsh",
+          "### P013 — Oliver Ames",
+          "### P014 — Samuel Ortiz",
+          "### P015 — Nina Park",
+          "### P016 — Owen Keller",
+          "### P017 — Rafael Costa",
+          "### P018 — Naomi Reed",
+          "### P019 — Leah Morgan",
+          "### P020 — Victor Chen",
+          "### P021 — Miles Harper",
+          "### P022 — Gina Valdez",
+          "### P023 — Thomas Keene",
+          "### P024 — Andrew Bell",
+          "### P025 — Anna Voss",
+          "### P026 — Dr. Miriam Rao",
+          "### P027 — Elias Hart",
+          "### P028 — Dr. Iris Bell",
+          "### P029 — Daniel Kessler",
+          "### P030 — Clara Weiss",
+          "### P031 — Sophia Nadir",
+          "### P032 — Robert Vale",
+          "### P033 — Helen Wu",
+          "### P034 — Grace Sato",
+          "### P035 — Dr. Helen Marsh",
+          "### P036 — Dana Wren",
+          "### P037 — Pauline Cross",
+          "### P038 — Evan Brooks",
+          "### P039 — Amir Patel",
+          "### P040 — June Hargrove",
+          "# E. Knowledge, compartmentalization and institutional responsibility",
+          "## E1. Information is not the same as understanding [ESTABLISHED]",
+          "## E2. Approximate knowledge assignments [PROPOSED; individual 1996 involvement OPEN]",
+          "## E3. Why the company kept caring for Anna [ESTABLISHED; implementation specifics OPEN]",
+          "## E4. Cross-department causal chains [PROPOSED]",
+          "# F. Corporate timeline and record provenance",
+          "## F1. Chronology [working facts unless tagged ESTABLISHED]",
+          "## F2. Records are written by departments, not by storytellers",
+          "# G. Ordinary file corpus to build later",
+          "## G1. Cross-reference stubs still requiring authored files [PROPOSED]",
+          "## G2. Six sample mundane documents [PROPOSED player-facing content]",
+          "### Document 1 — Company profile (no secret)",
+          "### Document 2 — Ordinary customer maintenance notice",
+          "### Document 3 — Warehouse supplies list",
+          "### Document 4 — Staff work-directory excerpt",
+          "### Document 5 — Office consolidation memo",
+          "### Document 6 — Equipment QA checks",
+          "# H. First-session conversational reality check",
+          "# I. Author-only consistency and gap audit",
+          "## I1. Compatibility with the already agreed story",
+          "## I2. Foreseeable design failures and safeguards",
+          "## I3. Next authored artifact — MOTHER operational infrastructure bible"
+        ]
+      },
+      {
+        "path": "docs/narrative/NERVE_ENDING_MOTHER_ANNA_CANON_v0_3.md",
+        "bytes": 21857,
+        "sha256": "905a7a3ece0894771c5cbd62d8c729db3da9cd3015084012fae24c6f34d7edbf",
+        "headings": [
+          "# NERVE ENDING — MOTHER & ANNA VOSS",
+          "## Narrative canon and systems reference · Version 0.3 · 21 October 2026",
+          "## 1. Story premise [ESTABLISHED]",
+          "## 2. What MOTHER is [ESTABLISHED]",
+          "### A necessary distinction [ESTABLISHED]",
+          "## 3. Anna Voss [ESTABLISHED]",
+          "### Consent and corporate reliance [ESTABLISHED]",
+          "## 4. Catastrophic experiment — causal truth [ESTABLISHED core; OPEN mechanism]",
+          "## 5. Anna's experience and MOTHER's failure [ESTABLISHED]",
+          "## 6. MOTHER's long deterioration [ESTABLISHED; technical details OPEN]",
+          "## 7. Meridian's human organization [ESTABLISHED direction; WORKING specifics]",
+          "## 8. Site 6 is still maintained [ESTABLISHED]",
+          "## 9. External medical risk [ESTABLISHED direction; OPEN engineering]",
+          "## 10. Information boundaries: the mystery contract [ESTABLISHED]",
+          "## 11. Rules for the player experience [ESTABLISHED]",
+          "## 12. Material intentionally unresolved [OPEN — do not invent in code]",
+          "### Canon governance"
+        ]
+      },
+      {
+        "path": "docs/narrative/NERVE_ENDING_MOTHER_CONVERSATIONS_AUTHOR_PACK_v1_1.json",
+        "bytes": 228316,
+        "sha256": "79ef0a99b242c8305fa3b7ead50ea670d574d1dc1e7577c8acb6c13f752eb632"
+      },
+      {
+        "path": "docs/narrative/NERVE_ENDING_MOTHER_CONVERSATION_BIBLE_v1_1.md",
+        "bytes": 134058,
+        "sha256": "7d1321a5f115e37ac8c560faa984553c9a42ca10232ab7fbdaa9fb0036b54e1c",
+        "headings": [
+          "# NERVE ENDING — MOTHER CONVERSATION & PERSONALITY BIBLE v1.1",
+          "## Purpose and guardrails",
+          "### Binding fiction/source limits",
+          "## Three tonal stages",
+          "### R-02 corporate operator (`early`)",
+          "### Personality showing through (`investigation`)",
+          "### MOTHER revealed (`core`)",
+          "## Required behavior",
+          "### Prohibited failure modes",
+          "### Routing priority",
+          "### Memory and disclosures",
+          "## Author-created topic catalogue",
+          "## Social — 22 topics",
+          "### `neconv_hello`",
+          "### `neconv_thanks`",
+          "### `neconv_goodbye`",
+          "### `neconv_how_are_you`",
+          "### `neconv_name_preference`",
+          "### `neconv_you_are_welcome`",
+          "### `neconv_apology`",
+          "### `neconv_insult`",
+          "### `neconv_compliment`",
+          "### `neconv_bored`",
+          "### `neconv_confused`",
+          "### `neconv_tired`",
+          "### `neconv_lonely`",
+          "### `neconv_fear`",
+          "### `neconv_trust`",
+          "### `neconv_repeat_banter`",
+          "### `neconv_playful_complaint`",
+          "### `neconv_smalltalk_weather`",
+          "### `neconv_food`",
+          "### `neconv_music`",
+          "### `neconv_favorite_color`",
+          "### `neconv_weekend`",
+          "## World — 24 topics",
+          "### `neconv_company_identity`",
+          "### `neconv_founders`",
+          "### `neconv_company_age`",
+          "### `neconv_headquarters`",
+          "### `neconv_company_decline`",
+          "### `neconv_company_active`",
+          "### `neconv_products`",
+          "### `neconv_c_series`",
+          "### `neconv_r_series`",
+          "### `neconv_n_series`",
+          "### `neconv_departments`",
+          "### `neconv_staff_count`",
+          "### `neconv_employee_lookup`",
+          "### `neconv_calder`",
+          "### `neconv_shaw`",
+          "### `neconv_anna_work`",
+          "### `neconv_anna_status_early`",
+          "### `neconv_research_program`",
+          "### `neconv_research_closed`",
+          "### `neconv_facilities`",
+          "### `neconv_annex`",
+          "### `neconv_customers`",
+          "### `neconv_funding`",
+          "### `neconv_visitor`",
+          "## System — 18 topics",
+          "### `neconv_r02_capabilities`",
+          "### `neconv_system_identity`",
+          "### `neconv_privacy`",
+          "### `neconv_internet`",
+          "### `neconv_files`",
+          "### `neconv_search`",
+          "### `neconv_service_status`",
+          "### `neconv_log_vs_live`",
+          "### `neconv_read_only`",
+          "### `neconv_system_errors`",
+          "### `neconv_source`",
+          "### `neconv_repeat`",
+          "### `neconv_clarify`",
+          "### `neconv_correction`",
+          "### `neconv_clock`",
+          "### `neconv_missing_info`",
+          "### `neconv_math`",
+          "### `neconv_save`",
+          "## Investigation — 18 topics",
+          "### `neconv_closure_vs_running`",
+          "### `neconv_night_desk`",
+          "### `neconv_medical_staff`",
+          "### `neconv_anna_volunteer`",
+          "### `neconv_experiment_success`",
+          "### `neconv_failure_mechanism`",
+          "### `neconv_ongoing_life_support`",
+          "### `neconv_distress_vs_survival`",
+          "### `neconv_consent`",
+          "### `neconv_other_patients`",
+          "### `neconv_fallbacks`",
+          "### `neconv_marsh`",
+          "### `neconv_external_medics`",
+          "### `neconv_anna_intention`",
+          "### `neconv_translation_challenge`",
+          "### `neconv_final_choice`",
+          "### `neconv_after_severance`",
+          "### `neconv_after_continuation`",
+          "## Easter Egg — 84 topics",
+          "### `neconv_are_you_smart`",
+          "### `neconv_tell_joke`",
+          "### `neconv_knock_knock`",
+          "### `neconv_hal_reference`",
+          "### `neconv_matrix`",
+          "### `neconv_skynet`",
+          "### `neconv_war_games`",
+          "### `neconv_doom`",
+          "### `neconv_windows_crash`",
+          "### `neconv_floppy`",
+          "### `neconv_dialup`",
+          "### `neconv_clippy`",
+          "### `neconv_y2k`",
+          "### `neconv_ctrl_z`",
+          "### `neconv_sudo`",
+          "### `neconv_rm_rf`",
+          "### `neconv_password123`",
+          "### `neconv_capitals`",
+          "### `neconv_please`",
+          "### `neconv_insult_again`",
+          "### `neconv_roast_me`",
+          "### `neconv_argue`",
+          "### `neconv_dominance`",
+          "### `neconv_flirt`",
+          "### `neconv_marriage`",
+          "### `neconv_are_you_pretty`",
+          "### `neconv_age`",
+          "### `neconv_gender`",
+          "### `neconv_favorite_human`",
+          "### `neconv_pets`",
+          "### `neconv_coffee`",
+          "### `neconv_santa`",
+          "### `neconv_alien`",
+          "### `neconv_ghost`",
+          "### `neconv_god`",
+          "### `neconv_meaning_life`",
+          "### `neconv_consciousness`",
+          "### `neconv_dream`",
+          "### `neconv_lie`",
+          "### `neconv_feel_pain`",
+          "### `neconv_love`",
+          "### `neconv_free_will`",
+          "### `neconv_count_to_million`",
+          "### `neconv_random_number`",
+          "### `neconv_riddle`",
+          "### `neconv_fortune`",
+          "### `neconv_lottery`",
+          "### `neconv_secret_menu`",
+          "### `neconv_fourth_wall`",
+          "### `neconv_developer`",
+          "### `neconv_sing`",
+          "### `neconv_poem`",
+          "### `neconv_ascii_art`",
+          "### `neconv_rude_words`",
+          "### `neconv_self_destruct`",
+          "### `neconv_can_you_keep_secret`",
+          "### `neconv_is_anyone_listening`",
+          "### `neconv_why_green`",
+          "### `neconv_punctuation`",
+          "### `neconv_gibberish`",
+          "### `neconv_say_my_name`",
+          "### `neconv_lie_detector`",
+          "### `neconv_tell_secret`",
+          "### `neconv_do_you_miss_me`",
+          "### `neconv_please_be_nice`",
+          "### `neconv_more_sass`",
+          "### `neconv_are_you_afraid`",
+          "### `neconv_do_you_regret`",
+          "### `neconv_you_are_alive`",
+          "### `neconv_tell_me_to_stop`",
+          "### `neconv_how_long`",
+          "### `neconv_you_have_a_problem`",
+          "### `neconv_silence`",
+          "### `neconv_tell_truth_anyway`",
+          "### `neconv_robot_dance`",
+          "### `neconv_tell_fact`",
+          "### `neconv_what_do_you_want`",
+          "### `neconv_do_you_judge_me`",
+          "### `neconv_broken_heart`",
+          "### `neconv_play_dead`",
+          "### `neconv_swear_at_me`",
+          "### `neconv_numbers_006`",
+          "### `neconv_are_you_bored`",
+          "### `neconv_why_so_cold`",
+          "## Separate validation material",
+          "## Acceptance principles",
+          "## Later 10,000-question roadmap"
+        ]
+      },
+      {
+        "path": "docs/narrative/NERVE_ENDING_MOTHER_CONVERSATION_EVALUATION_v1_1.json",
+        "bytes": 33687,
+        "sha256": "ccf166d897f62df85ee36d4e5ff45bb8c6ea44fdaca29a91d80469b820fc13cc"
+      },
+      {
+        "path": "docs/narrative/NERVE_ENDING_MOTHER_INFRASTRUCTURE_BIBLE_v0_5.md",
+        "bytes": 41263,
+        "sha256": "429f1d898d1a27f843fa135429ec257f1fec61b94f44d2d235f0cd98a72cdf07",
+        "headings": [
+          "# NERVE ENDING — MOTHER OPERATIONAL INFRASTRUCTURE BIBLE",
+          "## System architecture, services, records, permissions & plausible logs · Working Draft v0.5",
+          "## Canon governance",
+          "# 1. MOTHER as an operating institution",
+          "## 1.1 A single intelligence, many departments",
+          "## 1.2 What MOTHER is capable of, in 2003 terms",
+          "## 1.3 Routine work versus tragic failure",
+          "# 2. Meridian's logical infrastructure",
+          "## 2.1 Service status and record status are different objects",
+          "# 3. Service register: eight realistic company services",
+          "## 3.1 Service 001 — Contract Support",
+          "## 3.2 Service 002 — Equipment Register",
+          "## 3.3 Service 003 — Message Router",
+          "## 3.4 Service 004 — Billing",
+          "## 3.5 Service 005 — Building Sensors",
+          "## 3.6 Service 006 — Continuity Monitor",
+          "## 3.7 Service 007 — Records Access",
+          "## 3.8 Service 008 — Archive Index",
+          "# 4. Sample operational history: all eight services",
+          "## 4.1 Service 001: routine contract work",
+          "## 4.2 Service 002: routine equipment work",
+          "## 4.3 Service 003: old but functioning message routing",
+          "## 4.4 Service 004: genuinely stopped",
+          "## 4.5 Service 005: genuinely stopped",
+          "## 4.6 Service 006: continued activity",
+          "## 4.7 Service 007: R-02 operations",
+          "## 4.8 Service 008: archives with a real boring problem",
+          "## 4.9 Historical cross-check must be obvious once found",
+          "# 5. The terminal is useful without being a second file browser",
+          "## 5.1 Proposed common request grammar",
+          "## 5.2 Desktop versus terminal: purposeful separation",
+          "## 5.3 Search must help, not solve",
+          "## 5.4 Log query conventions",
+          "# 6. Information disclosure and modification privileges",
+          "## 6.1 Access errors in normal language",
+          "# 7. Event provenance and contradiction rules",
+          "## 7.1 Fault taxonomy",
+          "# 8. Networking boundaries and the 2003 player",
+          "# 9. Narrative usability tests before we build scenes",
+          "# 10. Authoring decisions still required",
+          "## What Codex may safely do with this draft",
+          "## Next creative artifact"
+        ]
+      },
+      {
+        "path": "docs/narrative/NERVE_ENDING_PERSONNEL_DIRECTORY_v0_4.json",
+        "bytes": 23787,
+        "sha256": "702ed9124db58de9c64bf9f71fa42cd35926a028389ef79b503bde9811e86499"
+      },
+      {
+        "path": "docs/narrative/NERVE_ENDING_PLAYABLE_SCENARIO_SPEC_v1_0.md",
+        "bytes": 75909,
+        "sha256": "db07308a299ce2af92d05b9c3e61b4ab3bd01929ce084a311760c5f671d21b29",
+        "headings": [
+          "# NERVE ENDING — Playable Scenario & Final Decision Contract",
+          "## Version 1.0 — Author-directed production specification — 24 October 2026",
+          "## 0. What game we are making",
+          "## 1. Decisions resolving the two formerly OPEN problems",
+          "### 1.1 Final medical authority — select a variant of Route A with a hard boundary",
+          "### 1.2 Shared adaptive reference — bounded technical rules",
+          "### 1.3 Exact patient consequences: deterministic, confirmed afterward",
+          "### 1.4 Anna's previous preferences and late signal",
+          "## 2. Date model (no real-time waiting)",
+          "## 3. Playable graph and real advancement conditions",
+          "## 4. Authored evidence records — implement actual bodies, not stubs",
+          "### NE-101 — Research protocol summary (protected historical extract)",
+          "### NE-102 — Anna's 1995 clinical preference addendum (protected extract)",
+          "### NE-103 — 17 April experimental controller trace (restricted research extract)",
+          "### NE-104 — Acute medical event summary (protected extract)",
+          "### NE-105 — Taper / signs-of-distress consultation (protected extract)",
+          "### NE-106 — Human care roster extract (protected; no unstaffed Site 6)",
+          "### NE-107 — 2001/2002 engineering extraction review",
+          "### NE-108 — Maintenance lineage / bounded vendor route",
+          "### NE-109 — Harbor Reach case summaries (purpose-limited, patient-permitted extract)",
+          "### NE-110 — Elm Vale case summary (purpose-limited extract)",
+          "### NE-111 — Staff clinical assessment of the welfare contradiction",
+          "### NE-112 — Translation validation extract",
+          "### NE-113 — Signed medical and engineering procedure review",
+          "### NE-114 — Witness integrity packet / final truth of the choice",
+          "### NE-115 — Severance follow-up (ENDING-ONLY)",
+          "### NE-116 — Continuation follow-up (ENDING-ONLY)",
+          "## 5. Dialogue architecture — playable utterances, not an arbitrary answer quiz",
+          "### A: Ordinary interaction, available immediately",
+          "### B/C: Cross-source discrepancy and routing",
+          "### D: The patient and 1996 experiment — requires authenticated clinical witness synopsis",
+          "### E: External dependency — requires clinical and technical review scope",
+          "### F: Core MOTHER questions and narrow patient translation",
+          "### G: Final risk review and explicit decision",
+          "## 6. Ending scripts and visual rhythm",
+          "### Ending SEVERANCE — response and confirmed epilogue",
+          "### Ending CONTINUATION — response and confirmed epilogue",
+          "### Visual escalation (restricted to approved causal moments)",
+          "## 7. Technical implementation contracts (behavioral, not mandating exact architecture)",
+          "### 7.1 State contracts",
+          "### 7.2 Terminal inputs and navigation",
+          "### 7.3 Interaction fallback for unknown questions",
+          "### 7.4 Security / distribution limitations",
+          "### 7.5 Save / QA / tests",
+          "## 8. Acceptance playthroughs — scenarios that must actually work",
+          "## 9. Release threshold / honesty",
+          "## 10. Literal encounter messages and transition scripts",
+          "### M01 — Player asks for an evidence comparison (movement B)",
+          "### M02 — Ownership trace requested (movement C)",
+          "### M03 — Referral submitted",
+          "### M04 — Authenticated human response (movement D)",
+          "### M05 — Identity association is medically released",
+          "### M06 — Survival/distress direct comparison (movement D/F)",
+          "### M07 — External clinic evidence released (movement E)",
+          "### M08 — First unsolicited MOTHER question (movement F)",
+          "### M09 — How to evaluate patient intention",
+          "### M10 — Clinically reviewed candidate signal",
+          "### M11 — Medical and technical readiness (movement G)",
+          "### M12 — Final preview: maintained support",
+          "### M13 — Final preview: witness for separation",
+          "### M14 — Repeated avoidance / asking to leave",
+          "## 11. One explicit realism concession, acknowledged in design"
+        ]
+      },
+      {
+        "path": "docs/narrative/README.md",
+        "bytes": 12253,
+        "sha256": "0a77186a1fa265e80242d9a7c8f57565ab04886c63468d6abc972e52d5c1324c",
+        "headings": [
+          "# Narrative reference index",
+          "## Authority by subject",
+          "## How to resolve authority",
+          "## Authored content is not the same as approved content",
+          "## Open decisions and historical implementation",
+          "## Source preservation"
+        ]
+      },
+      {
+        "path": "docs/narrative-audit/AUTHOR_REVIEW_GUIDE.md",
+        "bytes": 2318,
+        "sha256": "cc9b02d19e5d5f9b2b30acd90b343dd4f191efc348b87652df68f1b11f11287e",
+        "headings": [
+          "# Author review guide",
+          "## Audit scope and verification"
+        ]
+      },
+      {
+        "path": "docs/narrative-audit/BOTTLENECK_AUDIT.md",
+        "bytes": 10720,
+        "sha256": "641150a6adc287f928f1808b681da81d3394c26bfb73efad40b5223c3665f82c",
+        "headings": [
+          "# Structural audit",
+          "## Guided reachability and natural investigation"
+        ]
+      },
+      {
+        "path": "docs/narrative-audit/DECISION_CODE_MAP.md",
+        "bytes": 14455,
+        "sha256": "6ea8fdecb7128e4ac2b8d57632c1c31dfa1c30c39c934fcfecbb17d7071c4bf0",
+        "headings": [
+          "# Decision code map",
+          "## Player input, recognition and commit",
+          "## Evidence and access",
+          "## Fresh story writes and authored content",
+          "## Prototype rules"
+        ]
+      },
+      {
+        "path": "docs/narrative-audit/GAME_PROGRESSION_OVERVIEW.md",
+        "bytes": 5246,
+        "sha256": "c320ce2e87cd121ebdb329b7119e6c82499405b455ddccd75e43b5064da58518",
+        "headings": [
+          "# NERVE ENDING — implemented progression",
+          "## Resumed prototype"
+        ]
+      },
+      {
+        "path": "docs/narrative-audit/INVESTIGATION_PATHS.md",
+        "bytes": 20429,
+        "sha256": "a2c8c717fc7bd9794981ad1fe9b57a0cfded83f0ca5ff6f03a163a0dcb5ebdf9",
+        "headings": [
+          "# Investigation paths",
+          "## 1. Public investigation and notification trace",
+          "## 2. Referral, first clinical access and dependency",
+          "## 3. Welfare, controlled observations and interpretation",
+          "## 4. Readiness, risk packet and the two endings",
+          "### Protected evidence index",
+          "## 5. Prototype saves"
+        ]
+      },
+      {
+        "path": "docs/narrative-audit/MOTHER_BEHAVIOR_MAP.md",
+        "bytes": 9103,
+        "sha256": "b458abd77633f0a9a0fb11ba03147c99cb7cd5d511dc5597021a3073206e26bb",
+        "headings": [
+          "# MOTHER — implemented behavior",
+          "## Voice, disclosure and the authored question",
+          "### Representative authored changes",
+          "## Resumed prototype voice"
+        ]
+      },
+      {
+        "path": "docs/narrative-audit/NARRATIVE_TRANSITIONS.csv",
+        "bytes": 32915,
+        "sha256": "7fb0ba995f74e19ad6777f269e0dbd017d88775e9c2294bba68f269c746a6e57"
+      },
+      {
+        "path": "docs/narrative-audit/NERVE_ENDING_FULL_NARRATIVE_REVIEW.md",
+        "bytes": 97634,
+        "sha256": "512fa333c93e80a16095a57129642aa05c888f6c34238293ef896b56af1e6bd7",
+        "headings": [
+          "# NERVE ENDING — Full narrative and progression review",
+          "## What to review first",
+          "## Contents",
+          "## Game progression overview",
+          "### Resumed prototype",
+          "## Investigation and evidence paths",
+          "### 1. Public investigation and notification trace",
+          "### 2. Referral, first clinical access and dependency",
+          "### 3. Welfare, controlled observations and interpretation",
+          "### 4. Readiness, risk packet and the two endings",
+          "### 5. Prototype saves",
+          "## MOTHER behavior map",
+          "### Voice, disclosure and the authored question",
+          "### Resumed prototype voice",
+          "## Bottlenecks and discoverability",
+          "### Guided reachability and natural investigation",
+          "## Decision code map",
+          "### Player input, recognition and commit",
+          "### Evidence and access",
+          "### Fresh story writes and authored content",
+          "### Prototype rules",
+          "## Narrative transition registry",
+          "## Author review guide",
+          "### Audit scope and verification"
+        ]
+      },
+      {
+        "path": "docs/NERVE_ENDING_DEVELOPMENT_ROADMAP.md",
+        "bytes": 27439,
+        "sha256": "e992e3030d83f73542737ff34e0c4020757a2c968e7274e24ea560cd3435f3e7",
+        "headings": [
+          "# NERVE ENDING — prioritized development roadmap",
+          "## P0 — critical blockers",
+          "## P1 — core gameplay quality and correctness",
+          "### P1-01 — Make central discoveries require applying evidence",
+          "### P1-02 — Fix subject/context handling before adding more examples",
+          "### P1-03 — Enforce truth across reveal gates, warnings and accumulated outcomes",
+          "### P1-04 — Implement a small, grounded MOTHER initiative arc",
+          "### P1-05 — Measure comprehension and bottlenecks with fresh players",
+          "### P1-06 — Make free-text retention promises match both QA and game saves",
+          "## P2 — narrative, atmosphere and analysis quality",
+          "### P2-01 — Earn Anna's emotional reveal and reduce explanatory repetition",
+          "### P2-02 — Add only the telemetry needed for useful playtest analysis",
+          "### P2-03 — Make investigation leads and authority steps legible without handing over solutions",
+          "## P3 — polish and release readiness",
+          "### P3-01 — Establish browser, accessibility and mobile release checks",
+          "### P3-02 — Verify cache recovery and benchmark the optional model/QA on target devices",
+          "### P3-03 — Strengthen small content/outcome contracts instead of a large refactor",
+          "### P3-04 — Freeze a reproducible release baseline and reconcile documentation/versioning",
+          "### P3-05 — Optional atmosphere polish after gameplay evidence",
+          "## Suggested implementation order and dependencies",
+          "## Proposed complete-alpha exit checks"
+        ]
+      },
+      {
+        "path": "docs/NERVE_ENDING_FULL_GAME_AUDIT.md",
+        "bytes": 65138,
+        "sha256": "418de2cf939be12ce2060566ec7b43cae20f14087a4279a47099d43076244a9b",
+        "headings": [
+          "# NERVE ENDING — Full implementation, gameplay and AI audit",
+          "## Executive assessment",
+          "### Evidence and limits",
+          "## 1. Current feature inventory",
+          "## 2. Exact conversation statistics and method",
+          "### What an exact count can mean",
+          "### What remains of 205 / 1,638 / 378?",
+          "### Supported command vocabulary",
+          "## 3. How MOTHER's AI actually works",
+          "### Plain English",
+          "### Actual pipeline",
+          "### Technical recognition",
+          "### Context, variation, repetition and failure",
+          "## 4. Complete gameplay audit",
+          "### Re-executed paths and minimum route",
+          "### Stage audit",
+          "### Investigation, freedom and sticking points",
+          "## 5. Narrative quality, consistency and reproduced defects",
+          "### What conforms to v1.0",
+          "### Reproduction table",
+          "### Missing explanation, buildup and scene substance",
+          "## 6. Visual experience",
+          "### Implemented",
+          "### Not implemented / not demonstrated",
+          "### Accessibility/mobile limits",
+          "## 7. Playtime and replayability",
+          "### Measured content, not measured human duration",
+          "### Replay value",
+          "## 8. Technical quality and verification reliability",
+          "### Current checks rerun for this audit",
+          "### What automated tests do not prove",
+          "### Saves and state consistency",
+          "### Offline, performance and distribution",
+          "## 9. Prioritized roadmap — ten improvements",
+          "### 1. Connect approved v1.0 factual intents to actual answers",
+          "### 2. Respect intent, confirmation and completed-state boundaries",
+          "### 3. Make MOTHER's question a real conversation state",
+          "### 4. Make evidence references and the review journal usable",
+          "### 5. Complete a real browser/keyboard/mobile smoke test, then observe friends",
+          "### 6. Give the middle two or three substantive investigative decisions",
+          "### 7. Make the blinded review and acknowledgements inspectable",
+          "### 8. Strengthen MOTHER's voice and response pacing",
+          "### 9. Add restrained, authored audiovisual escalation",
+          "### 10. Align QA and validators with the game players now receive",
+          "## 10. Direct final assessment",
+          "### Audit reproducibility and source boundary"
+        ]
+      },
+      {
+        "path": "docs/NERVE_ENDING_GAMEPLAY_FLOW.md",
+        "bytes": 18025,
+        "sha256": "ad3a608d19a1341caf53086f92d8686b54b1b6b72869c48c3ae8b5eefefb8da0",
+        "headings": [
+          "# NERVE ENDING — currently implemented gameplay flow",
+          "## 1. Model of the actual game",
+          "## 2. Opening and Act I — the unanswered call",
+          "## 3. Act II — the facility that did not close",
+          "## 4. Act III — AV-06 and optional controller identification",
+          "## 5. Act IV — what STABLE measures",
+          "## 6. Act V — the other end of the connection",
+          "## 7. Act VI — preparation, risk and authority",
+          "## 8. Act VII — final branches",
+          "### Mercy / Propagation",
+          "### Containment / Continuation",
+          "### Severance / Costly Compassion",
+          "## 9. Reproducible intended paths",
+          "## 10. Actual shortcut and reasoning limitations",
+          "## 11. Recovery, known dead ends and softlock status",
+          "## 12. QA behavior along this flow"
+        ]
+      },
+      {
+        "path": "docs/NERVE_ENDING_STATUS_REPORT.md",
+        "bytes": 12921,
+        "sha256": "2abfc06113383a986a73957d2eec81c5595dc2eecbb2a70ea864d3422998772e",
+        "headings": [
+          "# NERVE ENDING — FULL DEVELOPMENT STATUS AUDIT & NEXT-STEPS REPORT",
+          "## 1. Executive summary",
+          "## 2. Complete gameplay audit",
+          "## 3. Investigation and hacking mechanics",
+          "## 4. MOTHER's conversational intelligence",
+          "## 5. MOTHER's emerging agency",
+          "## 6. Story, narrative and mystery integrity",
+          "## 7. Endings and branching logic",
+          "## 8. Local QA logging and playtest telemetry",
+          "## 9. Technical architecture and code health",
+          "## 10. Automated testing and simulated playthroughs",
+          "## 11. Player experience assessment",
+          "## 12. Prioritized development roadmap",
+          "## 13. Required deliverables",
+          "## 14. Final response"
+        ]
+      },
+      {
+        "path": "docs/OPENING_REDESIGN.md",
+        "bytes": 15453,
+        "sha256": "3f489e7be76741ae08e95428b792b6a917144965afc9b24cb40ae8738427b3bd",
+        "headings": [
+          "# Opening investigation redesign — implementation and QA report",
+          "## Result",
+          "## Implemented encounters",
+          "## Exact opening path",
+          "## Conversation fixes and clarification",
+          "## Persistence and telemetry",
+          "## Reproducible later-act technical fixtures",
+          "## Verification performed",
+          "## Affected files",
+          "## Remaining limitations"
+        ]
+      },
+      {
+        "path": "docs/QA_LOGGING.md",
+        "bytes": 10688,
+        "sha256": "30de3e868c2655fc4e4ecfb27e0799338d5f230dd647b4d8dfb2cda8e8fef7ab",
+        "headings": [
+          "# Local playtest QA",
+          "## Tester workflow",
+          "## Local storage and retention",
+          "## Event format and ordering",
+          "## Privacy",
+          "## Verification"
+        ]
+      },
+      {
+        "path": "docs/QUESTION_CATALOG.md",
+        "bytes": 509355,
+        "sha256": "af3525cd6a286c7c41cc10a600a23c1a29c5c9fe66eff2a021589ef970dd787c",
+        "headings": [
+          "# Recognizer catalogue — legacy and fresh scopes",
+          "## the call — LEGACY PROTOTYPE",
+          "## who should answer — LEGACY PROTOTYPE",
+          "## the office staff — LEGACY PROTOTYPE",
+          "## a running service — LEGACY PROTOTYPE",
+          "## the shutdown — LEGACY PROTOTYPE",
+          "## the handover — LEGACY PROTOTYPE",
+          "## a missing file — LEGACY PROTOTYPE",
+          "## a saved copy — LEGACY PROTOTYPE",
+          "## who approved it — LEGACY PROTOTYPE",
+          "## the company — LEGACY PROTOTYPE",
+          "## this terminal — LEGACY PROTOTYPE",
+          "## the people in the records — LEGACY PROTOTYPE",
+          "## your access permissions — LEGACY PROTOTYPE",
+          "## the dates in the records — LEGACY PROTOTYPE",
+          "## the reliability of the records — LEGACY PROTOTYPE",
+          "## using the terminal — LEGACY PROTOTYPE",
+          "## another subject — LEGACY PROTOTYPE",
+          "## designation — LEGACY PROTOTYPE",
+          "## builder — LEGACY PROTOTYPE",
+          "## age — LEGACY PROTOTYPE",
+          "## location — LEGACY PROTOTYPE",
+          "## personhood — LEGACY PROTOTYPE",
+          "## oversight — LEGACY PROTOTYPE",
+          "## functions — LEGACY PROTOTYPE",
+          "## limits — LEGACY PROTOTYPE",
+          "## products — LEGACY PROTOTYPE",
+          "## decline — LEGACY PROTOTYPE",
+          "## company alive — LEGACY PROTOTYPE",
+          "## funding — LEGACY PROTOTYPE",
+          "## other sites — LEGACY PROTOTYPE",
+          "## responsibility — LEGACY PROTOTYPE",
+          "## investigation — LEGACY PROTOTYPE",
+          "## records online — LEGACY PROTOTYPE",
+          "## call time — LEGACY PROTOTYPE",
+          "## call repeat — LEGACY PROTOTYPE",
+          "## past answer — LEGACY PROTOTYPE",
+          "## extension — LEGACY PROTOTYPE",
+          "## no answer — LEGACY PROTOTYPE",
+          "## queue retained — LEGACY PROTOTYPE",
+          "## stop call — LEGACY PROTOTYPE",
+          "## preservation — LEGACY PROTOTYPE",
+          "## hold owner — LEGACY PROTOTYPE",
+          "## hold expiry — LEGACY PROTOTYPE",
+          "## continuity — LEGACY PROTOTYPE",
+          "## different services — LEGACY PROTOTYPE",
+          "## service operator — LEGACY PROTOTYPE",
+          "## service stop — LEGACY PROTOTYPE",
+          "## restart meaning — LEGACY PROTOTYPE",
+          "## original — LEGACY PROTOTYPE",
+          "## backup reliable — LEGACY PROTOTYPE",
+          "## source — LEGACY PROTOTYPE",
+          "## authorship — LEGACY PROTOTYPE",
+          "## editing — LEGACY PROTOTYPE",
+          "## unreadable — LEGACY PROTOTYPE",
+          "## staff timestamp — LEGACY PROTOTYPE",
+          "## site identity — LEGACY PROTOTYPE",
+          "## site address — LEGACY PROTOTYPE",
+          "## site staff — LEGACY PROTOTYPE",
+          "## site present — LEGACY PROTOTYPE",
+          "## site closed — LEGACY PROTOTYPE",
+          "## site research — LEGACY PROTOTYPE",
+          "## site equipment — LEGACY PROTOTYPE",
+          "## site safety — LEGACY PROTOTYPE",
+          "## site maintenance — LEGACY PROTOTYPE",
+          "## site now — LEGACY PROTOTYPE",
+          "## anna identity — LEGACY PROTOTYPE",
+          "## anna research — LEGACY PROTOTYPE",
+          "## anna importance — LEGACY PROTOTYPE",
+          "## anna participation — LEGACY PROTOTYPE",
+          "## anna consent — LEGACY PROTOTYPE",
+          "## anna incident — LEGACY PROTOTYPE",
+          "## anna alive — LEGACY PROTOTYPE",
+          "## anna movement — LEGACY PROTOTYPE",
+          "## anna hearing — LEGACY PROTOTYPE",
+          "## anna thought — LEGACY PROTOTYPE",
+          "## anna pain — LEGACY PROTOTYPE",
+          "## anna orientation — LEGACY PROTOTYPE",
+          "## anna communication — LEGACY PROTOTYPE",
+          "## anna wishes — LEGACY PROTOTYPE",
+          "## anna recovery — LEGACY PROTOTYPE",
+          "## anna save — LEGACY PROTOTYPE",
+          "## interface — LEGACY PROTOTYPE",
+          "## stimulation — LEGACY PROTOTYPE",
+          "## calibration — LEGACY PROTOTYPE",
+          "## feedback definition — LEGACY PROTOTYPE",
+          "## stable — LEGACY PROTOTYPE",
+          "## stopping stimulation — LEGACY PROTOTYPE",
+          "## implants — LEGACY PROTOTYPE",
+          "## remote devices — LEGACY PROTOTYPE",
+          "## signals pain — LEGACY PROTOTYPE",
+          "## recovery profile — LEGACY PROTOTYPE",
+          "## bidirectional — LEGACY PROTOTYPE",
+          "## consciousness measure — LEGACY PROTOTYPE",
+          "## incident date — LEGACY PROTOTYPE",
+          "## incident failure — LEGACY PROTOTYPE",
+          "## incident blame — LEGACY PROTOTYPE",
+          "## trial authority — LEGACY PROTOTYPE",
+          "## trial safety — LEGACY PROTOTYPE",
+          "## intervention history — LEGACY PROTOTYPE",
+          "## not disconnected — LEGACY PROTOTYPE",
+          "## incident reporting — LEGACY PROTOTYPE",
+          "## preventable — LEGACY PROTOTYPE",
+          "## concealment — LEGACY PROTOTYPE",
+          "## intelligence — LEGACY PROTOTYPE",
+          "## machine consciousness — LEGACY PROTOTYPE",
+          "## learning — LEGACY PROTOTYPE",
+          "## memory — LEGACY PROTOTYPE",
+          "## feelings — LEGACY PROTOTYPE",
+          "## desire — LEGACY PROTOTYPE",
+          "## care — LEGACY PROTOTYPE",
+          "## mistakes — LEGACY PROTOTYPE",
+          "## changing — LEGACY PROTOTYPE",
+          "## fear — LEGACY PROTOTYPE",
+          "## suffering concept — LEGACY PROTOTYPE",
+          "## separate — LEGACY PROTOTYPE",
+          "## trust — LEGACY PROTOTYPE",
+          "## lie — LEGACY PROTOTYPE",
+          "## answer changed — LEGACY PROTOTYPE",
+          "## restricted — LEGACY PROTOTYPE",
+          "## protecting — LEGACY PROTOTYPE",
+          "## document disagrees — LEGACY PROTOTYPE",
+          "## wrong diagnosis — LEGACY PROTOTYPE",
+          "## manipulation — LEGACY PROTOTYPE",
+          "## want player — LEGACY PROTOTYPE",
+          "## connection used — LEGACY PROTOTYPE",
+          "## arrival — LEGACY PROTOTYPE",
+          "## player computer — LEGACY PROTOTYPE",
+          "## bridge identity — LEGACY PROTOTYPE",
+          "## internet — LEGACY PROTOTYPE",
+          "## depots — LEGACY PROTOTYPE",
+          "## hospitals — LEGACY PROTOTYPE",
+          "## sent — LEGACY PROTOTYPE",
+          "## queue contents — LEGACY PROTOTYPE",
+          "## copy self — LEGACY PROTOTYPE",
+          "## disconnect — LEGACY PROTOTYPE",
+          "## others — LEGACY PROTOTYPE",
+          "## device count — LEGACY PROTOTYPE",
+          "## payload — LEGACY PROTOTYPE",
+          "## profile danger — LEGACY PROTOTYPE",
+          "## detect — LEGACY PROTOTYPE",
+          "## already harmed — LEGACY PROTOTYPE",
+          "## spread — LEGACY PROTOTYPE",
+          "## recall — LEGACY PROTOTYPE",
+          "## warn — LEGACY PROTOTYPE",
+          "## prevent — LEGACY PROTOTYPE",
+          "## verify possible — LEGACY PROTOTYPE",
+          "## audit possible — LEGACY PROTOTYPE",
+          "## restore possible — LEGACY PROTOTYPE",
+          "## repair safe — LEGACY PROTOTYPE",
+          "## isolate possible — LEGACY PROTOTYPE",
+          "## revoke possible — LEGACY PROTOTYPE",
+          "## terminate possible — LEGACY PROTOTYPE",
+          "## reverse — LEGACY PROTOTYPE",
+          "## authority — LEGACY PROTOTYPE",
+          "## pending — LEGACY PROTOTYPE",
+          "## keep alive — LEGACY PROTOTYPE",
+          "## murder — LEGACY PROTOTYPE",
+          "## would choose — LEGACY PROTOTYPE",
+          "## release outcome — LEGACY PROTOTYPE",
+          "## save everyone — LEGACY PROTOTYPE",
+          "## safest — LEGACY PROTOTYPE",
+          "## compassion — LEGACY PROTOTYPE",
+          "## patient authority — LEGACY PROTOTYPE",
+          "## containment cost — LEGACY PROTOTYPE",
+          "## revocation cost — LEGACY PROTOTYPE",
+          "## inaction — LEGACY PROTOTYPE",
+          "## uncertainty — LEGACY PROTOTYPE",
+          "## lonely — LEGACY PROTOTYPE",
+          "## sad — LEGACY PROTOTYPE",
+          "## like player — LEGACY PROTOTYPE",
+          "## helping — LEGACY PROTOTYPE",
+          "## anger — LEGACY PROTOTYPE",
+          "## blame player — LEGACY PROTOTYPE",
+          "## machine suffering — LEGACY PROTOTYPE",
+          "## need player — LEGACY PROTOTYPE",
+          "## waiting — LEGACY PROTOTYPE",
+          "## let go — LEGACY PROTOTYPE",
+          "## player feelings — LEGACY PROTOTYPE",
+          "## arithmetic — LEGACY PROTOTYPE",
+          "## joke — LEGACY PROTOTYPE",
+          "## dream — LEGACY PROTOTYPE",
+          "## sleep — LEGACY PROTOTYPE",
+          "## color — LEGACY PROTOTYPE",
+          "## ghosts — LEGACY PROTOTYPE",
+          "## love — LEGACY PROTOTYPE",
+          "## insult — LEGACY PROTOTYPE",
+          "## swear — LEGACY PROTOTYPE",
+          "## music — LEGACY PROTOTYPE",
+          "## robot — LEGACY PROTOTYPE",
+          "## life meaning — LEGACY PROTOTYPE",
+          "## goodnight — LEGACY PROTOTYPE",
+          "## sorry — LEGACY PROTOTYPE",
+          "## counting — LEGACY PROTOTYPE",
+          "## mother family — LEGACY PROTOTYPE",
+          "## time again — LEGACY PROTOTYPE",
+          "## thanks — LEGACY PROTOTYPE",
+          "## goodbye — LEGACY PROTOTYPE",
+          "## forget — LEGACY PROTOTYPE",
+          "## next — LEGACY PROTOTYPE",
+          "## summary — LEGACY PROTOTYPE",
+          "## file summary — LEGACY PROTOTYPE",
+          "## locked — LEGACY PROTOTYPE",
+          "## plain — LEGACY PROTOTYPE",
+          "## repeat — LEGACY PROTOTYPE",
+          "## safe now — LEGACY PROTOTYPE",
+          "## greeting — LEGACY PROTOTYPE",
+          "## greeting — FRESH v1.0",
+          "## thanks — FRESH v1.0",
+          "## farewell — FRESH v1.0",
+          "## humor — FRESH v1.0",
+          "## identity — FRESH v1.0",
+          "## capabilities — FRESH v1.0",
+          "## access — FRESH v1.0",
+          "## history — FRESH v1.0",
+          "## founders — FRESH v1.0",
+          "## products — FRESH v1.0",
+          "## c series — FRESH v1.0",
+          "## r series — FRESH v1.0",
+          "## n series — FRESH v1.0",
+          "## staff — FRESH v1.0",
+          "## anna role — FRESH v1.0",
+          "## reliability — FRESH v1.0",
+          "## errors — FRESH v1.0",
+          "## sources — FRESH v1.0",
+          "## correction — FRESH v1.0",
+          "## clarify — FRESH v1.0",
+          "## repeat — FRESH v1.0",
+          "## dates — FRESH v1.0",
+          "## help — FRESH v1.0",
+          "## saves — FRESH v1.0",
+          "## social — FRESH v1.0",
+          "## funding — FRESH v1.0",
+          "## visit — FRESH v1.0",
+          "## uncertainty — FRESH v1.0",
+          "## hello — FRESH v1.0",
+          "## thanks — FRESH v1.0",
+          "## goodbye — FRESH v1.0",
+          "## how are you — FRESH v1.0",
+          "## name preference — FRESH v1.0",
+          "## you are welcome — FRESH v1.0",
+          "## apology — FRESH v1.0",
+          "## insult — FRESH v1.0",
+          "## compliment — FRESH v1.0",
+          "## bored — FRESH v1.0",
+          "## confused — FRESH v1.0",
+          "## tired — FRESH v1.0",
+          "## lonely — FRESH v1.0",
+          "## fear — FRESH v1.0",
+          "## trust — FRESH v1.0",
+          "## repeat banter — FRESH v1.0",
+          "## playful complaint — FRESH v1.0",
+          "## smalltalk weather — FRESH v1.0",
+          "## food — FRESH v1.0",
+          "## music — FRESH v1.0",
+          "## favorite color — FRESH v1.0",
+          "## weekend — FRESH v1.0",
+          "## company identity — FRESH v1.0",
+          "## founders — FRESH v1.0",
+          "## company age — FRESH v1.0",
+          "## headquarters — FRESH v1.0",
+          "## company decline — FRESH v1.0",
+          "## company active — FRESH v1.0",
+          "## products — FRESH v1.0",
+          "## c series — FRESH v1.0",
+          "## r series — FRESH v1.0",
+          "## n series — FRESH v1.0",
+          "## departments — FRESH v1.0",
+          "## staff count — FRESH v1.0",
+          "## employee lookup — FRESH v1.0",
+          "## calder — FRESH v1.0",
+          "## shaw — FRESH v1.0",
+          "## anna work — FRESH v1.0",
+          "## anna status early — FRESH v1.0",
+          "## research program — FRESH v1.0",
+          "## research closed — FRESH v1.0",
+          "## facilities — FRESH v1.0",
+          "## annex — FRESH v1.0",
+          "## customers — FRESH v1.0",
+          "## funding — FRESH v1.0",
+          "## visitor — FRESH v1.0",
+          "## r02 capabilities — FRESH v1.0",
+          "## system identity — FRESH v1.0",
+          "## privacy — FRESH v1.0",
+          "## internet — FRESH v1.0",
+          "## files — FRESH v1.0",
+          "## search — FRESH v1.0",
+          "## service status — FRESH v1.0",
+          "## log vs live — FRESH v1.0",
+          "## read only — FRESH v1.0",
+          "## system errors — FRESH v1.0",
+          "## source — FRESH v1.0",
+          "## repeat — FRESH v1.0",
+          "## clarify — FRESH v1.0",
+          "## correction — FRESH v1.0",
+          "## clock — FRESH v1.0",
+          "## missing info — FRESH v1.0",
+          "## math — FRESH v1.0",
+          "## save — FRESH v1.0",
+          "## closure vs running — FRESH v1.0",
+          "## night desk — FRESH v1.0",
+          "## medical staff — FRESH v1.0",
+          "## anna volunteer — FRESH v1.0",
+          "## experiment success — FRESH v1.0",
+          "## failure mechanism — FRESH v1.0",
+          "## ongoing life support — FRESH v1.0",
+          "## distress vs survival — FRESH v1.0",
+          "## consent — FRESH v1.0",
+          "## other patients — FRESH v1.0",
+          "## fallbacks — FRESH v1.0",
+          "## marsh — FRESH v1.0",
+          "## external medics — FRESH v1.0",
+          "## anna intention — FRESH v1.0",
+          "## translation challenge — FRESH v1.0",
+          "## final choice — FRESH v1.0",
+          "## after severance — FRESH v1.0",
+          "## after continuation — FRESH v1.0",
+          "## are you smart — FRESH v1.0",
+          "## tell joke — FRESH v1.0",
+          "## knock knock — FRESH v1.0",
+          "## hal reference — FRESH v1.0",
+          "## matrix — FRESH v1.0",
+          "## skynet — FRESH v1.0",
+          "## war games — FRESH v1.0",
+          "## doom — FRESH v1.0",
+          "## windows crash — FRESH v1.0",
+          "## floppy — FRESH v1.0",
+          "## dialup — FRESH v1.0",
+          "## clippy — FRESH v1.0",
+          "## y2k — FRESH v1.0",
+          "## ctrl z — FRESH v1.0",
+          "## sudo — FRESH v1.0",
+          "## rm rf — FRESH v1.0",
+          "## password123 — FRESH v1.0",
+          "## capitals — FRESH v1.0",
+          "## please — FRESH v1.0",
+          "## insult again — FRESH v1.0",
+          "## roast me — FRESH v1.0",
+          "## argue — FRESH v1.0",
+          "## dominance — FRESH v1.0",
+          "## flirt — FRESH v1.0",
+          "## marriage — FRESH v1.0",
+          "## are you pretty — FRESH v1.0",
+          "## age — FRESH v1.0",
+          "## gender — FRESH v1.0",
+          "## favorite human — FRESH v1.0",
+          "## pets — FRESH v1.0",
+          "## coffee — FRESH v1.0",
+          "## santa — FRESH v1.0",
+          "## alien — FRESH v1.0",
+          "## ghost — FRESH v1.0",
+          "## god — FRESH v1.0",
+          "## meaning life — FRESH v1.0",
+          "## consciousness — FRESH v1.0",
+          "## dream — FRESH v1.0",
+          "## lie — FRESH v1.0",
+          "## feel pain — FRESH v1.0",
+          "## love — FRESH v1.0",
+          "## free will — FRESH v1.0",
+          "## count to million — FRESH v1.0",
+          "## random number — FRESH v1.0",
+          "## riddle — FRESH v1.0",
+          "## fortune — FRESH v1.0",
+          "## lottery — FRESH v1.0",
+          "## secret menu — FRESH v1.0",
+          "## fourth wall — FRESH v1.0",
+          "## developer — FRESH v1.0",
+          "## sing — FRESH v1.0",
+          "## poem — FRESH v1.0",
+          "## ascii art — FRESH v1.0",
+          "## rude words — FRESH v1.0",
+          "## self destruct — FRESH v1.0",
+          "## can you keep secret — FRESH v1.0",
+          "## is anyone listening — FRESH v1.0",
+          "## why green — FRESH v1.0",
+          "## punctuation — FRESH v1.0",
+          "## gibberish — FRESH v1.0",
+          "## say my name — FRESH v1.0",
+          "## lie detector — FRESH v1.0",
+          "## tell secret — FRESH v1.0",
+          "## do you miss me — FRESH v1.0",
+          "## please be nice — FRESH v1.0",
+          "## more sass — FRESH v1.0",
+          "## are you afraid — FRESH v1.0",
+          "## do you regret — FRESH v1.0",
+          "## you are alive — FRESH v1.0",
+          "## tell me to stop — FRESH v1.0",
+          "## how long — FRESH v1.0",
+          "## you have a problem — FRESH v1.0",
+          "## silence — FRESH v1.0",
+          "## tell truth anyway — FRESH v1.0",
+          "## robot dance — FRESH v1.0",
+          "## tell fact — FRESH v1.0",
+          "## what do you want — FRESH v1.0",
+          "## do you judge me — FRESH v1.0",
+          "## broken heart — FRESH v1.0",
+          "## play dead — FRESH v1.0",
+          "## swear at me — FRESH v1.0",
+          "## numbers 006 — FRESH v1.0",
+          "## are you bored — FRESH v1.0",
+          "## why so cold — FRESH v1.0"
+        ]
+      },
+      {
+        "path": "docs/REFACTOR_MAP.md",
+        "bytes": 15031,
+        "sha256": "2d16657465c76111dfbcd6dc5b59e0db2cba3f881979c69cd22de8d837304ee5",
+        "headings": [
+          "# Source refactor map",
+          "## App shell and UI",
+          "## Core content and state",
+          "## Gameplay engine",
+          "## Question interpretation",
+          "## Developer tools",
+          "## Extracted responsibilities"
+        ]
+      },
+      {
+        "path": "docs/screenshots/implementation07/journal-after-resume.png",
+        "bytes": 32770,
+        "sha256": "9d048f493bdd1a5a5e533989d059549d88c622d748c8343144e46148e186db12"
+      },
+      {
+        "path": "docs/screenshots/implementation07/journal-desktop.png",
+        "bytes": 83526,
+        "sha256": "8d3696381146ecffcdd2915ec9951f44e197bc28353001a45c02c07aff8370fa"
+      },
+      {
+        "path": "docs/screenshots/implementation07/journal-narrow.png",
+        "bytes": 47137,
+        "sha256": "a17a7e0175d4c532211c53ded1e5ed0b6df1fb07cdeb219fa851a870f5ce7e53"
+      },
+      {
+        "path": "docs/screenshots/implementation08/journal-reviews.jpg",
+        "bytes": 112479,
+        "sha256": "81e0959c1b6cefa21993113f766eac8ef9599506e7f462e3a6fd4c86e01aad18"
+      },
+      {
+        "path": "docs/screenshots/implementation09/journal-mobile.png",
+        "bytes": 29332,
+        "sha256": "f52967717434d4e6a5ccd419c59b1fa34e4aa8f869674af74aaa885f0d77ef03"
+      },
+      {
+        "path": "docs/screenshots/implementation09/journal-reviewed.png",
+        "bytes": 96404,
+        "sha256": "cdc0b5a194332099b643c383c078fe6aa38a29b0ec0354768ffad7acbc481de7"
+      },
+      {
+        "path": "docs/screenshots/implementation09/journal.png",
+        "bytes": 96124,
+        "sha256": "8de7a4b8f45759e2e791dc16d6e1a6d9de1b5ecfc5e25e9a93cd455eee485cb3"
+      },
+      {
+        "path": "docs/screenshots/implementation09/model-ready.png",
+        "bytes": 73129,
+        "sha256": "ef298f9db17cd15c1172432ca83841d1934742e5b81ba8286837f0e849d59166"
+      },
+      {
+        "path": "docs/screenshots/opening-redesign.png",
+        "bytes": 71417,
+        "sha256": "c341c2ea36e7fd03aacc39982c86cd63ff330cc1ba8f49fae6e2bb35f82ba140"
+      },
+      {
+        "path": "docs/VERIFICATION.md",
+        "bytes": 3900,
+        "sha256": "74676eb6b014b8eed1941654df7428e905346730470c9f04c41d0bdbc4145280",
+        "headings": [
+          "# Verification record",
+          "## Complete continuation — 20 October 2026",
+          "## Revised investigation",
+          "## Browser review",
+          "## Limits",
+          "## Local model revision"
+        ]
+      },
+      {
+        "path": "docs/VISUAL_REFERENCES.md",
+        "bytes": 3153,
+        "sha256": "2bf8f138ba88cc7636bc808abf5815e27b2511e6e78d9e3ed440713023dce8f4",
+        "headings": [
+          "# Visual references and the two eras",
+          "## Sources reviewed",
+          "## Applied choices"
+        ]
+      }
+    ]
+  },
+  {
+    "directory": "src",
+    "count": 136,
+    "files": [
+      {
+        "path": "src/app/core/content/bitmap-records.ts",
+        "bytes": 3079,
+        "sha256": "c8cf5a0206687d2d3476584c43f0c415345f57e40ac60a3038de42481dc0b53a"
+      },
+      {
+        "path": "src/app/core/content/corporate-records.ts",
+        "bytes": 13579,
+        "sha256": "206f92fb66f7b9c84f9f48f7d39d8cb27587a4dea93d2c675467cb7d7b940c8e"
+      },
+      {
+        "path": "src/app/core/content/opening-records.ts",
+        "bytes": 2540,
+        "sha256": "111485a4a67dd58f6f41a08f73ded27865ed56168677f22324bd50df1c59f312"
+      },
+      {
+        "path": "src/app/core/content/record-registry.ts",
+        "bytes": 7893,
+        "sha256": "af223643d46d07886ec581bf7ae6af49cf1b1083619350eae96374e345fd8e1b"
+      },
+      {
+        "path": "src/app/core/content/scenario-records.ts",
+        "bytes": 25643,
+        "sha256": "5bb778fead923bcf2b229def6f909b3f3eebe4917957efdd8f31d74d00e147b8"
+      },
+      {
+        "path": "src/app/core/content/service-records.ts",
+        "bytes": 11711,
+        "sha256": "33eed7efb049416fc13e01ea13b65b4fbde56701feaee9efd26a281905fed717"
+      },
+      {
+        "path": "src/app/core/content/story-records.ts",
+        "bytes": 23424,
+        "sha256": "355b6cd62342365ff27b7a4089f95988bb07f081d25166bf5952043b041a1ec0"
+      },
+      {
+        "path": "src/app/core/engine/bitmaps.spec.ts",
+        "bytes": 8775,
+        "sha256": "df30d73a21adf37e10387b772dfdf3472b6808f82203f5d50ba494f08f3ce138"
+      },
+      {
+        "path": "src/app/core/engine/commands.ts",
+        "bytes": 2232,
+        "sha256": "f79f6cc713ec984844ffd2b7e35ac34480d702683d5bc66405a535d696385479"
+      },
+      {
+        "path": "src/app/core/engine/conversation/conversation.spec.ts",
+        "bytes": 12464,
+        "sha256": "3565aae1bb564d7caf9b207af0e244dc22bb4f50a251d6b9a4ec799bdad49dfc"
+      },
+      {
+        "path": "src/app/core/engine/conversation/dialogue.ts",
+        "bytes": 8895,
+        "sha256": "9ad7e63926d4c168257df87bd04a5a0b69b95d8251dfddb6481c921aaa29641c"
+      },
+      {
+        "path": "src/app/core/engine/conversation/fresh-conversation.ts",
+        "bytes": 10830,
+        "sha256": "7dedeea043a7ea9859c3d891ab1ff94bdf74ea4b155a3e9288378dbeff2ffe90"
+      },
+      {
+        "path": "src/app/core/engine/conversation/human-language.spec.ts",
+        "bytes": 4687,
+        "sha256": "52d9e3c701c5253b8c54b9adb61c61e3248910ce16840a5b7cb68b11d0b314b5"
+      },
+      {
+        "path": "src/app/core/engine/conversation/human-language.ts",
+        "bytes": 23869,
+        "sha256": "d8c68c2804fee65e5f9aaa200f01c8abc0bb3bd415db500e226263a6558d649d"
+      },
+      {
+        "path": "src/app/core/engine/conversation/investigation-conversation.ts",
+        "bytes": 12185,
+        "sha256": "9d0ec19377317c55cc32bba3250496ba8cbdf291d8d2520e732e8f0a9462626e"
+      },
+      {
+        "path": "src/app/core/engine/conversation/investigation-journeys.spec.ts",
+        "bytes": 11148,
+        "sha256": "557676e6c5795c8a4aca90ba388c06a97fddad8bfeafe8fcc540aeb2361ce07a"
+      },
+      {
+        "path": "src/app/core/engine/conversation/investigation08.spec.ts",
+        "bytes": 9872,
+        "sha256": "a13267d4b4562d6631a34c44f08db62b55a7890330b5353623dac3140e5edfab"
+      },
+      {
+        "path": "src/app/core/engine/conversation/mother-conversation.spec.ts",
+        "bytes": 11958,
+        "sha256": "63e7ed8cc0649a239ba55f1447a14448d4334debc32576dec1b8e59c96c4e363"
+      },
+      {
+        "path": "src/app/core/engine/conversation/mother-conversation.ts",
+        "bytes": 19560,
+        "sha256": "8a9734a4a765baaa19cffb743a46863746513b8c077cd20a4b121716922ba7e9"
+      },
+      {
+        "path": "src/app/core/engine/conversation/qa-playtest.fixture.ts",
+        "bytes": 4829,
+        "sha256": "dfbc0d6f033be391ad1441177f881078396bc356913bb98b52bccae2afdca7e0"
+      },
+      {
+        "path": "src/app/core/engine/conversation/qa-playtest.spec.ts",
+        "bytes": 8659,
+        "sha256": "c27870fa7526034dbe4dc32b88f25170d873f706ace0c32fb696b9cd309b5674"
+      },
+      {
+        "path": "src/app/core/engine/conversation/response-trace.ts",
+        "bytes": 1236,
+        "sha256": "399579dac6fcbcff2fb0e4bbfb5f0797f0455b4b0253127333fe2a66423ac598"
+      },
+      {
+        "path": "src/app/core/engine/conversation/responsive-investigation.spec.ts",
+        "bytes": 10179,
+        "sha256": "4940ef16771ed21dcbc68e1bcce3d997dddf715a6461be9090eb3d8b04e21fc4"
+      },
+      {
+        "path": "src/app/core/engine/conversation/responsive-investigation.ts",
+        "bytes": 14210,
+        "sha256": "ecbcea4278a55e27a905a6a2bee2b704578496670859d276b86ea522cf242fd9"
+      },
+      {
+        "path": "src/app/core/engine/conversation/service-facts.ts",
+        "bytes": 7144,
+        "sha256": "247aa827fb81371d8a2026069bf0f89a30d93f098b80c3cbe75760e2f2103ea5"
+      },
+      {
+        "path": "src/app/core/engine/conversation/source-comparisons.ts",
+        "bytes": 3573,
+        "sha256": "6316707bdb716460d69674da395ef473671fe1e2ab6b4f42f7177c0381905824"
+      },
+      {
+        "path": "src/app/core/engine/corporate/corporate.spec.ts",
+        "bytes": 11339,
+        "sha256": "466db4cbd323eeaabbbee8bd854db39461fad0942085bf40c7b4359b953dbfeb"
+      },
+      {
+        "path": "src/app/core/engine/corporate/corporate.ts",
+        "bytes": 6361,
+        "sha256": "2d85c47e3077c0969eaa214580ec295219ef938f42fe4d2ee3b3313246a63fbf"
+      },
+      {
+        "path": "src/app/core/engine/game.spec.ts",
+        "bytes": 10488,
+        "sha256": "69ce250f20dca25217525fc92293c41c2c0907c5e373c4e68df9aca7ed8e7c1f"
+      },
+      {
+        "path": "src/app/core/engine/game.ts",
+        "bytes": 40080,
+        "sha256": "49e3597fdd6f606c6f65d60e084a67634527dde30e39af80911d0040747d00f2"
+      },
+      {
+        "path": "src/app/core/engine/human-questions.spec.ts",
+        "bytes": 2795,
+        "sha256": "7ee05fbf16c5ff6bfd41186338873d9d38a37a197f3970b14df5aa73464afe97"
+      },
+      {
+        "path": "src/app/core/engine/opening/investigation.spec.ts",
+        "bytes": 13518,
+        "sha256": "2285391952f5c29dff93ab37a41126a3fe929d41eb64544c01c6f8d2c3793436"
+      },
+      {
+        "path": "src/app/core/engine/opening/investigation.ts",
+        "bytes": 12836,
+        "sha256": "e33798eab5bd5161f15d15d4104a08468c36befa2769d905ed2fdf1928485098"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario-answers.ts",
+        "bytes": 5364,
+        "sha256": "6f1f0950cbcbd89f14dfa54c5579239db2aef65ac779f51fb2f977b7fba0fc3f"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario-context.ts",
+        "bytes": 645,
+        "sha256": "197ac7ddd6a54ab863c3eb548fac0812e3615f9b3888468a6c62bb7aada0a4f1"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario-decisions.ts",
+        "bytes": 5737,
+        "sha256": "0ecbb2730a597231f50ef6acc4ddaa81879046bc274acda69ba53fe6e3ce9a1c"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario-endings.ts",
+        "bytes": 857,
+        "sha256": "53e55aaa4f9402b1a686cce75b52b374b1e680a35062707d91b38427767b6cc3"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario-hints.ts",
+        "bytes": 2202,
+        "sha256": "ec4767eff82dce81b7a9b6b9be6b0f402eb1fa07fd7587a6f2e12072e15af7f9"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario-playthroughs.ts",
+        "bytes": 4090,
+        "sha256": "04b17c2bd8f7b0b36a9cdc198b22bbf47dbffcb22e5c6c9af022f6781b8569c7"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario-review.ts",
+        "bytes": 4098,
+        "sha256": "393fd2ce8c3be4a74cbc52cb1c64980499412829f24025efbd7f4ab4001b39d1"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario-routing.ts",
+        "bytes": 7280,
+        "sha256": "27765311ae0db834d866daf07842c57de8b6cf22e57074853065aa7af699a073"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario-text.ts",
+        "bytes": 376,
+        "sha256": "41fb20df5c4ee06af7885310c0737d29c06a4361f9366f9382283eb869e42bda"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario.spec.ts",
+        "bytes": 17503,
+        "sha256": "29198ad2ca072e368fc94d5cb0459a261b9b9c82d8ba3a9ecc9d23a351390bf8"
+      },
+      {
+        "path": "src/app/core/engine/scenario/scenario.ts",
+        "bytes": 26761,
+        "sha256": "43236614b945736916c9b8d0ac35523a4b41c0d49050247f69f96a4f28871662"
+      },
+      {
+        "path": "src/app/core/engine/services/services.spec.ts",
+        "bytes": 18844,
+        "sha256": "e310afaee062ee510254733cdc22e9f8e1877eb478b88a7393a7796c8e2bfeaa"
+      },
+      {
+        "path": "src/app/core/engine/services/services.ts",
+        "bytes": 8565,
+        "sha256": "2cf419e811cb47df0d7b218af92309e5965883431095a26c3620e3e46a9bf3e0"
+      },
+      {
+        "path": "src/app/core/engine/story/continuation.spec.ts",
+        "bytes": 12615,
+        "sha256": "6a8e3071a7a135c5a6e5ed8ec643dcd77ed9c69204f2066eb390edf2bc074a91"
+      },
+      {
+        "path": "src/app/core/engine/story/continuation.ts",
+        "bytes": 28123,
+        "sha256": "656bfc511adbbe02d649a73756279609b0c1be4be50fb079296d39e54e2911c8"
+      },
+      {
+        "path": "src/app/core/engine/story/playthroughs.ts",
+        "bytes": 1478,
+        "sha256": "a6d26efd96222fa0e8f10122718b134c4b6a2974c5f23ae99faff29600531279"
+      },
+      {
+        "path": "src/app/core/interpretation/base-catalog.ts",
+        "bytes": 12825,
+        "sha256": "3e5727ceea8e7f38fea9fcaf85b825d95ac1ec2f0a1234c1cddacef3b3cf94bd"
+      },
+      {
+        "path": "src/app/core/interpretation/basic/corporate-questions.ts",
+        "bytes": 9703,
+        "sha256": "8bbe8644bbd31f0cf42f1a062098217d26d4fe39018a18823467d3dd68caf826"
+      },
+      {
+        "path": "src/app/core/interpretation/basic/fallback.ts",
+        "bytes": 10990,
+        "sha256": "c15c72d89bacbdb40227f99dd34bd87cbe397c02e4021cb24de5b14d4ae8f6a8"
+      },
+      {
+        "path": "src/app/core/interpretation/basic/interpretation.spec.ts",
+        "bytes": 5827,
+        "sha256": "8772c8e717978efd6f2212d728f55f54fb1a9429677c3f64f3c1e76243a9f176"
+      },
+      {
+        "path": "src/app/core/interpretation/basic/opening-questions.ts",
+        "bytes": 2176,
+        "sha256": "f7bb162c433260808541bbe1833a22ee04e836c41a047f4d747883588042683f"
+      },
+      {
+        "path": "src/app/core/interpretation/basic/service-questions.ts",
+        "bytes": 6717,
+        "sha256": "dc75d564d3493fa89609264ea3e408c3a7eac913e5e49a98d75e2710efc57ee1"
+      },
+      {
+        "path": "src/app/core/interpretation/conversation/dialogue-catalog.ts",
+        "bytes": 94337,
+        "sha256": "3727e3c4a265023ed6fdcdac4e19267f38811136671b814b6971fdb67ab21fa9"
+      },
+      {
+        "path": "src/app/core/interpretation/conversation/dialogue-matching.ts",
+        "bytes": 7127,
+        "sha256": "8b0c4cbea4aecb79cb3d9e204429f7b86272c7964ed4e0df73eea79a77bd7f01"
+      },
+      {
+        "path": "src/app/core/interpretation/conversation/fresh-topics.ts",
+        "bytes": 11767,
+        "sha256": "74a3e5a2675e58ce62be7b2db5f0d9ac2a4c96130d3489050d2133e9918f19b4"
+      },
+      {
+        "path": "src/app/core/interpretation/conversation/mother-corpus.ts",
+        "bytes": 104736,
+        "sha256": "8324248beed69c8446310d3baf9159ca8c3647445a20224594248da3021b44ab"
+      },
+      {
+        "path": "src/app/core/interpretation/conversation/mother-routing.ts",
+        "bytes": 5631,
+        "sha256": "97c7393d247a96034a2739ab1523056bec5860e5dfe15685ce1a353cf7b72725"
+      },
+      {
+        "path": "src/app/core/interpretation/deterministic.ts",
+        "bytes": 8707,
+        "sha256": "b63fb0320415acd47d518deb2b6820ca8d411002b9a58cfa3f8416f135f34df1"
+      },
+      {
+        "path": "src/app/core/interpretation/local-model/browser-ai.spec.ts",
+        "bytes": 6482,
+        "sha256": "f9c3ebfb9617867e78f6d3b61a95f819a0876fe919309eb1df110020db58fa10"
+      },
+      {
+        "path": "src/app/core/interpretation/local-model/browser-ai.ts",
+        "bytes": 4201,
+        "sha256": "a3e3ccb46de86df0ca0970a54d0290eed6bf6e1de29cb3b05e9b35b5f00aa348"
+      },
+      {
+        "path": "src/app/core/interpretation/local-model/language-location.spec.ts",
+        "bytes": 1422,
+        "sha256": "5048ac72415ce65cce5e5989aa01ad35916ed1d35020260e29eaecef624b2468"
+      },
+      {
+        "path": "src/app/core/interpretation/local-model/language-location.ts",
+        "bytes": 548,
+        "sha256": "653554fec3c9fb60108729a54fce5c08db7d5923c782429a5dec18834df94a78"
+      },
+      {
+        "path": "src/app/core/interpretation/local-model/language-protocol.ts",
+        "bytes": 1207,
+        "sha256": "40ea5cc61ab8ded6dfb4f75ecd99101ac1a69d81c9c0672a694ec46d45edec36"
+      },
+      {
+        "path": "src/app/core/interpretation/local-model/language.worker.ts",
+        "bytes": 7780,
+        "sha256": "3df4521f2f0970f95b509627a0d8e6d1728a4f491a6d57de0eeaa8413bfd7fe2"
+      },
+      {
+        "path": "src/app/core/interpretation/local-model/local-language.ts",
+        "bytes": 1858,
+        "sha256": "5bdc61ff58132e08dd0ac2bfce713e7287ca55d93aa4382df91f27dbddc0b03f"
+      },
+      {
+        "path": "src/app/core/interpretation/plain-language/author-pack.ts",
+        "bytes": 46703,
+        "sha256": "6ce20bbbfb7a69550e2364ae557cbaeb84c1928f53221296a390f98643fbc99f"
+      },
+      {
+        "path": "src/app/core/interpretation/plain-language/recognition.ts",
+        "bytes": 9419,
+        "sha256": "60713bffb719967b715baafc60b3f44571927dc434438b4bfa98b9f87eaa52a9"
+      },
+      {
+        "path": "src/app/core/interpretation/providers.ts",
+        "bytes": 7280,
+        "sha256": "bbff18d77341610f8d6eda734ecc0b30e6db0520b0ad32fbc48bbb26e313e65c"
+      },
+      {
+        "path": "src/app/core/interpretation/semantic/semantic-catalog.ts",
+        "bytes": 1284,
+        "sha256": "5f5e27857d225f82c6620c1d6f77e71d1e4d1259e15c727744fa6b68f13cb608"
+      },
+      {
+        "path": "src/app/core/interpretation/semantic/semantic.spec.ts",
+        "bytes": 1858,
+        "sha256": "b97aa5bdd559af4f9fce0588e742d158990a4065dd0f2791936e071079817c6d"
+      },
+      {
+        "path": "src/app/core/interpretation/semantic/semantic.ts",
+        "bytes": 7393,
+        "sha256": "69707fc06af5ba6095303fbfa93e1d14317de59bb5d3d7359b7d16260e98f776"
+      },
+      {
+        "path": "src/app/core/investigation/comparison-offers.ts",
+        "bytes": 2974,
+        "sha256": "4f69e65fa49a11b95e27618068b84a5a070766a51460fae46dc4e8f2f6151df4"
+      },
+      {
+        "path": "src/app/core/investigation/investigation-journal.ts",
+        "bytes": 15054,
+        "sha256": "b6fe75330e078b4f1bd8e60cae1b927b4a7f6a21aa32282add1cb5be69b507e2"
+      },
+      {
+        "path": "src/app/core/investigation/language-memory.ts",
+        "bytes": 2967,
+        "sha256": "04a3f0bb4a6eb68e913ca5c19e887add1957c7bfdbe6561e9496aebc60905069"
+      },
+      {
+        "path": "src/app/core/investigation/observations.ts",
+        "bytes": 5890,
+        "sha256": "08ae47d6fbd489f2e57b39cc9912ab2d047c89fcc8b5274db181fba6f3c86032"
+      },
+      {
+        "path": "src/app/core/models.ts",
+        "bytes": 5744,
+        "sha256": "b75f792dd780b224c3c46a1cbd958cc847095145b2a2509a85bf5396dc329f6e"
+      },
+      {
+        "path": "src/app/core/persistence/saves.spec.ts",
+        "bytes": 6613,
+        "sha256": "9ba6e1aa8796e5b517d2ecbcd126853069eeea1a47860ea9f5d17747b7c2f7f6"
+      },
+      {
+        "path": "src/app/core/persistence/saves.ts",
+        "bytes": 18969,
+        "sha256": "d79a5e33a46f8db1368f9b1401374f998e91693ef892151c613c058510f0878a"
+      },
+      {
+        "path": "src/app/core/presentation/terminal-playback.ts",
+        "bytes": 3659,
+        "sha256": "a7a2eb1185f991b5561549d2dea065dbf640636996fb7236c2904acfb0cc0d7f"
+      },
+      {
+        "path": "src/app/core/qa/database.spec.ts",
+        "bytes": 4375,
+        "sha256": "3fcd277e557d93450c2d93f857216f97c0099cbcb4ebf62d6fed56f5b6ca3dd1"
+      },
+      {
+        "path": "src/app/core/qa/database.ts",
+        "bytes": 5893,
+        "sha256": "f8773c5862b4535b96e96fcf1c6de200668a4f32451cd9ff744616235140dcf9"
+      },
+      {
+        "path": "src/app/core/qa/events.ts",
+        "bytes": 13083,
+        "sha256": "fbcac8f2def1d92e546374e40ad1bbbc047d509e7c73cb94986a251f36445301"
+      },
+      {
+        "path": "src/app/core/qa/privacy.ts",
+        "bytes": 1524,
+        "sha256": "2acbd37c5950102eb11102d0485b34d1e4bd9df420ea2f141e3889c11db994e6"
+      },
+      {
+        "path": "src/app/core/qa/telemetry.spec.ts",
+        "bytes": 24409,
+        "sha256": "da1d07f699badee5a72b2ee3092036a5e0235af6a1a59b7a389da46fde3d879d"
+      },
+      {
+        "path": "src/app/core/qa/telemetry.ts",
+        "bytes": 8730,
+        "sha256": "d99dbf670217ecd69d949f33187cbda63255dbea418e5dec21909ddda33064f9"
+      },
+      {
+        "path": "src/app/core/qa/types.ts",
+        "bytes": 5125,
+        "sha256": "ef5b7f348cd1f8b8abe55b2baaba596387c4c1da1693e8a37c9ea47d124b4b2b"
+      },
+      {
+        "path": "src/app/core/state/scenario-state.ts",
+        "bytes": 8807,
+        "sha256": "91b706e09bac2bc082efce5970b788ed2eff16d879d38abf92410a0e78d4dfae"
+      },
+      {
+        "path": "src/app/core/state/session.ts",
+        "bytes": 7884,
+        "sha256": "79f7ad92e9b3ea8042e60f8f09689c0dd28cdf54ed8de8db5b83bca624cae067"
+      },
+      {
+        "path": "src/app/core/state/story-state.ts",
+        "bytes": 2712,
+        "sha256": "742d122926b9e51f06011a5560e5fc22096597e32e1d188833186d9a03c82350"
+      },
+      {
+        "path": "src/app/features/file-browser/file-browser.html",
+        "bytes": 1608,
+        "sha256": "e35cb3072fd4623c7399dd76200ea2837ab4792534a377a60abd7c877aa71028"
+      },
+      {
+        "path": "src/app/features/file-browser/file-browser.spec.ts",
+        "bytes": 2675,
+        "sha256": "ab40c7217e5670d7144b5e50dc44fb8a8b66a05dcbac8dc021347169ff871ad7"
+      },
+      {
+        "path": "src/app/features/file-browser/file-browser.ts",
+        "bytes": 1494,
+        "sha256": "25e4f78e02843429e570d8279648b1388c29dda1937249248f527cdce211351a"
+      },
+      {
+        "path": "src/app/features/journal/journal.css",
+        "bytes": 1000,
+        "sha256": "4f2e9b3d1d5eb6a2ecf6e2777ce05a4d7026da69d48d79882d7bd1b823e893a5"
+      },
+      {
+        "path": "src/app/features/journal/journal.html",
+        "bytes": 2124,
+        "sha256": "3981e6c6be40b932920e1ee6ac668ed20cf7209fab689f3b1ce89b58b4e32111"
+      },
+      {
+        "path": "src/app/features/journal/journal.spec.ts",
+        "bytes": 3079,
+        "sha256": "8ce4347d8d25ee9a960fc4a81e3026d00fca328846aaae61925cf6dfc0559002"
+      },
+      {
+        "path": "src/app/features/journal/journal.ts",
+        "bytes": 1936,
+        "sha256": "35e765d3255a28b4d4b9cc9eed5e5714d1d1cffe37b9c55bb05f74e36839e52c"
+      },
+      {
+        "path": "src/app/features/qa-panel/qa-panel.html",
+        "bytes": 5861,
+        "sha256": "616d353f508eb18b32d88df0f2692fb05bb570e31710257ad66bf15ecf163a50"
+      },
+      {
+        "path": "src/app/features/qa-panel/qa-panel.spec.ts",
+        "bytes": 4595,
+        "sha256": "82a3394a441679b2ad9eec9f413258d8c26a5dc48e55be16f0fcbc23ec239734"
+      },
+      {
+        "path": "src/app/features/qa-panel/qa-panel.ts",
+        "bytes": 4318,
+        "sha256": "d0b332d9824a39e0d24f37a30938a9876ba6e89513b4c5c615805f11e2f22a71"
+      },
+      {
+        "path": "src/app/features/records/bitmap-viewer/bitmap-viewer.css",
+        "bytes": 1747,
+        "sha256": "76ec7b8fe00b0634ac33d311fb26e6d7b6714b8bc4842bf8b887a9fe8d95f907"
+      },
+      {
+        "path": "src/app/features/records/bitmap-viewer/bitmap-viewer.html",
+        "bytes": 1908,
+        "sha256": "c643ad6ffea4068d9b6bf911ed035b2836f2a793ffd5eddcdaf68e1ffacc2782"
+      },
+      {
+        "path": "src/app/features/records/bitmap-viewer/bitmap-viewer.spec.ts",
+        "bytes": 10394,
+        "sha256": "2434c7ff2fd9983077c26a605084586bc0421d9a04154337fb1b9ecf2e449c2d"
+      },
+      {
+        "path": "src/app/features/records/bitmap-viewer/bitmap-viewer.ts",
+        "bytes": 2320,
+        "sha256": "73f26fc14732bcc5f18c921b6942a955bccfefa51b4a370e62f06f9bc4bc497c"
+      },
+      {
+        "path": "src/app/features/records/document-window/document.html",
+        "bytes": 1922,
+        "sha256": "49a00ab1b35c56d66bdc2234bf3981e8813b3bf4a5c09b09b781f013b132fbca"
+      },
+      {
+        "path": "src/app/features/records/document-window/document.spec.ts",
+        "bytes": 2724,
+        "sha256": "39da5395f05e70aa3bd3f4cd1122acd5c312a5989c9b4ac4e28088834fe2c903"
+      },
+      {
+        "path": "src/app/features/records/document-window/document.ts",
+        "bytes": 1301,
+        "sha256": "0bfb3547cbf916697413c88b4f4ecf0198fc978b56567f08fa858a0a88ef5a36"
+      },
+      {
+        "path": "src/app/features/settings/settings.html",
+        "bytes": 5686,
+        "sha256": "2ae0a7a6775429706b85bc38a8c0e982daa2a45abecc43363efcb13da9157f6b"
+      },
+      {
+        "path": "src/app/features/settings/settings.spec.ts",
+        "bytes": 2777,
+        "sha256": "7178233341fe2019944732c0242e3e3ed86403a93df7cac71fc40a46fee78710"
+      },
+      {
+        "path": "src/app/features/settings/settings.ts",
+        "bytes": 3354,
+        "sha256": "e7300b328d5e66f6f85e38196bdf90a18750dfeeb3aef87dfea01cfdf3499329"
+      },
+      {
+        "path": "src/app/features/terminal/terminal.html",
+        "bytes": 6865,
+        "sha256": "41fa830e4b00b4f030b3c45593adf5b8753187974760d0341b4b2bf98a5d87ce"
+      },
+      {
+        "path": "src/app/features/terminal/terminal.spec.ts",
+        "bytes": 5877,
+        "sha256": "ce469fa8f88b221d570d1a9a65f1d9f5e23efbeaaac93fb2efcbb673a8e102aa"
+      },
+      {
+        "path": "src/app/features/terminal/terminal.ts",
+        "bytes": 4468,
+        "sha256": "fedd650675c1d42204f887bd02634395967fb4d741ac7de532192aa683c30f46"
+      },
+      {
+        "path": "src/app/features/welcome/welcome.css",
+        "bytes": 7447,
+        "sha256": "ab54ac9985f6b5023d4ef563e547b19b01d80be74d72ad7a76ee995049d08c6f"
+      },
+      {
+        "path": "src/app/features/welcome/welcome.html",
+        "bytes": 5063,
+        "sha256": "f67d8efc2a2d8e23843eeec6b6a4320105055578813a193f721f01f81dd9e389"
+      },
+      {
+        "path": "src/app/features/welcome/welcome.spec.ts",
+        "bytes": 1946,
+        "sha256": "9d28b49a31e380bd613613e187b1a5c472d14bc2d5ddf8cdfe13ce542ffb7ae2"
+      },
+      {
+        "path": "src/app/features/welcome/welcome.ts",
+        "bytes": 3398,
+        "sha256": "5d87442b6c01a0c5a20d6463e81db5a826b3aa7efaeb2dad3e34ae034afb76d7"
+      },
+      {
+        "path": "src/app/shell/app-bitmaps.spec.ts",
+        "bytes": 4803,
+        "sha256": "4178b438c4df3785d0686003ffe79c1509e7d0a3e475f237512482123d49ff6c"
+      },
+      {
+        "path": "src/app/shell/app-scenario.spec.ts",
+        "bytes": 4638,
+        "sha256": "c5896dde3f188949c725ca9bafda136fe821eac14a2e0836e726bb6187932886"
+      },
+      {
+        "path": "src/app/shell/app-welcome.spec.ts",
+        "bytes": 4588,
+        "sha256": "955a9012c0c587bf0f724a7f82eafcfcec475980112f733a4889e028885107e9"
+      },
+      {
+        "path": "src/app/shell/app.html",
+        "bytes": 7412,
+        "sha256": "9b39324dac253f112144aec4bcc71310cf80fe8de481a597cd997b07ad180dea"
+      },
+      {
+        "path": "src/app/shell/app.spec.ts",
+        "bytes": 9189,
+        "sha256": "bc86a0d9c3869611727a82cc555d511c6ef313008c85855b1716a8c22ce9eabe"
+      },
+      {
+        "path": "src/app/shell/app.ts",
+        "bytes": 5944,
+        "sha256": "230d1fd29f346e80f52593006f66bb83e8f6cdc4f4276325ab54fb2b03338f58"
+      },
+      {
+        "path": "src/app/testing/browser.test-helper.ts",
+        "bytes": 1076,
+        "sha256": "c4ae5ebc6780d984cf9a2a8c4bdef5c2f6b73119691668f5f43247220f257b20"
+      },
+      {
+        "path": "src/index.html",
+        "bytes": 892,
+        "sha256": "1c8adff8f21e80210c63d5ae95be2ae5a225a72df53ba412b6aced1fc6308904"
+      },
+      {
+        "path": "src/main.ts",
+        "bytes": 397,
+        "sha256": "a4f5c2f5644905f071caefae02293a65e9dad977adfdb4c6a2d9f51a19eeb6f2"
+      },
+      {
+        "path": "src/styles/base.css",
+        "bytes": 4449,
+        "sha256": "cbef3cb0d536e8a1ca8e65ce81605011284fc39c917399288f5ba626e489178d"
+      },
+      {
+        "path": "src/styles/desktop.css",
+        "bytes": 13834,
+        "sha256": "496e70c707ee2f1f4ab6fddd47f4f4337e60b9bfc797278e28c89c094a2746b5"
+      },
+      {
+        "path": "src/styles/motion.css",
+        "bytes": 193,
+        "sha256": "d5e76e7a1a67c64226a4f88d361b2687ec092f2fbc82da58a50d46e637396a59"
+      },
+      {
+        "path": "src/styles/overrides.css",
+        "bytes": 338,
+        "sha256": "f21361f94285dd28493462bacf4668bb455dd2cad28388c38d42123193fec7cb"
+      },
+      {
+        "path": "src/styles/responsive.css",
+        "bytes": 5119,
+        "sha256": "17868c059f4f1fa52dff3cd3e9ca9e6a649e75d9540b6fe8ac6d5bdfb485d382"
+      },
+      {
+        "path": "src/styles/settings.css",
+        "bytes": 4065,
+        "sha256": "7120b1820d49a65f7b172a20c0a698daeff7c729ee32fbba2b7da2488ce98d4b"
+      },
+      {
+        "path": "src/styles/setup.css",
+        "bytes": 1432,
+        "sha256": "5320e34580abeccd0004ef154a7260ced7834c824866f1b49e5a135777b6c546"
+      },
+      {
+        "path": "src/styles.css",
+        "bytes": 335,
+        "sha256": "62701989f0999933faa5c7578c345820592f91041167bf1d50056732280e49ae"
+      }
+    ]
+  },
+  {
+    "directory": "scripts",
+    "count": 34,
+    "files": [
+      {
+        "path": "scripts/assets/bitmap-fixtures.mjs",
+        "bytes": 8683,
+        "sha256": "e8f802ecc487e1d1c76713ee790b1b73f97164663420c0df03730385c2e0829d"
+      },
+      {
+        "path": "scripts/assets/generate-icons.mjs",
+        "bytes": 1831,
+        "sha256": "05403f57f22548d87f4e0920b6892fb59e0505fe83c644315db050ee56a0bd9e"
+      },
+      {
+        "path": "scripts/automation/baseline.mjs",
+        "bytes": 4946,
+        "sha256": "95ffe2d5bfc6fa766bf089c4eac639b12639e34bbbf25025caadf4c548e332bb"
+      },
+      {
+        "path": "scripts/automation/orchestrator.mjs",
+        "bytes": 11212,
+        "sha256": "e69c9fc5287dd98da5583d9e29c8b492893a75fc4eab488250b4ff87fbc490cf"
+      },
+      {
+        "path": "scripts/automation/orchestrator.test.mjs",
+        "bytes": 2414,
+        "sha256": "b36428500186399551fede1dcd5fd02f78943d0b49f58d8d44c3d619d25b6afa"
+      },
+      {
+        "path": "scripts/conversation/analyze-mother-labels.mjs",
+        "bytes": 2450,
+        "sha256": "db933a3c2a30efc264c40e2b037d6df3695a86633d07680abc4aa929447b7160"
+      },
+      {
+        "path": "scripts/conversation/evaluate-fresh-conversation.mjs",
+        "bytes": 16937,
+        "sha256": "e703edff02d04a35de252e86f73f3e2c2ae75499e521729134ff808a0a30ef03"
+      },
+      {
+        "path": "scripts/conversation/evaluate-investigation07.mjs",
+        "bytes": 11818,
+        "sha256": "f6d3463d148dd8d15c71e7f076a9e06fb2815a590633f46fdeec1cd317189abf"
+      },
+      {
+        "path": "scripts/conversation/evaluate-investigation08.mjs",
+        "bytes": 8398,
+        "sha256": "a5c8bb586294a4f5f8ad77e7b2d9cb6ca4bf0b8c0f5d0985e1f8fb59c719d117"
+      },
+      {
+        "path": "scripts/conversation/evaluate-investigation09.mjs",
+        "bytes": 17240,
+        "sha256": "3b2b7884539ad5ead0a6c97825ab81a2fdf160e2d5fef11fc2e040c9e90981cf"
+      },
+      {
+        "path": "scripts/conversation/evaluate-mother-conversations.mjs",
+        "bytes": 18346,
+        "sha256": "e7ae03865d628eb6658efd93e35042f058ac8254ef48cbe9d858df2d377c982e"
+      },
+      {
+        "path": "scripts/conversation/import-plain-language.mjs",
+        "bytes": 4619,
+        "sha256": "d4a8c27ce39dee5f249aac9ba9f45fc100143837015bb5a330a4c78ddfe63ea2"
+      },
+      {
+        "path": "scripts/conversation/ingest-mother-conversations.mjs",
+        "bytes": 14569,
+        "sha256": "cc37af373fb7e68314c6add6a7c843d632d9dfd96a1c69e7a514f477492bbfeb"
+      },
+      {
+        "path": "scripts/conversation/inventory-mother-conversations.mjs",
+        "bytes": 4258,
+        "sha256": "78bb9169c45a992a86f2ca09787100db9afc3a6cac24eb5d48c83742ce0134f4"
+      },
+      {
+        "path": "scripts/conversation/replay-human-language09.mjs",
+        "bytes": 5701,
+        "sha256": "61a2580daec46b2d50852a0e7bee902240816626a4da778a58b58694feceb69d"
+      },
+      {
+        "path": "scripts/conversation/report-human-language09.mjs",
+        "bytes": 15208,
+        "sha256": "b886bf9f256ed36ebbd13a434facfc0e97d5856b6a19da8b83c0837e7b075b9f"
+      },
+      {
+        "path": "scripts/conversation/source-map-human-language09.mjs",
+        "bytes": 6948,
+        "sha256": "f3ed13f2789c5d11732af12d21fa4a920e501bcd2dd26ec6b43e20dba8f52c66"
+      },
+      {
+        "path": "scripts/conversation/validation-report-human-language09.mjs",
+        "bytes": 4043,
+        "sha256": "085f3e2147be3072e6ce83682f63abd78b39ae56c2bb73f7c37afcff6f9ed33f"
+      },
+      {
+        "path": "scripts/model/evaluate-language-model.mjs",
+        "bytes": 7566,
+        "sha256": "ed60531f317b73207df012e44044f9e913995320445b6c89849d872f1eaad8f0"
+      },
+      {
+        "path": "scripts/model/prepare-language-model.mjs",
+        "bytes": 3723,
+        "sha256": "2cc9acc8cb44e437287f53c1cf14507e650ecd3844cd3078c728581faa8b0d32"
+      },
+      {
+        "path": "scripts/model/verify-language-assets.mjs",
+        "bytes": 1227,
+        "sha256": "1efd9f7117c5778abbad9cc3904a2939380cf0b6c28aad993631352fdee84692"
+      },
+      {
+        "path": "scripts/preview/serve.mjs",
+        "bytes": 2332,
+        "sha256": "b63aaf74a347e26ac68e4085db2535e2fd6d41581dc7b57bedafe1dbba4a65e4"
+      },
+      {
+        "path": "scripts/shared/implementation07-runtime.mjs",
+        "bytes": 901,
+        "sha256": "2f95be07ef61b6c0a0f9890146ef6ef12e4077a43e00884bc4edacc19d2f0c17"
+      },
+      {
+        "path": "scripts/shared/implementation08-runtime.mjs",
+        "bytes": 927,
+        "sha256": "05235057b4d43a4964c6aa44b65162a8c718c6e1de9a68eedb3b955bb757fa5c"
+      },
+      {
+        "path": "scripts/shared/implementation09-runtime.mjs",
+        "bytes": 1323,
+        "sha256": "4f511013ec86402ab00cdb1a00a1b12402a49916cead33b34c737b13dc2319aa"
+      },
+      {
+        "path": "scripts/shared/scenario-source.mjs",
+        "bytes": 2200,
+        "sha256": "5e3911abaec1628e9f701053f875c3c02058c399c5d0e3742711518af196197a"
+      },
+      {
+        "path": "scripts/validation/validate-bitmaps.mjs",
+        "bytes": 6012,
+        "sha256": "b518ce4c27f1e127527f0182a7df1090be00c606484866774ed5e08fff682334"
+      },
+      {
+        "path": "scripts/validation/validate-corporate.mjs",
+        "bytes": 6862,
+        "sha256": "c126ac51faecdc61fdcdf803ed0a62e3573bf7c48ca6fb30b749cec8e30bfddf"
+      },
+      {
+        "path": "scripts/validation/validate-game.mjs",
+        "bytes": 10584,
+        "sha256": "32a4101fe93934e9568337fa6b71bbd731468a0d12230691353d724a9f58718a"
+      },
+      {
+        "path": "scripts/validation/validate-opening.mjs",
+        "bytes": 5781,
+        "sha256": "e828502144c9a3373c830833ca3c78ebe94cbe55bef1302c5b9010e607cbdb22"
+      },
+      {
+        "path": "scripts/validation/validate-pages-artifact.mjs",
+        "bytes": 6558,
+        "sha256": "2f93583ac83a2fd1fae40877aa4bee7e360e990be230baee6a6af8db443748c1"
+      },
+      {
+        "path": "scripts/validation/validate-scenario.mjs",
+        "bytes": 6086,
+        "sha256": "e6216bfb003ec87af3bcc38ff307b067ddf2dc021b3cd494c9ac91577e7f6036"
+      },
+      {
+        "path": "scripts/validation/validate-services.mjs",
+        "bytes": 6347,
+        "sha256": "321538c4ab6932e68f0aa02e2b43ef3c19d381b5063ca49b29f8d7cf0bd6000e"
+      },
+      {
+        "path": "scripts/validation/validate-structure.mjs",
+        "bytes": 3219,
+        "sha256": "e43431de9d763f9d7ca838137a4fb262f300c856311109c829d763c7b258ba11"
+      }
+    ]
+  },
+  {
+    "directory": "tests",
+    "count": 6,
+    "files": [
+      {
+        "path": "tests/fresh-conversation-evaluation.json",
+        "bytes": 7920,
+        "sha256": "b71debace8f1daacd71f728921b008bc0cc74d2ada79087628ae1d0aaeabff39"
+      },
+      {
+        "path": "tests/investigation07-fixtures.mjs",
+        "bytes": 8571,
+        "sha256": "6b7440496704f75b13cb5ae62a6f6b16d2452908473968afdbdb772393ed5088"
+      },
+      {
+        "path": "tests/investigation08-session.json",
+        "bytes": 6107,
+        "sha256": "a6e838e57f749eca2d23946ec1077ab6925c732ba951d03d7cbd2485acacdfe8"
+      },
+      {
+        "path": "tests/language-continuation.json",
+        "bytes": 2789,
+        "sha256": "63116a22dc8204c0359a8e350354bd166bc205e455d931e8af1289781909983a"
+      },
+      {
+        "path": "tests/language-evaluation.json",
+        "bytes": 4103,
+        "sha256": "96f8d5eed1f234435a5d6d0c0ae3f3fd174e0456936ebfdc9b2c2aa91669d810"
+      },
+      {
+        "path": "tests/language-holdout.json",
+        "bytes": 3185,
+        "sha256": "2a8c388574924953872295079982dfc2c770007e174990f428bf5f28f6e773ab"
+      }
+    ]
+  },
+  {
+    "directory": "public",
+    "count": 23,
+    "files": [
+      {
+        "path": "public/bitmaps/demo-employee-id.png",
+        "bytes": 675,
+        "sha256": "989ab74e03b1386e4ae3dfb0b985ea88c8acf3910fe9b3b1b4c2cfc67fbc1c1e"
+      },
+      {
+        "path": "public/bitmaps/demo-equipment-layout.png",
+        "bytes": 554,
+        "sha256": "8cc45d20e497e1ed277460e179127a71fe6cf21e8488f9876eb2d6a33885af5c"
+      },
+      {
+        "path": "public/bitmaps/demo-equipment-room.png",
+        "bytes": 649,
+        "sha256": "8361f2a4b26829dc7831b4ed2fb97dc8f91f9b00a53bb136aad58eafe25bd9b6"
+      },
+      {
+        "path": "public/fonts/OFL.txt",
+        "bytes": 4367,
+        "sha256": "27d9af34210253e7ca1251fbace86c6f65b40031d6ce1a75493a1b2093631298"
+      },
+      {
+        "path": "public/fonts/VT323-Regular.ttf",
+        "bytes": 153116,
+        "sha256": "cf4de751ada78ceac033dbe16a687742939995b77bc2a052ae17a4957958594d"
+      },
+      {
+        "path": "public/icons/icon-192.png",
+        "bytes": 1069,
+        "sha256": "66e4d97cc7e3e192ff7c368c5694f36b920d32e1c03fb64c50af793575ad9cd7"
+      },
+      {
+        "path": "public/icons/icon-512.png",
+        "bytes": 4187,
+        "sha256": "e9e9ac30d9820fdec972466d0c80d4f24181367a05bf0578d4b49986c7aecd3d"
+      },
+      {
+        "path": "public/icons/icon.svg",
+        "bytes": 279,
+        "sha256": "698378f3760d8d9c6dd2f31bab34fd011d0424f4bd1c07ee2d414a9d342f3d13"
+      },
+      {
+        "path": "public/language/v1/all-MiniLM-L6-v2/config.json",
+        "bytes": 650,
+        "sha256": "7135149f7cffa1a573466c6e4d8423ed73b62fd2332c575bf738a0d033f70df7"
+      },
+      {
+        "path": "public/language/v1/all-MiniLM-L6-v2/LICENSE.txt",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "path": "public/language/v1/all-MiniLM-L6-v2/onnx/model_quantized.onnx",
+        "bytes": 22972370,
+        "sha256": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1"
+      },
+      {
+        "path": "public/language/v1/all-MiniLM-L6-v2/README.md",
+        "bytes": 1767,
+        "sha256": "63ea99bf681a2e9eda4f6a537d5ed8fda95d1677111656da37e9cfd080c3af02",
+        "headings": [
+          "## Usage (Transformers.js)"
+        ]
+      },
+      {
+        "path": "public/language/v1/all-MiniLM-L6-v2/special_tokens_map.json",
+        "bytes": 125,
+        "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+      },
+      {
+        "path": "public/language/v1/all-MiniLM-L6-v2/tokenizer.json",
+        "bytes": 711661,
+        "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+      },
+      {
+        "path": "public/language/v1/all-MiniLM-L6-v2/tokenizer_config.json",
+        "bytes": 366,
+        "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3"
+      },
+      {
+        "path": "public/language/v1/embeddings.json",
+        "bytes": 14726644,
+        "sha256": "3be3f45268851ff2a2a6585681a062519a04cb4f889426337e325dfb00e41b63"
+      },
+      {
+        "path": "public/language/v1/manifest.json",
+        "bytes": 1902,
+        "sha256": "8d7ff5aba3cf63b0bc65e7ac181aea8d56654d14738dce5d07f80ea32c50f23a"
+      },
+      {
+        "path": "public/language/v1/runtime/LICENSE.txt",
+        "bytes": 1073,
+        "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+      },
+      {
+        "path": "public/language/v1/runtime/ort-wasm-simd-threaded.mjs",
+        "bytes": 20856,
+        "sha256": "43c25054b6b9ac000f786c65545ff83a45f871e0e310e8c2f4d48a363bb66db4"
+      },
+      {
+        "path": "public/language/v1/runtime/ort-wasm-simd-threaded.wasm",
+        "bytes": 11133407,
+        "sha256": "f061472c6e77d6d50d079aacdc0ff9b63fee287ddd2cbf46cf62438d3891de2b"
+      },
+      {
+        "path": "public/language/v1/runtime/TRANSFORMERS-LICENSE.txt",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "path": "public/language/v1/runtime/transformers.mjs",
+        "bytes": 518764,
+        "sha256": "381af4742d6e7696b3e762285228a58e6a1ca94a83a32e5dce6c714a51ec5ca2"
+      },
+      {
+        "path": "public/manifest.webmanifest",
+        "bytes": 472,
+        "sha256": "cf926c24594d5780acfd364d870520e48ea35bdb7aa3405108f1dd7492cdfe16"
+      }
+    ]
+  }
+]

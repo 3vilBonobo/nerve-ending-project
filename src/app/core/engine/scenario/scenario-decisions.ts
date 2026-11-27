@@ -3,7 +3,9 @@ import type { ScenarioContext } from './scenario-context';
 import { caseEventAllowed } from '../../state/scenario-state';
 import { scenarioEnding } from './scenario-endings';
 import { scenarioHint } from './scenario-hints';
-import { message } from './scenario-text';
+import { message, normal } from './scenario-text';
+/** An answer to the care question is an interpretation, never consent. */
+export const careInterpretation = (input: string): boolean => !input.includes('?') && /^(?:i (?:think|believe|dont know|do not know)|neither|both|none|successful care means|success means|you can preserve life|keeping her alive|her wishes|helping her|she (?:wants|doesnt want))\b/.test(normal(input));
 /** Preview, confirmation and philosophical replies stay separate: a conversational YES is never clinical consent. */
 export function handleScenarioDecision(context: ScenarioContext): Transition | undefined {
     const { caseState, normalizedInput, input, family, hasEvent, recordEvent, reply, requireEvent, requireClinicalScope } = context;
@@ -108,12 +110,11 @@ export function handleScenarioDecision(context: ScenarioContext): Transition | u
     }
     if (caseState.motherQuestion === "awaiting-answer" &&
         !family &&
-        /^(?:i (?:think|believe|dont know|do not know)|neither|both|none|successful care means|success means)\b/.test(normalizedInput) &&
-        !input.includes("?")) {
+        careInterpretation(input)) {
         caseState.motherQuestion = "answered";
         return reply([
             "I will retain that as your interpretation, not as a clinical instruction. I can show you the measurements that produced the conflict.",
-            "I do not possess authority to determine a patients treatment on your behalf.",
+            "I can keep returning her to a measurable range. That does not tell me whether she wants to be returned.",
             ...scenarioHint(caseState),
         ]);
     }

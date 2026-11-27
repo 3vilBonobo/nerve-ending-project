@@ -41,5 +41,5 @@ export interface LanguageState {
     detail: string;
 }
 // Rounded estimate shown before the manifest supplies its exact byte count.
-export const LANGUAGE_DOWNLOAD_BYTES = 42000000;
+export const LANGUAGE_DOWNLOAD_BYTES = 50000000;
 export const emptyLanguageState = (): LanguageState => ({ phase: 'off', loaded: 0, total: LANGUAGE_DOWNLOAD_BYTES, cached: false, persistent: true, loadMs: 0, lastQueryMs: 0, detail: '' });

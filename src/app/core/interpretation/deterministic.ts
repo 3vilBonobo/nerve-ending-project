@@ -5,6 +5,7 @@ import { corporateInterpretation } from './basic/corporate-questions';
 import { serviceInterpretation } from './basic/service-questions';
 import { freshInterpretation, FRESH_INTENTS, LEGACY_FRESH_BRIDGE } from './conversation/fresh-topics';
 import { MOTHER_INTENTS, canonicalMotherIntent } from './conversation/mother-routing';
+import { plainInterpretation } from './plain-language/recognition';
 // Restrict spelling repair to common question vocabulary; identifiers and file paths are never corrected.
 export function recognitionText(input: string): string {
     const vocabulary = ['approved', 'company', 'office', 'ringing', 'backup', 'receipt', 'service', 'shutdown', 'transfer', 'authorised', 'authorized'];
@@ -43,6 +44,8 @@ export const entityOf = (input: string): string | undefined => {
 };
 /** Exact operations stay in the deterministic parser. The model only selects factual question categories. */
 export function directInterpretation(input: string, context: QueryContext): Interpretation | undefined {
+    if(!context.scenarioVersion&&/paperwork|filing|administrative/i.test(input)&&/reading|live|monitor/i.test(input)&&/reliable|reliability|trust/i.test(input))
+        return {intent:'ask_record_integrity',provider:'browser-ai',method:'deterministic',needsClarification:false};
     if (context.scenarioVersion === '1.0') {
         const ordinary = freshInterpretation(input, context);
         if (ordinary)
@@ -50,6 +53,8 @@ export function directInterpretation(input: string, context: QueryContext): Inte
         const revised = classify(input, context);
         if (revised.intent.startsWith('q_case_'))
             return { ...revised, provider: 'browser-ai' };
+        const plain = plainInterpretation(input, context);
+        if (plain) return { ...plain, provider: 'browser-ai' };
     }
     const service = serviceInterpretation(input, context);
     if (service)

@@ -1,0 +1,14 @@
+# Creative reference research
+
+Inspected 27 November 2026 as untrusted references. No installer, framework, external script, dependency or vendor model setting was adopted. The four project SKILL.md files are original instructions using Nerve Ending's existing canon and browser evidence.
+
+| Requested collection | Actual instructions/support inspected | Selected use / limits |
+| --- | --- | --- |
+| [Daniel Dewhurst, story-skills](https://github.com/danjdewhurst/story-skills) | genre-craft SKILL.md and horror reference; scene-craft SKILL.md and dialogue-subtext/exposition references | Familiar operations becoming disturbing, respite, conflicting aims and information earned through confrontation. No Story CLI or manuscript scaffolding. |
+| [Rafael García Moreno, narrative-skills](https://github.com/bladecoder/narrative-skills) | create-character-bible and chapter-review SKILL.md | Useful character objectives/contradictions/knowledge; specific editorial revisions. Initially guessed scene-craft URL unavailable; actual repository entries then inspected. No story.yaml/chapter framework. |
+| [GameSkill narrative design](https://gameskill.dev/skills/narrative-design) | Published page/checklist and linked [Poorvith M P upstream instructions](https://github.com/poorvith-mp/skills-gamedev/blob/main/skills/narrative-design/SKILL.md) | Choices need observable consequences; optional lore cannot hide the essential story. Tuned ZIP/support package was not installed or inspected. Numeric quality targets not imported. |
+| [NVlabs/Skill2Env narrative director](https://github.com/NVlabs/Skill2Env/blob/main/SkillHub/skills/game-narrative-director/SKILL.md) | Full instructions, voice/state/consequence sections | Mechanics must express narrative conflict; evidence changes the speaker's account. Referenced theory/template URLs were unavailable, so their contents were not adopted. Vendor persona, premium/high-effort settings and delegation rejected. |
+
+Licenses inspected: [story-skills MIT, Daniel Dewhurst](https://github.com/danjdewhurst/story-skills/blob/main/LICENSE); [narrative-skills MIT, Rafael García Moreno](https://github.com/bladecoder/narrative-skills/blob/main/LICENSE); [skills-gamedev MIT, Poorvith M P](https://github.com/poorvith-mp/skills-gamedev/blob/main/LICENSE); [Skill2Env repository Apache-2.0, NVIDIA](https://github.com/NVlabs/Skill2Env/blob/main/LICENSE). GameSkill states its tuned package retains upstream MIT notices. No upstream prose or software files are redistributed here. Source links/authors are retained; inspect file-specific notices before future vendoring.
+
+Also consulted host skill-creator, creative-direction and genre-craft horror/mystery references. Their manuscript prerequisites/tools are not imposed on this game. No missing reference blocked development. Author-side references stay outside public assets. Current-session reasoning is retained; no nested or premium session is launched.

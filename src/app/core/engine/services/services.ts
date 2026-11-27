@@ -42,6 +42,8 @@ export function serviceLog(state: GameState, id: string): Transition {
     ], 'ok', 'record');
 }
 export function serviceCommand(state: GameState, name: 'INFO' | 'LOG', args: readonly string[]): Transition {
+    if (args.length === 2 && /^service$/i.test(args[0]) && /^00[1-8]$/.test(args[1]))
+        return serviceCommand(state, name, [args[1]]);
     if (args.length === 1 && /^<.*>$/.test(args[0])) {
         const id = args[0].slice(1, -1);
         if (/^00[1-8]$/.test(id))

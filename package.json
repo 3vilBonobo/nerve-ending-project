@@ -25,7 +25,19 @@
     "mother:inventory": "node scripts/conversation/inventory-mother-conversations.mjs",
     "mother:evaluate": "node scripts/conversation/evaluate-mother-conversations.mjs",
     "mother:labels": "node scripts/conversation/analyze-mother-labels.mjs",
-    "investigation:evaluate": "node scripts/conversation/evaluate-investigation07.mjs"
+    "investigation:evaluate": "node scripts/conversation/evaluate-investigation07.mjs",
+    "investigation08:evaluate": "node scripts/conversation/evaluate-investigation08.mjs",
+    "conversation09:import": "node scripts/conversation/import-plain-language.mjs",
+    "conversation09:sources": "node scripts/conversation/source-map-human-language09.mjs",
+    "conversation09:evaluate": "node scripts/conversation/evaluate-investigation09.mjs",
+    "conversation09:replay": "node scripts/conversation/replay-human-language09.mjs",
+    "game:status": "node scripts/automation/orchestrator.mjs status",
+    "game:evolve": "node scripts/automation/orchestrator.mjs evolve",
+    "game:resume": "node scripts/automation/orchestrator.mjs resume",
+    "game:report": "node scripts/automation/orchestrator.mjs report",
+    "game:playtest": "node scripts/automation/orchestrator.mjs playtest",
+    "game:dry-run": "node scripts/automation/orchestrator.mjs dry-run",
+    "automation:test": "node --test scripts/automation/orchestrator.test.mjs"
   },
   "dependencies": {
     "@angular/common": "^21.2.0",

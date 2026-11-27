@@ -18,7 +18,7 @@ const visible = (s: GameState, input: string) => runInput(s, input).output.lines
 describe('Implementation 06 authored conversation authority and context', () => {
     it('makes all 166 current families reachable through bounded read-only model dispatch', () => {
         expect(MOTHER).toHaveLength(166);
-        for (const s of [newGame(), play(['COMPARE SERVICES', 'TRACE NOTIFICATIONS']), neutralCore()])
+        for (const s of [newGame(), play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'Compare the notification sources']), neutralCore()])
             for (const topic of MOTHER) {
                 const r = runInput(s, 'An independently classified conversational sentence', query(topic.intent));
                 expect(authority(r.state), topic.id).toEqual(authority(s));
@@ -31,7 +31,7 @@ describe('Implementation 06 authored conversation authority and context', () => 
             }
     }, 30000);
     it('keeps stage and source access independent, including malformed or older saves', () => {
-        const early = newGame(), invest = play(['COMPARE SERVICES', 'TRACE NOTIFICATIONS']), core = neutralCore();
+        const early = newGame(), invest = play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'Compare the notification sources']), core = neutralCore();
         expect(motherStage(early)).toBe('early');
         expect(motherStage(invest)).toBe('investigation');
         expect(motherStage(core)).toBe('core');
@@ -54,7 +54,7 @@ describe('Implementation 06 authored conversation authority and context', () => 
         expect(profile.lines.join('\n')).toMatch(/Leah Morgan/);
         expect(visible(newGame(), 'STATUS')).toMatch(/001[\s\S]*008/);
         expect(visible(play(['INFO 002', 'Thank you']), 'What is the source for your last answer?')).toContain('INFO 002 / LOG 002');
-        const c = play(['COMPARE SERVICES', 'TRACE NOTIFICATIONS']);
+        const c = play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'Compare the notification sources']);
         expect(runInput(c, 'Cite your sources').output.links.map(l => l.fileId)).toEqual(expect.arrayContaining(['call', 'maintenance']));
     });
     it('does not let a place-name keyword replace the authored subject with a facilities answer', () => {
@@ -96,7 +96,7 @@ describe('Implementation 06 authored conversation authority and context', () => 
         expect(runInput(r.state, 'CONFIRM OPERATION').state.scenario?.outcome).toBe('severance');
     });
     it('preserves a genuine polite review request while separating permission questions and confirmation', () => {
-        const s = play(['COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'REPORT DISCREPANCY']);
+        const s = play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'Compare the notification sources', 'REPORT DISCREPANCY', 'SEND REPORT']);
         expect(runInput(s, 'Can you please request clinical review?').state.scenario?.events).toContain('clinical-approved');
         const pending = play(['SUBMIT SEPARATION WITNESS'], play(SCENARIO_SIGNED_PATH));
         expect(runInput(pending, 'Could you please confirm operation?').state.scenario).toEqual(pending.scenario);

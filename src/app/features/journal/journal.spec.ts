@@ -16,20 +16,19 @@ describe('journal source navigation', () => {
         fixture.detectChanges();
         const e = fixture.nativeElement as HTMLElement;
         expect(e.querySelector('dialog')?.open).toBe(true);
-        expect(e.textContent).toContain('Observed');
-        expect(e.textContent).toContain('Unresolved');
-        expect(e.textContent).toContain('Reviewed');
+        for(const title of ['What you found','What doesn’t fit','Questions still open','People and places','Sources and technical details'])expect(e.textContent).toContain(title);
+        expect(Array.from(e.querySelectorAll('details')).find(d=>d.querySelector('summary')?.textContent?.startsWith('Sources and technical details'))?.open).toBe(false);
         expect(e.textContent).toContain('/ADMIN/CLOSURE_LIST.TXT');
         expect(e.textContent).not.toMatch(/NE-104|Helen Marsh|PATIENT: ANNA/);
         const opened: string[] = [];
         fixture.componentInstance.opened.subscribe(id => opened.push(id));
-        const button = Array.from(e.querySelectorAll<HTMLButtonElement>('button')).find(b => b.textContent === 'Open authorization')!;
+        const button = Array.from(e.querySelectorAll<HTMLButtonElement>('button')).find(b => b.textContent === 'Open Closure list')!;
         button.click();
         expect(opened).toEqual(['authorization']);
         expect(TestBed.inject(Session).state().scenario!.events).toEqual([]);
         fixture.destroy();
     });
-    it('has no executable review entry and restricts service links to reads', () => {
+    it('allows explicit public comparisons while rejecting referrals and final operations', () => {
         const fixture = TestBed.createComponent(Journal);
         fixture.detectChanges();
         const journal = fixture.componentInstance, session = TestBed.inject(Session);
@@ -38,6 +37,9 @@ describe('journal source navigation', () => {
         expect(session.submit).not.toHaveBeenCalled();
         journal.inspect('INFO 006');
         expect(session.submit).toHaveBeenCalledWith('INFO 006');
+        const button = Array.from((fixture.nativeElement as HTMLElement).querySelectorAll<HTMLButtonElement>('button')).find(b => b.textContent?.includes('Compare closure and Service 006'))!;
+        button.click();
+        expect(session.submit).toHaveBeenCalledWith('Compare the closure records with Service 006.');
         fixture.destroy();
     });
 });

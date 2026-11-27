@@ -58,11 +58,11 @@ describe('Implementation 05 audit regressions', () => {
         expect(output(play(['INFO 002']), 'What is the source for your last answer?')).toContain('INFO 002');
     });
     it.each(['Do not report the discrepancy', 'Dont report the mismatch', 'Never report the discrepancy', 'What would happen if I report the discrepancy?', 'Suppose I request a safety audit', 'I typed "report discrepancy" earlier'])('B02 does not submit a referral for %s', input => {
-        const s = play(['COMPARE SERVICES']);
+        const s = play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES']);
         expect(runInput(s, input).state.scenario).toEqual(s.scenario);
     });
     it.each(['Do not call a doctor', 'I am not requesting clinical review', 'What if I contact Dr Marsh?', 'Imagine requesting clinical review', 'Explain what a clinical review would do', 'What is a clinical review?', 'Could a clinical review reveal the patient?', 'There is no need to call a doctor', 'I refuse to contact Dr Marsh', 'Should I call a doctor?'])('B02 does not disclose or call for %s', input => {
-        const s = play(['COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'REPORT DISCREPANCY']);
+        const s = play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'Compare the notification sources', 'REPORT DISCREPANCY', 'SEND REPORT']);
         const r = runInput(s, input);
         expect(r.state.scenario).toEqual(s.scenario);
         expect(r.output.lines.join('\n')).not.toContain('Anna Voss');

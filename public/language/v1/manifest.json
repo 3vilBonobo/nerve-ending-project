@@ -51,9 +51,9 @@
     },
     {
       "path": "embeddings.json",
-      "bytes": 13268090,
-      "sha256": "79e574802fde6b65c72b25411b43bd372f1fbb1ed634747776b862f0955d14de"
+      "bytes": 14726644,
+      "sha256": "3be3f45268851ff2a2a6585681a062519a04cb4f889426337e325dfb00e41b63"
     }
   ],
-  "downloadBytes": 48628056
+  "downloadBytes": 50086610
 }

@@ -1,0 +1,144 @@
+{
+  "version": "1.2",
+  "status": "Diagnostic comparison to attached v1.1 author pack only. Current runtime Implementation 08 catalogue was not inspected; Codex must perform a fresh in-repo merge audit.",
+  "exact_or_normalized_overlap_count": 17,
+  "cross_family_new_pack_conflicts": 0,
+  "collisions": [
+    {
+      "phrase": "What is Meridian?",
+      "new_family": "ne12_what_is_it",
+      "old_families": [
+        "neconv_company_identity"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "What does this company do?",
+      "new_family": "ne12_what_is_it",
+      "old_families": [
+        "neconv_company_identity"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "What happened to Anna after 1996?",
+      "new_family": "ne12_anna_where_early",
+      "old_families": [
+        "neconv_anna_status_early"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "Is Anna alive?",
+      "new_family": "ne12_anna_where_early",
+      "old_families": [
+        "neconv_anna_status_early"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "Why should I believe you?",
+      "new_family": "ne12_someone_lying",
+      "old_families": [
+        "neconv_trust"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "I’m bored",
+      "new_family": "ne12_this_is_boring",
+      "old_families": [
+        "neconv_bored"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "This is boring",
+      "new_family": "ne12_this_is_boring",
+      "old_families": [
+        "neconv_bored"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "You keep saying the same thing",
+      "new_family": "ne12_repetition_complaint",
+      "old_families": [
+        "neconv_repeat_banter"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "Are you hiding something?",
+      "new_family": "ne12_are_you_hiding",
+      "old_families": [
+        "neconv_trust"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "Are you a person?",
+      "new_family": "ne12_mother_identity",
+      "old_families": [
+        "neconv_you_are_alive"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "Are you watching me?",
+      "new_family": "ne12_mother_identity",
+      "old_families": [
+        "neconv_privacy"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "Are you smarter than me?",
+      "new_family": "ne12_funny_smart",
+      "old_families": [
+        "neconv_are_you_smart"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "Are you judging me?",
+      "new_family": "ne12_funny_smart",
+      "old_families": [
+        "neconv_do_you_judge_me"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "Who is Dr Marsh?",
+      "new_family": "ne12_doctor_plain",
+      "old_families": [
+        "neconv_marsh"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "Are you hurting her?",
+      "new_family": "ne12_is_this_hurting",
+      "old_families": [
+        "neconv_distress_vs_survival"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "Where did you get that?",
+      "new_family": "ne12_source_explain",
+      "old_families": [
+        "neconv_source"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    },
+    {
+      "phrase": "How do you know?",
+      "new_family": "ne12_source_explain",
+      "old_families": [
+        "neconv_source"
+      ],
+      "action": "Map to existing label or explicit contextual disambiguation; DO NOT add duplicate semantic labels blindly."
+    }
+  ]
+}

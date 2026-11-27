@@ -42,7 +42,9 @@ The Pages build uses `--configuration production --base-href /nerve-ending-proje
 
 `scripts/validation/validate-pages-artifact.mjs` rejects repository files at the artifact root, requires compiled entry/style/worker bundles, checks HTML/CSS/PWA paths, compares every public asset byte-for-byte, verifies all ten model/runtime/reference assets against their SHA-256 manifest, and verifies every service-worker SHA-1 entry and project prefix. Optional model files remain outside service-worker prefetch. The model and WASM are already tracked; CI does not download or regenerate them.
 
-Production retains the existing 750 kB initial-bundle error limit and 550 kB warning. Review future bundle growth separately; the checked-in Pages command does not bypass production budgets.
+Implementation 08 raises the initial-bundle error limit from 750 kB to 775 kB to accommodate the repaired investigation routing and source comparisons (about 757 kB total). The 550 kB warning remains; the checked-in Pages command does not bypass production budgets.
+
+Implementation 09 adds the authored plain-language families and bounded context routing. Its measured initial bundle is about 834 kB, so the hard limit is 850 kB. The 550 kB warning remains visible. Model weights and WASM are still separate, locally served assets; no additional inference service is used.
 
 See [GitHub's custom Pages workflow requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages). Merely adding `.nojekyll` to the source root cannot compile Angular or select the correct deployment directory.
 

@@ -25,7 +25,7 @@
             "production": {
               "serviceWorker": "ngsw-config.json",
               "outputHashing": "all",
-              "budgets": [{ "type": "initial", "maximumWarning": "550kB", "maximumError": "750kB" }]
+              "budgets": [{ "type": "initial", "maximumWarning": "550kB", "maximumError": "850kB" }]
             },
             "development": { "optimization": false, "extractLicenses": false, "sourceMap": true }
           },

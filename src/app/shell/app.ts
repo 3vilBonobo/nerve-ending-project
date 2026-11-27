@@ -6,6 +6,7 @@ import { Terminal } from '../features/terminal/terminal';
 import { FileBrowser } from '../features/file-browser/file-browser';
 import { DocumentWindow } from '../features/records/document-window/document';
 import { endingText } from '../core/engine/story/continuation';
+import { scenarioAftermath } from '../core/engine/scenario/scenario-endings';
 import { KNOWLEDGE_LABELS } from '../core/engine/conversation/dialogue';
 import type { QaSource } from '../core/qa/types';
 import { caseClock, caseFindings } from '../core/state/scenario-state';
@@ -28,7 +29,8 @@ export class App implements OnDestroy {
     readonly connectionStep = signal(0);
     readonly showEnding = signal(false);
     readonly endAcknowledged = signal(false);
-    readonly finalText = computed(() => endingText(this.session.state()));
+    readonly finalText = computed(() => this.session.state().scenario?.outcome ? scenarioAftermath(this.session.state().scenario!) : endingText(this.session.state()));
+    readonly finalAudit = computed(() => this.session.state().scenario?.outcome ? endingText(this.session.state()) : []);
     readonly findings = computed(() => this.session.state().scenario ? caseFindings(this.session.state().scenario!) : this.session.state().knowledge.map(k => KNOWLEDGE_LABELS[k]));
     readonly clock = signal('02:14:00');
     readonly displayedClock = computed(() => this.session.state().scenario ? caseClock(this.session.state().scenario!) : '2003-11-06 ' + this.clock());

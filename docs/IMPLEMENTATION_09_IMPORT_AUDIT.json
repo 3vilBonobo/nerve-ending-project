@@ -1,0 +1,751 @@
+{
+  "hashes": {
+    "CODEX_IMPLEMENTATION_09_PLAIN_LANGUAGE_AND_HUMAN_DISCOVERY.md": "99e8ee242c57b4cbc2047a9f8734ac10c9e0a3afae4a2f71c47307149bfcba39",
+    "NERVE_ENDING_HUMAN_REASONING_JOURNEYS_v1_2.json": "b8a52f1a1a4b1fa066fdbebbd89e6109296f78a748808607b2c840e74f33057f",
+    "NERVE_ENDING_PLAIN_LANGUAGE_AND_DISCOVERY_GUIDE_v1_2.md": "61e8bed2d8bd7442d6229d686be3f59f9edb16006e44b94a4522b78d973cd3a2",
+    "NERVE_ENDING_PLAIN_LANGUAGE_AUTHOR_PACK_v1_2.json": "0a320fe3471075abfb40accb466b5f21d0a95c42c34ac8325a45ab26632edd43",
+    "NERVE_ENDING_PLAIN_LANGUAGE_HELDOUT_v1_2.json": "585d2c91ddf8825b353e3ff114eec99940ec21957edbfaeb2fdc5c4dd08b31bc",
+    "NERVE_ENDING_V12_IMPORT_COLLISIONS.json": "2a67760959f5c692988273cc6baf6b94f06465d5d62194a5174a13a2bbe4c955",
+    "README_IMPLEMENTATION_09_HANDOFF.md": "4ef70ffcb0e74ea0e714c174f4cc274d345cd2e66c35d05ca4abb397f62fb25d"
+  },
+  "families": 66,
+  "examples": 396,
+  "canonicalMeanings": 61,
+  "references": 3687,
+  "overlapCount": 31,
+  "overlaps": [
+    "what is this place",
+    "what is meridian",
+    "what does this company do",
+    "is this a hospital",
+    "who is j kell",
+    "who is e lin",
+    "what happened to anna after 1996",
+    "is anna alive",
+    "what is service 006",
+    "why is 006 different from 004",
+    "what is extension 214",
+    "what am i missing",
+    "why should i believe you",
+    "what have i discovered",
+    "im stuck",
+    "give me a hint",
+    "im bored",
+    "this is boring",
+    "you keep saying the same thing",
+    "who is she",
+    "are you hiding something",
+    "why wont you tell me",
+    "are you a person",
+    "are you watching me",
+    "are you judging me",
+    "who is dr marsh",
+    "what happened to anna",
+    "are you hurting her",
+    "where did you get that",
+    "how do you know",
+    "what is bridge 02"
+  ],
+  "rows": [
+    {
+      "id": "ne12_start_where",
+      "intent": "q_neconv_r02_capabilities",
+      "gate": "public",
+      "sources": [
+        "readme",
+        "corporate-profile"
+      ],
+      "offer": "show_public_overview",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_what_is_it",
+      "intent": "q_neconv_company_identity",
+      "gate": "public",
+      "sources": [
+        "corporate-profile"
+      ],
+      "offer": "show_company_profile",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_company_alive",
+      "intent": "q_neconv_company_active",
+      "gate": "public",
+      "sources": [
+        "corporate-profile",
+        "STATUS"
+      ],
+      "offer": "show_company_profile",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_who_founded",
+      "intent": "q_neconv_founders",
+      "gate": "public",
+      "sources": [
+        "corporate-profile"
+      ],
+      "offer": "show_founder_profiles",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_where_meridian",
+      "intent": "q_neconv_headquarters",
+      "gate": "public",
+      "sources": [
+        "corporate-profile"
+      ],
+      "offer": "search_public_facilities",
+      "note": "Source correction: engineering/calibration facilities; no research-site claim."
+    },
+    {
+      "id": "ne12_massachusetts_facilities",
+      "intent": "q_neconv_facilities",
+      "gate": "public",
+      "sources": [
+        "corporate-profile"
+      ],
+      "offer": "search_public_facilities",
+      "note": "Source correction: engineering/calibration; no complete directory or new site."
+    },
+    {
+      "id": "ne12_annex_place",
+      "intent": "q_neconv_annex",
+      "gate": "public",
+      "sources": [
+        "annex-transfer",
+        "authorization"
+      ],
+      "offer": "show_annex_records",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_annex_closed_why",
+      "intent": "q_neconv_company_decline",
+      "gate": "public",
+      "sources": [
+        "annex-transfer",
+        "maintenance"
+      ],
+      "offer": "show_annex_records",
+      "note": "Public consolidation context only; no private motive."
+    },
+    {
+      "id": "ne12_departments_where",
+      "intent": "q_plain_department_location",
+      "gate": "public",
+      "sources": [
+        "INFO 006",
+        "work-directory"
+      ],
+      "offer": "search_public_staff",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_who_signed",
+      "intent": "q_plain_record_author",
+      "gate": "public",
+      "sources": [
+        "authorization",
+        "work-directory"
+      ],
+      "offer": "show_kell_and_record",
+      "note": "Filing J. Kell and directory Julian Kell are presented as separate records; no proven identity/knowledge inference."
+    },
+    {
+      "id": "ne12_who_el_in",
+      "intent": "q_plain_record_author",
+      "gate": "public",
+      "sources": [
+        "maintenance",
+        "work-directory"
+      ],
+      "offer": "show_lin_and_record",
+      "note": "E. Lin / Evelyn Lin uses approved 05/06 identity mapping; no evidence of later message receipt."
+    },
+    {
+      "id": "ne12_staff_more",
+      "intent": "q_plain_staff_details",
+      "gate": "public",
+      "sources": [
+        "work-directory"
+      ],
+      "offer": "show_staff_by_department",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_who_is_anna",
+      "intent": "q_neconv_anna_work",
+      "gate": "public",
+      "sources": [
+        "work-directory"
+      ],
+      "offer": "open_anna_public_profile",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_anna_where_early",
+      "intent": "q_neconv_anna_status_early",
+      "gate": "public",
+      "sources": [
+        "work-directory"
+      ],
+      "offer": "open_anna_public_profile",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_people_vs_place",
+      "intent": "q_plain_staff_location",
+      "gate": "public",
+      "sources": [
+        "work-directory"
+      ],
+      "offer": "open_last_profile",
+      "note": "Work role does not establish building or private relationship."
+    },
+    {
+      "id": "ne12_products_plain",
+      "intent": "q_neconv_products",
+      "gate": "public",
+      "sources": [
+        "corporate-profile"
+      ],
+      "offer": "show_product_families",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_monitor_c14",
+      "intent": "q_neconv_c_series",
+      "gate": "public",
+      "sources": [
+        "equipment-qa"
+      ],
+      "offer": "open_equipment_qa",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_monitor_location",
+      "intent": "q_plain_device_location",
+      "gate": "public",
+      "sources": [
+        "equipment-qa"
+      ],
+      "offer": "open_equipment_qa",
+      "note": "No ward, patient or installation address invented."
+    },
+    {
+      "id": "ne12_equipment_list",
+      "intent": "q_plain_equipment_inventory",
+      "gate": "public",
+      "sources": [
+        "INFO 002"
+      ],
+      "offer": "show_equipment_registry",
+      "note": "No per-device inventory invented."
+    },
+    {
+      "id": "ne12_who_owns_product",
+      "intent": "q_plain_equipment_responsibility",
+      "gate": "public",
+      "sources": [
+        "work-directory",
+        "INFO 002"
+      ],
+      "offer": "show_engineering_staff",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_what_is_006",
+      "intent": "q_neconv_service_status",
+      "gate": "public",
+      "sources": [
+        "INFO 006"
+      ],
+      "offer": "show_service_006_record",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_006_why_running",
+      "intent": "q_neconv_closure_vs_running",
+      "gate": "public",
+      "sources": [
+        "authorization",
+        "INFO 006"
+      ],
+      "offer": "compare_public_closure_and_006",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_which_stopped",
+      "intent": "q_plain_shutdown_comparison",
+      "gate": "public",
+      "sources": [
+        "STATUS",
+        "authorization",
+        "LOG 004",
+        "LOG 005",
+        "LOG 006"
+      ],
+      "offer": "compare_public_closure_and_006",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_006_who_uses",
+      "intent": "q_plain_service_operator",
+      "gate": "public",
+      "sources": [
+        "INFO 006",
+        "LOG 006"
+      ],
+      "offer": "show_service_006_log",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_006_location",
+      "intent": "q_plain_service_location",
+      "gate": "public",
+      "sources": [
+        "INFO 006"
+      ],
+      "offer": "search_public_equipment",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_006_owner",
+      "intent": "q_plain_service_owner",
+      "gate": "public",
+      "sources": [
+        "INFO 006",
+        "LOG 006"
+      ],
+      "offer": "show_notification_route",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_006_call",
+      "intent": "q_plain_alert_origin",
+      "gate": "public",
+      "sources": [
+        "LOG 006",
+        "call",
+        "INFO 003"
+      ],
+      "offer": "compare_public_notifications",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_003_vs_006",
+      "intent": "q_plain_service_delivery",
+      "gate": "public",
+      "sources": [
+        "INFO 003",
+        "INFO 006",
+        "LOG 006",
+        "call"
+      ],
+      "offer": "compare_public_notifications",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_ext214",
+      "intent": "q_neconv_night_desk",
+      "gate": "public",
+      "sources": [
+        "maintenance",
+        "call"
+      ],
+      "offer": "show_night_desk_sources",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_did_anyone_answer",
+      "intent": "q_plain_delivery_acknowledgement",
+      "gate": "public",
+      "sources": [
+        "call",
+        "maintenance"
+      ],
+      "offer": "compare_public_notifications",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_what_happened_2001",
+      "intent": "q_plain_closure_history",
+      "gate": "public",
+      "sources": [
+        "authorization",
+        "annex-transfer",
+        "maintenance"
+      ],
+      "offer": "show_2001_public_sources",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_hidden_records",
+      "intent": "q_neconv_read_only",
+      "gate": "public",
+      "sources": [
+        "readme"
+      ],
+      "offer": "search_permitted_index",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_odd_pointer",
+      "intent": "q_neconv_missing_info",
+      "gate": "public",
+      "sources": [
+        "INFO 008"
+      ],
+      "offer": "inspect_permitted_index_pointer",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_what_is_wrong",
+      "intent": "q_plain_source_comparison",
+      "gate": "public",
+      "sources": [
+        "authorization",
+        "INFO 006"
+      ],
+      "offer": "compare_public_closure_and_006",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_someone_lying",
+      "intent": "q_neconv_trust",
+      "gate": "public",
+      "sources": [
+        "authorization",
+        "INFO 006"
+      ],
+      "offer": "show_relevant_sources",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_compare_simple",
+      "intent": "q_plain_source_comparison",
+      "gate": "public",
+      "sources": [
+        "authorization",
+        "INFO 006"
+      ],
+      "offer": "compare_recent_permitted_sources",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_which_record_matters",
+      "intent": "q_plain_record_context",
+      "gate": "public",
+      "sources": [],
+      "offer": "explain_last_record",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_what_have_i_found",
+      "intent": "q_case_evidence",
+      "gate": "public",
+      "sources": [
+        "bounded previous permitted source",
+        "bounded previous permitted source"
+      ],
+      "offer": "open_journal_summary",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_give_hint",
+      "intent": "q_fresh_investigation_hint",
+      "gate": "public",
+      "sources": [
+        "bounded previous permitted source",
+        "bounded previous permitted source"
+      ],
+      "offer": "contextual_progressive_hint",
+      "note": "Existing observation prerequisites; never a solution from merely opening two documents."
+    },
+    {
+      "id": "ne12_this_is_boring",
+      "intent": "q_neconv_bored",
+      "gate": "public",
+      "sources": [
+        "bounded previous permitted source",
+        "bounded previous permitted source"
+      ],
+      "offer": "offer_contextual_alternative",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_repetition_complaint",
+      "intent": "q_neconv_repeat_banter",
+      "gate": "public",
+      "sources": [
+        "bounded previous permitted source"
+      ],
+      "offer": "repair_last_misunderstanding",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_talk_plain",
+      "intent": "q_neconv_clarify",
+      "gate": "public",
+      "sources": [
+        "bounded previous permitted source"
+      ],
+      "offer": "paraphrase_last_answer_plain",
+      "note": "Explicit plain explanation; no persistent depth UI in this scope."
+    },
+    {
+      "id": "ne12_which_one",
+      "intent": "q_neconv_clarify",
+      "gate": "public",
+      "sources": [
+        "bounded previous permitted source"
+      ],
+      "offer": "resolve_followup_reference",
+      "note": "Bounded person/service clarification; no guessed building assignment."
+    },
+    {
+      "id": "ne12_joke_reaction",
+      "intent": "q_fresh_investigation_reaction",
+      "gate": "public",
+      "sources": [],
+      "offer": null,
+      "note": "Acknowledgement only; never answers a pending final choice."
+    },
+    {
+      "id": "ne12_are_you_hiding",
+      "intent": "q_neconv_read_only",
+      "gate": "public",
+      "sources": [
+        "bounded previous permitted source"
+      ],
+      "offer": "source_or_access_explanation",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_mother_identity",
+      "intent": "q_neconv_system_identity",
+      "gate": "public",
+      "sources": [
+        "readme"
+      ],
+      "offer": "show_r02_help",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_funny_smart",
+      "intent": "q_neconv_are_you_smart",
+      "gate": "public",
+      "sources": [],
+      "offer": null,
+      "note": "Reuses 06 dispatcher, tone, humor cooldown and gravity rules."
+    },
+    {
+      "id": "ne12_after_contradiction",
+      "intent": "q_neconv_closure_vs_running",
+      "gate": "after_discrepancy",
+      "sources": [
+        "authorization",
+        "INFO 006",
+        "call"
+      ],
+      "offer": "show_notification_route",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_after_notifications",
+      "intent": "q_plain_report_preview",
+      "gate": "after_discrepancy",
+      "sources": [
+        "call",
+        "annex-transfer"
+      ],
+      "offer": "preview_readonly_integrity_report",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_what_is_report",
+      "intent": "q_plain_report_explanation",
+      "gate": "after_discrepancy",
+      "sources": [
+        "authorization",
+        "INFO 006",
+        "call"
+      ],
+      "offer": "preview_readonly_integrity_report",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_report_send",
+      "intent": "q_case_report",
+      "gate": "after_discrepancy",
+      "sources": [
+        "bounded previous permitted source"
+      ],
+      "offer": "preview_readonly_integrity_report",
+      "note": "New ordinary requests create preview; SEND REPORT separately submits. Exact 08 REPORT DISCREPANCY compatibility remains explicit guarded submission."
+    },
+    {
+      "id": "ne12_who_will_answer",
+      "intent": "q_case_receipt",
+      "gate": "after_discrepancy",
+      "sources": [
+        "bounded previous permitted source"
+      ],
+      "offer": "show_report_status",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_doctor_plain",
+      "intent": "q_neconv_marsh",
+      "gate": "after_clinical_review",
+      "sources": [
+        "NE-106"
+      ],
+      "offer": "open_ne106",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_anna_briefly",
+      "intent": "q_neconv_failure_mechanism",
+      "gate": "after_clinical_review",
+      "sources": [
+        "NE-103",
+        "NE-104"
+      ],
+      "offer": "show_1996_pair",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_anna_consent_plain",
+      "intent": "q_neconv_consent",
+      "gate": "after_clinical_review",
+      "sources": [
+        "NE-101",
+        "NE-104"
+      ],
+      "offer": "show_consent_limits",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_why_cant_unplug",
+      "intent": "q_neconv_ongoing_life_support",
+      "gate": "after_clinical_review",
+      "sources": [
+        "NE-104",
+        "NE-105"
+      ],
+      "offer": "show_taper_review",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_what_is_adaptive",
+      "intent": "q_plain_adaptive_explanation",
+      "gate": "after_clinical_review",
+      "sources": [
+        "NE-103",
+        "NE-107"
+      ],
+      "offer": "explain_last_technical_source",
+      "note": "NE-107 stays behind dependency review; only already permitted NE-103 may be linked earlier."
+    },
+    {
+      "id": "ne12_is_this_hurting",
+      "intent": "q_neconv_distress_vs_survival",
+      "gate": "after_welfare_comparison",
+      "sources": [
+        "NE-111"
+      ],
+      "offer": "open_welfare_review",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_other_patients_plain",
+      "intent": "q_neconv_other_patients",
+      "gate": "after_external_review",
+      "sources": [
+        "NE-107",
+        "NE-108",
+        "NE-109",
+        "NE-110"
+      ],
+      "offer": "show_external_dependency",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_backup_plain",
+      "intent": "q_neconv_fallbacks",
+      "gate": "after_external_review",
+      "sources": [
+        "NE-107"
+      ],
+      "offer": "open_ne107",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_signal_plain",
+      "intent": "q_neconv_translation_challenge",
+      "gate": "after_intent_review",
+      "sources": [
+        "NE-112"
+      ],
+      "offer": "open_ne112",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_final_plain",
+      "intent": "q_neconv_final_choice",
+      "gate": "after_final_review",
+      "sources": [
+        "NE-113",
+        "NE-114"
+      ],
+      "offer": "show_final_risk_packet",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_source_explain",
+      "intent": "q_neconv_source",
+      "gate": "public",
+      "sources": [
+        "bounded previous permitted source"
+      ],
+      "offer": "show_last_answer_sources",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_date_explain",
+      "intent": "q_neconv_log_vs_live",
+      "gate": "public",
+      "sources": [
+        "bounded previous permitted source",
+        "STATUS"
+      ],
+      "offer": "show_source_dates",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_how_to_search",
+      "intent": "q_neconv_search",
+      "gate": "public",
+      "sources": [
+        "readme",
+        "work-directory"
+      ],
+      "offer": "open_public_directory",
+      "note": "Authored plain/more anchors; original sources and existing authority reducer retained."
+    },
+    {
+      "id": "ne12_unknown_code",
+      "intent": "q_fresh_investigation_identifier",
+      "gate": "public",
+      "sources": [
+        "bounded previous permitted source"
+      ],
+      "offer": "search_identifier_in_permitted_sources",
+      "note": "Known 0417/BRIDGE identifiers reuse 08 recovery-aware handler; generic placeholders get a limitation."
+    }
+  ],
+  "unresolved": []
+}

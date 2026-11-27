@@ -2,6 +2,7 @@ import { AfterViewInit, Component, ElementRef, OnDestroy, ViewChild, computed, e
 import { Session } from '../../core/state/session';
 import { TerminalEntry } from '../../core/models';
 import { investigationPrompt } from '../../core/engine/opening/investigation';
+import { scenarioAftermath } from '../../core/engine/scenario/scenario-endings';
 @Component({
     selector: 'ne-terminal', standalone: true, templateUrl: './terminal.html',
 })
@@ -10,11 +11,14 @@ export class Terminal implements AfterViewInit, OnDestroy {
     readonly investigationPrompt = computed(() => investigationPrompt(this.session.state()));
     readonly entries = computed<(TerminalEntry & {
         printing?: boolean;
+        aftermath?: string[];
     })[]>(() => {
         const reply = this.session.playback.current();
         return this.session.state().terminalHistory.map(entry => reply?.phase === 'printing' && reply.entry === entry
             ? { ...entry, lines: reply.visibleText ? reply.visibleText.split('\n') : [], links: [], printing: true }
-            : entry);
+            : entry).map(entry => ({...entry,
+                aftermath: this.session.state().scenario?.outcome && entry.input.trim().toUpperCase() === 'CONFIRM OPERATION' && entry.lines[0]?.includes('WITNESS RECEIPT:')
+                    ? scenarioAftermath(this.session.state().scenario!) : undefined}));
     });
     @ViewChild('scrollback')
     private scrollback?: ElementRef<HTMLElement>;

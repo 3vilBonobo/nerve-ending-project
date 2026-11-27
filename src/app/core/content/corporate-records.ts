@@ -323,6 +323,7 @@ export const CORPORATE_FILES: readonly ArchiveFile[] = [
 
 export const corporateText = (value: string): string => value.toLowerCase().replace(/[’']/g, '').replace(/[–—-]/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 export function findPublicPersonnel(term: string): readonly PublicEmployee[] {
+  if (/^P\d{3}$/i.test(term.trim())) return PUBLIC_PERSONNEL.filter(person => person.id.toLowerCase() === term.trim().toLowerCase());
   const text = corporateText(term).replace(/^(?:employees?|staff|personnel|people|work profiles?|directory)(?: (?:in|from|named|called|for))? ?/, '').replace(/^(?:the )?(?:department of|department|team) /, '').replace(/ department$/, '');
   if (!text) return PUBLIC_PERSONNEL;
   const singular = (word: string): string => word.length > 3 ? word.replace(/s$/, '') : word;

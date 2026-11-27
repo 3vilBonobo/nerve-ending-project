@@ -2,7 +2,7 @@ import type { GameState } from '../models';
 export const QA_DATABASE = 'nerve-ending-qa';
 export const QA_DATABASE_VERSION = 1;
 export const QA_SCHEMA_VERSION = 1;
-export const APPLICATION_VERSION = '1.3.0+investigation.7';
+export const APPLICATION_VERSION = '1.5.0+human-language.9';
 export type QaSource = 'terminal' | 'operation-button' | 'record-link' | 'record-tab' | 'file-browser' | 'evidence-button' | 'client';
 export type FeedbackTag = 'confusing' | 'incorrect' | 'repetitive' | 'effective';
 export const FEEDBACK_TAGS: readonly FeedbackTag[] = ['confusing', 'incorrect', 'repetitive', 'effective'];
@@ -24,6 +24,7 @@ export interface QaNarrativeState {
         events: string[];
         question: string;
         pendingChoice: string | null;
+        pendingReadOnlyOffer?: string | null;
         outcome: string | null;
         deferred: boolean;
         observations?: {

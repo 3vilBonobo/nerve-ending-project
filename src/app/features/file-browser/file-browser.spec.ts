@@ -42,7 +42,7 @@ describe('file browser', () => {
         const browser = fixture.componentInstance;
     browser.query.set(fileById('NE-106')!.path);
         expect(browser.files().some(file => file.id === 'NE-106')).toBe(false);
-        const reviewed = SCENARIO_REVIEW_PATH.slice(0, 8).reduce((state, input) => runInput(state, input).state, newGame());
+        const reviewed = SCENARIO_REVIEW_PATH.slice(0, SCENARIO_REVIEW_PATH.indexOf('READ /RESEARCH/NEURAL/N4_1996_EVENT.TXT')).reduce((state, input) => runInput(state, input).state, newGame());
         TestBed.inject(Session).state.set(reviewed);
         expect(browser.files().some(file => file.id === 'NE-106')).toBe(true);
         fixture.destroy();

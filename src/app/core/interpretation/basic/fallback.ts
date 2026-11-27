@@ -8,6 +8,7 @@ import { serviceInterpretation } from './service-questions';
 import { scenarioFamily } from '../../engine/scenario/scenario';
 import { freshInterpretation } from '../conversation/fresh-topics';
 import { motherInterpretation } from '../conversation/mother-routing';
+import { plainInterpretation } from '../plain-language/recognition';
 const openingExamples = new Map(BASE_SEMANTIC_CATALOG.filter(i => !i.intent.startsWith('q_')).flatMap(i => i.examples.map(e => [normalize(e), i.intent] as const)));
 export const isOpeningExample = (input: string): boolean => openingExamples.has(normalize(input));
 export function normalize(input: string): string {
@@ -23,6 +24,8 @@ export function classify(input: string, context: QueryContext = {}): Interpretat
     if (family)
         return { intent: `q_case_${family.replaceAll('-', '_')}`, needsClarification: false, provider: 'fallback', method: 'deterministic' };
     if (context.scenarioVersion === '1.0') {
+        const plain = plainInterpretation(input, context);
+        if (plain) return plain;
         const authored = motherInterpretation(input, context);
         if (authored)
             return authored;

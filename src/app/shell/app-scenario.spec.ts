@@ -51,7 +51,7 @@ describe('v1.0 terminal presentation', () => {
     it('B06 reports actual v1.0 findings before an ending', () => {
         const fixture = TestBed.createComponent(App);
         const app = fixture.componentInstance;
-        app.session.state.set(play(['COMPARE SERVICES', 'REPORT DISCREPANCY']));
+        app.session.state.set(play(['INFO 006', 'OPEN authorization', 'COMPARE SERVICES', 'TRACE NOTIFICATIONS', 'Compare the notification sources', 'REPORT DISCREPANCY', 'SEND REPORT']));
         expect(app.findings().join('\n')).toContain('closure compared');
         expect(app.findings().join('\n')).toContain('audit accepted');
         fixture.destroy();

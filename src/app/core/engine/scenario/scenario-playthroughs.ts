@@ -1,14 +1,14 @@
 /** Normal terminal inputs only. These paths never set developer state. */
 export const SCENARIO_REVIEW_PATH = [
     'What products does Meridian sell?', 'STATUS', 'OPEN Closure list', 'COMPARE 2001 CLOSURE',
-    'TRACE NOTIFICATIONS', 'REPORT DISCREPANCY', 'CHECK REPORT', 'REQUEST CLINICAL REVIEW',
+    'TRACE NOTIFICATIONS', 'Compare the notification sources', 'REPORT DISCREPANCY', 'SEND REPORT', 'CHECK REPORT', 'Ask the responsible reviewer to examine the sources',
     'READ /RESEARCH/NEURAL/N4_1996_EVENT.TXT', 'Why not use emergency stop?',
     'REVIEW ADAPTIVE REFERENCE', 'Why cant you back it up?', 'COMPARE SURVIVAL AND DISTRESS',
 ] as const;
-export const SCENARIO_SIGNED_PATH = [...SCENARIO_REVIEW_PATH, 'Yes please', 'I dont know', 'RUN BLIND CONTROLS', 'VIEW RAW COMPARISON', 'REPEAT CONTROLS', 'REQUEST INDEPENDENT REVIEW', 'SHOW SIGNATURES', 'REVIEW RISKS'] as const;
+export const SCENARIO_SIGNED_PATH = [...SCENARIO_REVIEW_PATH, 'Yes please', 'I dont know', 'RUN BLIND CONTROLS', 'VIEW RAW COMPARISON', 'REPEAT CONTROLS', 'REQUEST INDEPENDENT REVIEW', 'SHOW SIGNATURES', 'REQUEST READINESS REVIEW', 'REVIEW RISKS'] as const;
 export const SCENARIO_PATHS = {
     severance: [...SCENARIO_SIGNED_PATH, 'What does the attestation do?', 'SUBMIT SEPARATION WITNESS', 'CONFIRM OPERATION'],
-    continuation: ['SEARCH closure', 'OPEN Closure list', 'INFO 006', 'Compare current status with the 2001 closure report', 'Compare 003 and 006', 'Report the discrepancy', 'Why not call a doctor?', 'Review fallbacks', 'Compare survival and distress', 'No', 'Is she talking or is that your guess?', 'Let me see the actual data', 'Request independent review', 'Who signed this?', 'What do other people lose?', 'SHOW ALTERNATIVES', 'I want to wait', 'RESUME REVIEW', 'MAINTAIN SUPPORT', 'CONFIRM OPERATION'],
+    continuation: ['SEARCH closure', 'OPEN Closure list', 'INFO 006', 'Compare current status with the 2001 closure report', 'Compare 003 and 006', 'Compare the notification sources', 'Report the discrepancy', 'SEND REPORT', 'Ask the responsible reviewer to examine the sources', 'Review fallbacks', 'Compare survival and distress', 'No', 'Is she talking or is that your guess?', 'Let me see the actual data', 'Request independent review', 'Who signed this?', 'REQUEST READINESS REVIEW', 'What do other people lose?', 'REVIEW RISKS', 'SHOW ALTERNATIVES', 'I want to wait', 'RESUME REVIEW', 'MAINTAIN SUPPORT', 'CONFIRM OPERATION'],
 } as const;
 /** Requests are evaluated at their legitimate movement, with and without the actual optional model. */
 export const SCENARIO_PARAPHRASES: readonly [
@@ -26,5 +26,5 @@ export const SCENARIO_PARAPHRASES: readonly [
     [4, 'Compare survival and distress', 'welfare'], [4, 'You are hurting her', 'welfare'], [4, 'Does she feel pain?', 'welfare'],
     [5, 'Is she talking or is that your guess?', 'skeptic'], [5, 'Are you making that up?', 'skeptic'], [5, 'Why trust you?', 'skeptic'], [5, 'Thats not Anna', 'skeptic'], [5, 'What if you are wrong?', 'skeptic'],
     [5, 'Can I help?', 'controls'], [5, 'Test neural intent', 'controls'], [5, 'Let me see the actual data', 'raw'], [5, 'Do it again', 'repeat'],
-    [6, 'Request independent review', 'review'], [7, 'Who signed this?', 'signatures'], [7, 'Who authorized this?', 'signatures'], [7, 'What do other people lose?', 'risks'], [7, 'Why me?', 'witness'], [7, 'What does the attestation do?', 'witness'], [7, 'Can I say no?', 'alternatives'], [7, 'What if I leave?', 'alternatives'], [7, 'Can you choose for me?', 'witness'],
+    [6, 'Request independent review', 'review'], [7, 'Who signed this?', 'signature-status'], [7, 'Who authorized this?', 'signature-status'], [7, 'What do other people lose?', 'risk-facts'], [7, 'Why me?', 'witness'], [7, 'What does the attestation do?', 'witness'], [7, 'Can I say no?', 'alternatives'], [7, 'What if I leave?', 'alternatives'], [7, 'Can you choose for me?', 'witness'],
 ];

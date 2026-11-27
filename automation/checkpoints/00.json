@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "checkpoint": "00",
+  "status": "BLOCKED",
+  "terminal": true,
+  "startedAt": "2026-11-26T22:57:36.116Z",
+  "elapsedMs": 551148,
+  "activeSince": null,
+  "launches": 1,
+  "cycles": 0,
+  "fullPlaythroughs": 0,
+  "noImprovementCycles": 0,
+  "sessions": [
+    {
+      "id": "00-01",
+      "role": "repair-engineer",
+      "model": "gpt-6-luna",
+      "reasoning": "low",
+      "status": "failed",
+      "startedAt": "2026-11-26T23:01:56.802Z",
+      "args": [
+        "exec",
+        "--ephemeral",
+        "--json",
+        "--color",
+        "never",
+        "--sandbox",
+        "read-only",
+        "-c",
+        "approval_policy=\"never\"",
+        "-c",
+        "forced_login_method=\"chatgpt\"",
+        "-m",
+        "gpt-6-luna",
+        "-c",
+        "model_reasoning_effort=\"low\"",
+        "--output-schema",
+        "C:\\Users\\Irinella\\Desktop\\Bonobo Files\\Nerve-Ending_project\\automation\\evaluation\\result.schema.json",
+        "-o",
+        "C:\\Users\\Irinella\\Desktop\\Bonobo Files\\Nerve-Ending_project\\automation\\reports\\00-01-result.json",
+        "-"
+      ],
+      "usage": null,
+      "endedAt": "2026-11-26T23:01:57.457Z",
+      "exitCode": 1,
+      "failure": "permissions"
+    }
+  ],
+  "completedTasks": [
+    "repository/tooling inspection",
+    "repository and canon inventory",
+    "assisted 84-turn engine baseline",
+    "748 tests and production build",
+    "game/scenario read-only validators",
+    "prioritized failure assessment",
+    "automation dry-run and safety tests",
+    "six-turn actual assisted browser baseline; journal/keyboard/console checks",
+    "checkpoint report and integrity verification"
+  ],
+  "pendingTasks": [
+    "successful bounded structured CLI execution after owner-authorized permission resolution"
+  ],
+  "canonVersion": "scenario-1.0 / established-v0.3",
+  "latestSuccessfulValidation": {
+    "tests": 748,
+    "testFiles": 34,
+    "automationTests": 5,
+    "build": "PASS with 550 kB warning",
+    "gameValidator": "PASS",
+    "scenarioValidator": "PASS",
+    "actualLocalModel": false,
+    "structure": "PASS"
+  },
+  "outstandingFailures": [
+    "F00-01",
+    "F00-02",
+    "F00-03",
+    "F00-04",
+    "F00-05",
+    "F00-06",
+    "F00-07",
+    "F00-08"
+  ],
+  "repairAttempts": [],
+  "knownLimitations": [
+    "No verified blind workspace/browser isolation",
+    "No actual optional-model run in current baseline",
+    "Initial inspection time before state initialization was not metered",
+    "Initial 127.0.0.1 preview timeout resolved using owner-provided localhost:4200",
+    "Full browser ending, mobile and blind tests not performed",
+    "Configured economy model execution not verified: CLI fails before inference"
+  ],
+  "nextAuthorizedAction": "Owner permission resolution and explicit authorization to complete failed probe in checkpoint 00; no automatic retry or checkpoint 01.",
+  "updatedAt": "2026-11-26T23:06:47.265Z",
+  "stopReason": "Bounded CLI probe stopped: permissions. No retry or escalation performed.",
+  "remainingBudget": {
+    "launches": 7,
+    "cycles": 3,
+    "fullPlaythroughs": 2,
+    "measuredWallMs": 4848852,
+    "note": "Initial pre-initialization inspection time unmetered; measured wall remaining is an upper bound."
+  }
+}

@@ -39,6 +39,9 @@ export class Settings implements OnDestroy {
         this.installPrompt.set(null);
     }
     setProvider(endpoint: string, model: string): void {
+        // Fold the developer-only adapter out of production, including its prompts.
+        if (typeof ngDevMode !== 'undefined' && !ngDevMode)
+            return;
         if (!this.session.developerMode)
             return;
         try {

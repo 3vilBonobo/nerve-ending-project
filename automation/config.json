@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "suspended": true,
+  "authorizedCheckpoint": "00",
+  "tiers": {
+    "economy": { "model": "gpt-6-luna", "reasoning": "low" },
+    "standard": { "model": "gpt-6.1-sol", "reasoning": "medium" },
+    "escalation": { "enabled": false }
+  },
+  "budgets": { "maxLaunches": 8, "maxCycles": 3, "maxFullPlaythroughs": 2, "sessionTimeoutMs": 900000, "totalWallMs": 5400000, "maxEconomyToStandardRetries": 1 },
+  "permissions": { "sandbox": "read-only", "approvalPolicy": "never", "network": "inherited restricted sandbox", "auth": "chatgpt", "apiKeys": false },
+  "plan": [{ "id": "bounded-probe", "role": "repair-engineer", "tier": "economy", "prompt": "Validate this bounded protocol only. Do not use tools, inspect files, launch agents or change anything. Return status ok, summary Bounded protocol acknowledged, and findings as an empty array. This is not a gameplay assessment." }]
+}

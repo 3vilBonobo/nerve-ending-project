@@ -6,7 +6,7 @@ import { message } from './scenario-text';
 /** Signature and risk reviews may update readiness, but never execute a final operation. */
 export function handleScenarioReview(context: ScenarioContext): Transition | undefined {
     const { caseState, normalizedInput, input, family, hasEvent, recordEvent, reply, requireEvent, requireClinicalScope } = context;
-    if (["signatures", "sign-marsh", "sign-navarro", "sign-patel"].includes(family ?? "")) {
+    if (["signatures", "signature-status", "sign-marsh", "sign-navarro", "sign-patel"].includes(family ?? "")) {
         const missing = requireClinicalScope();
         if (missing)
             return missing;
@@ -38,14 +38,15 @@ export function handleScenarioReview(context: ScenarioContext): Transition | und
                     ? "SOURCE INTEGRITY PACKET: COMPARISON PENDING"
                     : line;
         });
-        lines.push(`ON-SITE HUMAN STAFF: ${hasEvent("onsite-staff-acknowledged") ? "ACKNOWLEDGED" : "PENDING"}`, ...scenarioHint(caseState));
+        lines.push(`ON-SITE HUMAN STAFF: ${hasEvent("onsite-staff-acknowledged") ? "ACKNOWLEDGED" : "PENDING"}`,
+            ...scenarioHint(caseState));
         return reply(lines);
     }
-    if (family === "risks") {
+    if (family === "risks" || family === "risk-facts") {
         const missing = requireEvent("dependency-reviewed", "No identifying external case synopsis has been released.");
         if (missing)
             return missing;
-        if (hasEvent("translation-reviewed"))
+        if (family === "risks" && hasEvent("translation-reviewed"))
             recordEvent("packet-verified");
         return reply([
             "RISK FORECAST / AUTHORIZED CLINIC REVIEW",

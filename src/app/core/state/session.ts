@@ -63,7 +63,7 @@ export class Session implements OnDestroy {
         try {
             const current = this.state();
             const [result] = await Promise.all([
-                parseCommand(input) || parseOperation(input) ? undefined : interpretSafely(input, { lastTopic: current.lastTopic, lastFileId: current.openFileIds.at(-1) ?? current.lastFileId, lastIntent: current.lastIntent, scenarioVersion: current.scenario?.version, conversationSubject: current.conversation?.lastFactual?.subject }, this.provider ?? this.language.provider),
+                parseCommand(input) || parseOperation(input) ? undefined : interpretSafely(input, { lastTopic: current.lastTopic, lastFileId: current.openFileIds.at(-1) ?? current.lastFileId, lastIntent: current.lastIntent, scenarioVersion: current.scenario?.version, conversationSubject: current.conversation?.lastFactual?.subject, lastPerson:current.language?.lastPerson,lastLocation:current.language?.lastLocation,lastService:current.language?.lastService,lastRecord:current.language?.lastRecord,scenarioEvents:current.scenario?.events }, this.provider ?? this.language.provider),
                 pause,
             ]);
             if (request !== this.requestId)
@@ -78,6 +78,8 @@ export class Session implements OnDestroy {
             // the animation so skipping output or reloading cannot leave half a story turn.
             const printing = this.playback.print(transition.state.terminalHistory.at(-1)!);
             this.state.set(transition.openFileId ? { ...transition.state, ui: { ...transition.state.ui, terminalMode: 'restored' } } : transition.state);
+            if (transition.state.scenario?.outcome && !before.scenario?.outcome)
+                this.playback.skip();
             this.persist();
             await printing;
         }

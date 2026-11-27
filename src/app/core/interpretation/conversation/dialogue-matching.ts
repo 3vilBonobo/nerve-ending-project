@@ -1,6 +1,6 @@
 import { DIALOGUE } from './dialogue-catalog';
 import type { QueryContext, QueryIntent } from '../../models';
-const normal = (s: string): string => s.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+import { normalizeWords as normal } from '../normalization';
 const exact = new Map(DIALOGUE.flatMap(i => i.examples.map(e => [normal(e), i.id] as const)));
 const followups: Record<string, Record<string, QueryIntent>> = {
     anna: { who: 'q_anna_identity', what: 'q_anna_incident', when: 'q_incident_date', why: 'q_not_disconnected', next: 'q_intervention_history' },

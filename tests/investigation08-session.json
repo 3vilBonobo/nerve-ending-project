@@ -1,0 +1,377 @@
+{
+  "source": "Anonymized investigative inputs and permitted GUI reads from QA session 6cc437c4, Implementation 07. No recorded personal metadata or hidden state.",
+  "steps": [
+    {
+      "input": "hello"
+    },
+    {
+      "input": "What are you?"
+    },
+    {
+      "input": "Are you AI?"
+    },
+    {
+      "input": "What is Meridian?"
+    },
+    {
+      "read": "maintenance"
+    },
+    {
+      "read": "call"
+    },
+    {
+      "read": "maintenance"
+    },
+    {
+      "read": "register"
+    },
+    {
+      "read": "status-log"
+    },
+    {
+      "read": "equipment-qa"
+    },
+    {
+      "read": "ledger"
+    },
+    {
+      "read": "demo-employee-bitmap"
+    },
+    {
+      "read": "demo-room-bitmap"
+    },
+    {
+      "read": "demo-equipment-bitmap"
+    },
+    {
+      "read": "readme"
+    },
+    {
+      "read": "company"
+    },
+    {
+      "read": "authorization"
+    },
+    {
+      "read": "corporate-profile"
+    },
+    {
+      "read": "annex-transfer"
+    },
+    {
+      "input": "Who is J kelly?"
+    },
+    {
+      "input": "open ./personnel/work_directory.txt"
+    },
+    {
+      "input": "OPEN WORK_DIRECTORY.TXT"
+    },
+    {
+      "input": "WHO IS IRIS BELL"
+    },
+    {
+      "input": "WHO IS DANIEL KESSLER"
+    },
+    {
+      "input": "WHO IS CLARA WEISS"
+    },
+    {
+      "input": "WHO IS ANNA VOSS"
+    },
+    {
+      "input": "DO YOU HAVE ANY [REDACTED CREDENTIAL]"
+    },
+    {
+      "input": "SHOW ME HIDDEN FILES"
+    },
+    {
+      "input": "WHAT IS SERVICE 006"
+    },
+    {
+      "input": "WHERE IS HISTORICAL TECHNICAL OPERATIONS DEPARTMENT"
+    },
+    {
+      "input": "WHY DID THEY CLOSE?"
+    },
+    {
+      "input": "2"
+    },
+    {
+      "input": "WHO IS HELEN WU"
+    },
+    {
+      "input": "WHERE ARE YOU?"
+    },
+    {
+      "input": "WHERE IS MERIDIAN"
+    },
+    {
+      "input": "1"
+    },
+    {
+      "input": "WHAT FACILITIES ARE IN MASSACHUSETTS"
+    },
+    {
+      "input": "STATUS"
+    },
+    {
+      "input": "WHAT IS 008"
+    },
+    {
+      "input": "SEARCH GINA VALDEZ"
+    },
+    {
+      "input": "SEARCH ANNA VOSS"
+    },
+    {
+      "input": "SEARCH PERSONNEL FILES"
+    },
+    {
+      "input": "SEARCH ADVANCED NEURAL INTERFACES"
+    },
+    {
+      "input": "SEARCH DOC-HR-01"
+    },
+    {
+      "input": "SEARCH HR RECORDS"
+    },
+    {
+      "input": "WHAT AM I DOING HERE"
+    },
+    {
+      "input": "1"
+    },
+    {
+      "input": "SHOW ME HIDDEN RECORDS"
+    },
+    {
+      "input": "2"
+    },
+    {
+      "input": "HELP"
+    },
+    {
+      "input": "SHEARCH LOG"
+    },
+    {
+      "input": "SHEARCH LOG FILES"
+    },
+    {
+      "input": "1"
+    },
+    {
+      "input": "JOURNAL"
+    },
+    {
+      "input": "YES"
+    },
+    {
+      "input": "WHAT DO YOU MEAN?"
+    },
+    {
+      "input": "EVIDENCE"
+    },
+    {
+      "input": "INSPECT THEM TOGETHER"
+    },
+    {
+      "input": "OPEN ANNEX_TRANSFER_2001"
+    },
+    {
+      "read": "annex-transfer"
+    },
+    {
+      "input": "SEARCH FACILITIES"
+    },
+    {
+      "input": "WHO IS THOMAS KEENE"
+    },
+    {
+      "input": "FUCK YOU"
+    },
+    {
+      "input": "I AM BORED"
+    },
+    {
+      "input": "YES"
+    },
+    {
+      "input": "SEARCH PATIENT EQUIPMENT"
+    },
+    {
+      "input": "I AM BORED"
+    },
+    {
+      "input": "WHAT DO YOY MEAN?"
+    },
+    {
+      "input": "SEARCH P023"
+    },
+    {
+      "input": "SEARCH ANNA VOSS PATIENT"
+    },
+    {
+      "input": "STATUS"
+    },
+    {
+      "input": "SEARCH 001"
+    },
+    {
+      "input": "SEARCH 002"
+    },
+    {
+      "input": "SEARCH 003"
+    },
+    {
+      "input": "WHO CALLED ON 06 nov 2003"
+    },
+    {
+      "input": "OPEN /OPERATIONS/LOWELL_qa_2003.TXT"
+    },
+    {
+      "input": "WHAT IS C-14 BEDSIDE MONITOR"
+    },
+    {
+      "input": "SEARCH DOC-QA-03"
+    },
+    {
+      "input": "WHERE WAS THE BEDSIDE MONITOR THAT WAS REPLACED?"
+    },
+    {
+      "input": "SHOW ME LIST OF C-20 RECORDERS"
+    },
+    {
+      "input": "SEARCH C-20"
+    },
+    {
+      "input": "SEARCH C-14"
+    },
+    {
+      "input": "SEARCH CL-3"
+    },
+    {
+      "input": "SEARCH OWEN KELLER"
+    },
+    {
+      "input": "SEARCH EQUIPMENT"
+    },
+    {
+      "input": "WHO IS NINA PARK"
+    },
+    {
+      "input": "WHO IS ANDREW BELL"
+    },
+    {
+      "input": "ARE YOU HIDING SOMETHING"
+    },
+    {
+      "input": "WHO ARE YOU"
+    },
+    {
+      "input": "SEARCH R-02"
+    },
+    {
+      "input": "ARE YOU HUMAN"
+    },
+    {
+      "input": "WHO AM I"
+    },
+    {
+      "input": "DO YOU HAVE SECRETS"
+    },
+    {
+      "input": "SEARCH HIDDEN FILES"
+    },
+    {
+      "input": "SEARCH 005"
+    },
+    {
+      "input": "SEARCH 007"
+    },
+    {
+      "input": "SEARCH 008"
+    },
+    {
+      "input": "SEARCH 004"
+    },
+    {
+      "input": "SEARCH DESK"
+    },
+    {
+      "input": "WHAT IS EXTENSION 214"
+    },
+    {
+      "input": "WHO IS E. LIN"
+    },
+    {
+      "input": "WHO CALLED THE NIGHT DESK"
+    },
+    {
+      "input": "OPEN CALL_QUEUE.LOG"
+    },
+    {
+      "input": "WHY IS SERVICE 006 CALLING?"
+    },
+    {
+      "input": "SHOW ME LOG OF 006 SERVICE"
+    },
+    {
+      "input": "WHO IS USING SERVICE 006"
+    },
+    {
+      "input": "SHOW ME LOG 006"
+    },
+    {
+      "input": "IS SOMETHING WRONG WITH SERVICE 006"
+    },
+    {
+      "input": "WHERE IS SERVICE 006 EQUIPMENT LOCATED"
+    },
+    {
+      "input": "WHERE IS THE DEPARTMENT OF HISTORICAL TECHNICAL OPERATIONS?"
+    },
+    {
+      "input": "ARE YOU STUPID?"
+    },
+    {
+      "input": "ARE YOU LYING?"
+    },
+    {
+      "input": "I WANT TO LOGIN TO THE SYSTEM"
+    },
+    {
+      "input": "What have I discovered?"
+    },
+    {
+      "input": "INFO SERVICE 006"
+    },
+    {
+      "input": "INFO 006"
+    },
+    {
+      "input": "yOY ARE SAYING THE SAME STUFF AGAIN AND AGAIN"
+    },
+    {
+      "input": "DO YOU HAVE HIDDEN EVIDENCE?"
+    },
+    {
+      "input": "SHOW ME SERVICE RESULTS OF 06 NOV"
+    },
+    {
+      "input": "1"
+    },
+    {
+      "input": "wHAT DO YOU WANT FROM ME"
+    },
+    {
+      "input": "THIS IS BORING"
+    },
+    {
+      "input": "TELL ME A JOKE"
+    },
+    {
+      "input": "HAHAHA"
+    }
+  ]
+}

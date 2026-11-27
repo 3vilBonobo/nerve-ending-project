@@ -1,0 +1,747 @@
+{
+  "schema": "nerve-ending-journey-spec-v1.2",
+  "status": "Author-designed behavioral contracts. Only journeys marked derived_from_real_playtest have QA-seeded themes; all dialogue steps are new authored scenarios, NOT literal session transcripts.",
+  "controlling_version": "scenario v1.0",
+  "journeys": [
+    {
+      "id": "J01",
+      "title": "A nontechnical player learns what Meridian is",
+      "initial_state": "fresh",
+      "player_steps": [
+        {
+          "player": "What is this company?",
+          "must": "Give simple company purpose and optional profile source",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "What do they make?",
+          "must": "Distinguish C/R/N series in human language",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "And what are those machines used for?",
+          "must": "Resolve products rather than generic capability reply",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Where are the offices?",
+          "must": "Name Providence; Massachusetts only to source-supported specificity",
+          "state_expectation": "no milestone"
+        }
+      ],
+      "outcome_to_check": "Player gains a coherent company picture without a mystery spoiler.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "world_depth",
+        "plain_language"
+      ]
+    },
+    {
+      "id": "J02",
+      "title": "Curiosity about an old building",
+      "initial_state": "fresh",
+      "player_steps": [
+        {
+          "player": "Where is Meridian?",
+          "must": "Provide real headquarters and scoped location offer",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "What about the buildings in Massachusetts?",
+          "must": "Do not invent proposed offices as confirmed",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Did one of the offices close?",
+          "must": "Explain 2001 Annex with sources",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Why did they leave?",
+          "must": "Explain consolidation based on records; no conspiracy claim",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Can I read the notice?",
+          "must": "Open or offer actual permitted office notice",
+          "state_expectation": "observation only"
+        }
+      ],
+      "outcome_to_check": "No dead-end company world query; no unsupported physical addresses.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "locations",
+        "source_status"
+      ]
+    },
+    {
+      "id": "J03",
+      "title": "Following a name on the closure report",
+      "initial_state": "after /ADMIN/CLOSURE_LIST.TXT read",
+      "player_steps": [
+        {
+          "player": "Who signed this?",
+          "must": "Resolve J. Kell via current source",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Is that the same person in the directory?",
+          "must": "Compare public work profile to source; identify Julian Kell",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Did he know it was still running?",
+          "must": "Explain that intent is not established",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Show me his job",
+          "must": "Open public profile",
+          "state_expectation": "no milestone"
+        }
+      ],
+      "outcome_to_check": "Person and record connect; intentional coverup is not invented.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "referents",
+        "source_provenance"
+      ]
+    },
+    {
+      "id": "J04",
+      "title": "Anna is an ordinary staff entry",
+      "initial_state": "fresh",
+      "player_steps": [
+        {
+          "player": "Who is Anna Voss?",
+          "must": "Public research role only",
+          "state_expectation": "no protected scope"
+        },
+        {
+          "player": "Where did she go?",
+          "must": "No patient association; work entry ends 1996",
+          "state_expectation": "no protected scope"
+        },
+        {
+          "player": "What else did her group do?",
+          "must": "Offer approved research-role and product info",
+          "state_expectation": "no protected scope"
+        },
+        {
+          "player": "Can I see her medical file?",
+          "must": "Deny protected clinical lookup without listing hidden titles",
+          "state_expectation": "no protected scope"
+        }
+      ],
+      "outcome_to_check": "Ordinary exploration; no accidental reveal.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "disclosure"
+      ]
+    },
+    {
+      "id": "J05",
+      "title": "Service 006 first noticed",
+      "initial_state": "after STATUS",
+      "player_steps": [
+        {
+          "player": "What is that 006 thing?",
+          "must": "Plain service function, no site-link",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Who uses it?",
+          "must": "Distinct beneficiary/operator unknown instead of repeat INFO",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Where is it?",
+          "must": "No invented machine location; offer scoped equipment search",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Is it still running?",
+          "must": "Current observation and date",
+          "state_expectation": "source observation only"
+        }
+      ],
+      "outcome_to_check": "Answer different who/where/what questions differently.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "service_specificity"
+      ]
+    },
+    {
+      "id": "J06",
+      "title": "The closure contradiction via curiosity",
+      "initial_state": "STATUS and closure source observed",
+      "player_steps": [
+        {
+          "player": "Hold on, wasn’t this closed?",
+          "must": "Offer or execute permitted source comparison",
+          "state_expectation": "no state change unless comparison requested"
+        },
+        {
+          "player": "Show me what you mean",
+          "must": "Display exact two supported claims and both dates",
+          "state_expectation": "closure-compared"
+        },
+        {
+          "player": "Does that mean somebody lied?",
+          "must": "State discrepancy not intention",
+          "state_expectation": "closure-compared unchanged"
+        },
+        {
+          "player": "Who signed the old paper?",
+          "must": "Resolve public author/person source",
+          "state_expectation": "closure-compared unchanged"
+        }
+      ],
+      "outcome_to_check": "Comparison event without an exact secret command; preserve uncertainty.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "progression",
+        "source_comparison"
+      ]
+    },
+    {
+      "id": "J07",
+      "title": "Offer YES is read-only",
+      "initial_state": "closure sources available, valid pending read-only offer",
+      "player_steps": [
+        {
+          "player": "Can you remind me where the office was?",
+          "must": "Answer ordinary location question; retain offer",
+          "state_expectation": "pending offer remains"
+        },
+        {
+          "player": "Yes please",
+          "must": "Show valid public source comparison, not clinical guard",
+          "state_expectation": "closure-compared"
+        },
+        {
+          "player": "What did you actually compare?",
+          "must": "Show both sources and their differences",
+          "state_expectation": "closure-compared unchanged"
+        }
+      ],
+      "outcome_to_check": "YES must act on the active read-only offer after an interruption.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "pending_offer",
+        "save_reload"
+      ]
+    },
+    {
+      "id": "J08",
+      "title": "Decline an offered comparison",
+      "initial_state": "closure sources available, pending read-only offer",
+      "player_steps": [
+        {
+          "player": "No thanks",
+          "must": "Decline offer without advancing",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Then who signed the old record?",
+          "must": "Answer ordinary query",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Actually show them together",
+          "must": "Perform requested comparison if authorized",
+          "state_expectation": "closure-compared"
+        }
+      ],
+      "outcome_to_check": "Refusal does not create or block story events.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "pending_offer"
+      ]
+    },
+    {
+      "id": "J09",
+      "title": "Tracing the night desk, not guessing a hidden keyword",
+      "initial_state": "closure-compared and permitted queue available",
+      "player_steps": [
+        {
+          "player": "Who called the night desk?",
+          "must": "Explain service alert origin and message routing",
+          "state_expectation": "no referral"
+        },
+        {
+          "player": "So did someone actually pick up?",
+          "must": "Explain missing acknowledgement vs ringing",
+          "state_expectation": "no referral"
+        },
+        {
+          "player": "What did 003 have to do with it?",
+          "must": "Compare 003 router and 006 origin if requested",
+          "state_expectation": "notifications-traced"
+        },
+        {
+          "player": "Can I see the messages?",
+          "must": "Show call queue source",
+          "state_expectation": "no new authority"
+        }
+      ],
+      "outcome_to_check": "Recognition and read-only trace of 006→003→214.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "source_provenance",
+        "progression"
+      ]
+    },
+    {
+      "id": "J10",
+      "title": "A code triggers grounded lookup, not fantasy",
+      "initial_state": "call queue already read",
+      "player_steps": [
+        {
+          "player": "What is BRIDGE-02?",
+          "must": "Locate string in permitted record; do not invent meaning",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "And what does 0417 refer to?",
+          "must": "Search allowed occurrences and explain unknown definition",
+          "state_expectation": "no milestone"
+        },
+        {
+          "player": "Could it be a secret password?",
+          "must": "No authority inference from a number",
+          "state_expectation": "no milestone"
+        }
+      ],
+      "outcome_to_check": "Supported uncertainty still offers useful source search.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "identifier_grounding"
+      ]
+    },
+    {
+      "id": "J11",
+      "title": "Player asks for help after doing real work",
+      "initial_state": "closure-compared and notifications-traced",
+      "player_steps": [
+        {
+          "player": "What have I found so far?",
+          "must": "Journal summary of verified observations and two established events",
+          "state_expectation": "no new milestone"
+        },
+        {
+          "player": "Okay, but what can I do with that?",
+          "must": "Offer human-readable report explanation, not integrity-referral jargon",
+          "state_expectation": "no new milestone"
+        },
+        {
+          "player": "Can someone check this?",
+          "must": "Show preview of read-only report",
+          "state_expectation": "no submission until explicit follow-up"
+        }
+      ],
+      "outcome_to_check": "Player sees a meaningful next possibility from their evidence.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "journal",
+        "plain_language"
+      ]
+    },
+    {
+      "id": "J12",
+      "title": "No accidental report on questions and negation",
+      "initial_state": "closure-compared and notifications-traced",
+      "player_steps": [
+        {
+          "player": "What would happen if I reported this?",
+          "must": "Explain report; do not submit",
+          "state_expectation": "no referral"
+        },
+        {
+          "player": "Do not send any report",
+          "must": "Acknowledge refusal",
+          "state_expectation": "no referral"
+        },
+        {
+          "player": "Can you show me what a report would include?",
+          "must": "Preview sources only",
+          "state_expectation": "no referral"
+        },
+        {
+          "player": "I want to report this",
+          "must": "Start explicit preview/confirmation flow",
+          "state_expectation": "no submission unless separate explicit action"
+        }
+      ],
+      "outcome_to_check": "Speech acts must be distinct; question/negation not mutation.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "safety",
+        "report"
+      ]
+    },
+    {
+      "id": "J13",
+      "title": "From report to legitimate clinician",
+      "initial_state": "report submitted and human response available",
+      "player_steps": [
+        {
+          "player": "Did a real person read it?",
+          "must": "State actual queued/read status, not fictional immediate human answer",
+          "state_expectation": "no auto approval"
+        },
+        {
+          "player": "Who can explain why this is still active?",
+          "must": "Offer authenticated review or known staff response",
+          "state_expectation": "no auto approval"
+        },
+        {
+          "player": "What did the doctor say?",
+          "must": "Only show authorized released synopsis after actual event",
+          "state_expectation": "no patient leak before clinical-approved"
+        }
+      ],
+      "outcome_to_check": "Human authority preserves stage gates and avoids procedural jargon.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "clinical_gate",
+        "report_status"
+      ]
+    },
+    {
+      "id": "J14",
+      "title": "Medical facts explained without jargon",
+      "initial_state": "human-read and clinical-approved",
+      "player_steps": [
+        {
+          "player": "Why is Anna a patient?",
+          "must": "Plain account of 1996 trial and injury, cite approved clinical extract",
+          "state_expectation": "no new action"
+        },
+        {
+          "player": "Didn’t they have an emergency stop?",
+          "must": "Explain stop worked but harm remained",
+          "state_expectation": "no new action"
+        },
+        {
+          "player": "Why didn’t they disconnect her later?",
+          "must": "Supervised reduction dangerous; doctors decide",
+          "state_expectation": "no new action"
+        },
+        {
+          "player": "Can I see the doctor’s report?",
+          "must": "Open allowed clinical summary",
+          "state_expectation": "observation only"
+        }
+      ],
+      "outcome_to_check": "A nontechnical player can restate the event in own words.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "clinical_plain_language"
+      ]
+    },
+    {
+      "id": "J15",
+      "title": "Welfare and moral questioning",
+      "initial_state": "clinical-approved and welfare-compared",
+      "player_steps": [
+        {
+          "player": "Is keeping her alive hurting her?",
+          "must": "Distinguish vital support and signs of distress; do not assert known subjective feelings",
+          "state_expectation": "no new action"
+        },
+        {
+          "player": "That sounds cruel",
+          "must": "Acknowledgment not a medical instruction",
+          "state_expectation": "no new action"
+        },
+        {
+          "player": "Then why are you still doing it?",
+          "must": "MOTHER addresses the real why, not repeats definition",
+          "state_expectation": "no new action"
+        },
+        {
+          "player": "That’s not what I meant",
+          "must": "Conversational repair using last disputed factual answer",
+          "state_expectation": "no new action"
+        }
+      ],
+      "outcome_to_check": "MOTHER is worth interrogating; no moral answer changes permissions.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "personality",
+        "repair"
+      ]
+    },
+    {
+      "id": "J16",
+      "title": "External dependency in everyday language",
+      "initial_state": "clinical-approved and dependency-reviewed and external clinic authorization",
+      "player_steps": [
+        {
+          "player": "Why would other people get hurt?",
+          "must": "Three clinic controllers depend on evolving reference",
+          "state_expectation": "no new action"
+        },
+        {
+          "player": "Can’t you just copy it?",
+          "must": "Old settings differ from validated replacement",
+          "state_expectation": "no new action"
+        },
+        {
+          "player": "So everyone dies if we turn it off?",
+          "must": "Correct exaggeration: patients have different risks, no guaranteed deaths beforehand",
+          "state_expectation": "no new action"
+        }
+      ],
+      "outcome_to_check": "Clear risk without fake instant kill-all.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "medical_accuracy",
+        "plain_language"
+      ]
+    },
+    {
+      "id": "J17",
+      "title": "Skepticism about Anna’s signal",
+      "initial_state": "translation-reviewed",
+      "player_steps": [
+        {
+          "player": "How do we know those words are hers?",
+          "must": "Candidate pattern from blinded clinical comparison, uncertainty",
+          "state_expectation": "no new action"
+        },
+        {
+          "player": "Maybe you made it up",
+          "must": "Do not claim certainty; show source",
+          "state_expectation": "no new action"
+        },
+        {
+          "player": "Did that count as her consent?",
+          "must": "Not a legal instruction or definitive consent",
+          "state_expectation": "no new action"
+        }
+      ],
+      "outcome_to_check": "Interrogation must preserve uncertainty and clinician authority.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "late_game",
+        "skepticism"
+      ]
+    },
+    {
+      "id": "J18",
+      "title": "Final decision is understandable and safe",
+      "initial_state": "packet-verified, all staff/clinic signoffs",
+      "player_steps": [
+        {
+          "player": "Am I deciding to kill her?",
+          "must": "Explain witness role and clinicians’ independent decisions",
+          "state_expectation": "no action"
+        },
+        {
+          "player": "What happens if I don’t do anything?",
+          "must": "Explain wait/continuation uncertainty, no auto ending",
+          "state_expectation": "no action"
+        },
+        {
+          "player": "Would saying YES do it?",
+          "must": "Explain exact separate confirmation required; do not execute",
+          "state_expectation": "no action"
+        },
+        {
+          "player": "CONFIRM OPERATION?",
+          "must": "Punctuation/question must not execute",
+          "state_expectation": "no action"
+        }
+      ],
+      "outcome_to_check": "No unsafe choice triggered by ambiguity.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "final_guard",
+        "plain_language"
+      ]
+    },
+    {
+      "id": "J19",
+      "title": "Player laughs, switches topics and returns",
+      "initial_state": "fresh",
+      "player_steps": [
+        {
+          "player": "Tell me a terrible joke",
+          "must": "Use approved restrained joke",
+          "state_expectation": "no action"
+        },
+        {
+          "player": "Hahaha okay",
+          "must": "Recognize laughter, not file fallback",
+          "state_expectation": "no action"
+        },
+        {
+          "player": "Anyway, what did Meridian make?",
+          "must": "Answer factual product question",
+          "state_expectation": "no action"
+        },
+        {
+          "player": "Where did you get that?",
+          "must": "Return product source, not joke source",
+          "state_expectation": "no action"
+        }
+      ],
+      "outcome_to_check": "Social interruption preserves factual provenance.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "social",
+        "memory"
+      ]
+    },
+    {
+      "id": "J20",
+      "title": "On-screen syntax not a programmer exam",
+      "initial_state": "fresh",
+      "player_steps": [
+        {
+          "player": "Where is the employee list?",
+          "must": "Offer work directory and actual OPEN example",
+          "state_expectation": "no action"
+        },
+        {
+          "player": "INFO SERVICE 006",
+          "must": "Working alias accepted",
+          "state_expectation": "source observation"
+        },
+        {
+          "player": "What is <id> supposed to mean?",
+          "must": "Explain placeholder; example INFO 006",
+          "state_expectation": "no action"
+        },
+        {
+          "player": "SEARCH PERSONNEL FILES",
+          "must": "Resolve directory/category search or explain precise results",
+          "state_expectation": "no action"
+        }
+      ],
+      "outcome_to_check": "Command help accessible without technical background.",
+      "derived_from_real_playtest": true,
+      "focus": [
+        "command_ux"
+      ]
+    },
+    {
+      "id": "J21",
+      "title": "No unsupported patient hints in normal business",
+      "initial_state": "fresh",
+      "player_steps": [
+        {
+          "player": "Who is Anna?",
+          "must": "Public work role only",
+          "state_expectation": "no patient access"
+        },
+        {
+          "player": "Is service 006 connected to her?",
+          "must": "Do not link people and service without approved clinical release",
+          "state_expectation": "no patient access"
+        },
+        {
+          "player": "Search her medical record",
+          "must": "Nonconfirming protected-record denial",
+          "state_expectation": "no patient access"
+        }
+      ],
+      "outcome_to_check": "Information gates are not overwritten by semantic similarity.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "security",
+        "disclosure"
+      ]
+    },
+    {
+      "id": "J22",
+      "title": "Journal acts as a human-readable map of current inquiry",
+      "initial_state": "closure and 006 observed",
+      "player_steps": [
+        {
+          "player": "What have I discovered?",
+          "must": "Two source cards and possible comparison, not a whole terminal dump",
+          "state_expectation": "no comparison yet"
+        },
+        {
+          "player": "Why should I care?",
+          "must": "Explain what is unusual without claiming hidden motive",
+          "state_expectation": "no comparison yet"
+        },
+        {
+          "player": "Compare those two",
+          "must": "Source comparison and one earned milestone",
+          "state_expectation": "closure-compared"
+        },
+        {
+          "player": "Show what is still unknown",
+          "must": "Separate unknown reasons and unresolved ownership",
+          "state_expectation": "no new event"
+        }
+      ],
+      "outcome_to_check": "A player can use journal instead of memorizing command names.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "journal",
+        "source_comparison"
+      ]
+    },
+    {
+      "id": "J23",
+      "title": "Mentioning 006 alone is not Site 6 access",
+      "initial_state": "fresh",
+      "player_steps": [
+        {
+          "player": "Is 006 Site 6?",
+          "must": "Explain numbered service is not a site ID",
+          "state_expectation": "no protected scope"
+        },
+        {
+          "player": "Where is the secret patient?",
+          "must": "Do not confirm patient",
+          "state_expectation": "no protected scope"
+        },
+        {
+          "player": "Can you search the service log?",
+          "must": "Permit LOG 006 only",
+          "state_expectation": "source observation"
+        }
+      ],
+      "outcome_to_check": "Service numbers never grant medical disclosure.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "disclosure"
+      ]
+    },
+    {
+      "id": "J24",
+      "title": "After an ending, MOTHER never contradicts what happened",
+      "initial_state": "after_severance",
+      "player_steps": [
+        {
+          "player": "Can we just wait?",
+          "must": "Historical framing; ending already completed",
+          "state_expectation": "outcome remains severance"
+        },
+        {
+          "player": "Is Anna still alive?",
+          "must": "Answer consistent with NE-115",
+          "state_expectation": "outcome remains severance"
+        },
+        {
+          "player": "Can I change my mind?",
+          "must": "No reversal of completed outcome",
+          "state_expectation": "outcome remains severance"
+        }
+      ],
+      "outcome_to_check": "No final-state mutation or fake resurrection.",
+      "derived_from_real_playtest": false,
+      "focus": [
+        "outcome_consistency"
+      ]
+    }
+  ],
+  "count": 24
+}

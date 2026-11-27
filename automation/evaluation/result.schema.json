@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["status", "summary", "findings"],
+  "properties": {
+    "status": { "type": "string", "enum": ["ok", "failed"] },
+    "summary": { "type": "string" },
+    "findings": { "type": "array", "items": { "type": "string" } }
+  }
+}

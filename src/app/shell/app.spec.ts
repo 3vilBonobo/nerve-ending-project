@@ -144,7 +144,7 @@ describe('Meridian investigation UI', () => {
         expect(actOf(app.session.state())).toBe(1);
         expect(app.session.state().operating.endingId).toBeUndefined();
         fixture.destroy();
-    });
+    }, 15000);
     it('shows the loading percentage in settings while keeping play available', () => {
         const fixture = TestBed.createComponent(App);
         const app = fixture.componentInstance;

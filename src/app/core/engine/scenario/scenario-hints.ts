@@ -14,14 +14,14 @@ export function scenarioHint(s: ScenarioState): string[] {
             "TRACE NOTIFICATIONS compares the available origin and delivery records.",
         ];
     if (!hasCaseEvent(s, "audit-accepted"))
-        return ["REPORT DISCREPANCY submits a read-only integrity referral."];
+        return ["Ask to report the unresolved handover. You can examine the packet before separately saying SEND REPORT."];
     if (!hasCaseEvent(s, "clinical-approved"))
         return [
-            "CHECK REPORT / REQUEST CLINICAL REVIEW checks for authenticated human review.",
+            "CHECK REPORT shows the receipt. Ask the responsible reviewer to examine your retained sources to proceed.",
         ];
     if (!hasCaseEvent(s, "dependency-reviewed"))
         return [
-            "REVIEW ADAPTIVE REFERENCE / REVIEW FALLBACKS requests the authorized technical and clinic review.",
+            "TEST THE CASE FOR REPLACEMENT examines the stored copy; TEST THE CASE FOR CONTINUING compares survival and distress. Each assembles the authorized technical/clinic review. REVIEW FALLBACKS remains available.",
         ];
     if (!hasCaseEvent(s, "welfare-compared"))
         return [
@@ -29,13 +29,15 @@ export function scenarioHint(s: ScenarioState): string[] {
         ];
     if (!hasCaseEvent(s, "controls-observed"))
         return [
-            "RUN BLIND CONTROLS / VIEW RAW COMPARISON requests read-only observations. No answer to MOTHER is required.",
+            "TEST THE INSTABILITY EXPLANATION / VIEW RAW COMPARISON requests blinded read-only observations. RUN BLIND CONTROLS also works. No answer to MOTHER is required.",
         ];
     if (!hasCaseEvent(s, "translation-reviewed"))
         return ["REQUEST INDEPENDENT REVIEW obtains the medical interpretation."];
     if (!hasCaseEvent(s, "packet-verified"))
         return [
-            "SHOW SIGNATURES requests the medical/technical readiness review; REVIEW RISKS compares the witness packet.",
+            hasCaseEvent(s, 'onsite-staff-acknowledged') && ['marsh-signed', 'navarro-signed', 'patel-verified'].every(e => s.events.includes(e as 'marsh-signed'))
+                ? "The acknowledgements are ready. REVIEW RISKS compares their forecasts with your retained source evidence."
+                : "SHOW SIGNATURES displays existing receipts. REQUEST READINESS REVIEW obtains outstanding acknowledgements; REVIEW RISKS compares the witness packet.",
         ];
     return [
         "MAINTAIN SUPPORT / SUBMIT SEPARATION WITNESS opens a full risk preview. Separately type CONFIRM OPERATION or CANCEL. DEFER DECISION leaves the review open.",

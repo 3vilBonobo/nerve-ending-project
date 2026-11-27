@@ -1,0 +1,71 @@
+{
+  "checkpoint": "00",
+  "scope": "Baseline and minimal automation only; no gameplay repairs",
+  "gates": [
+    {
+      "id": "inventory",
+      "expected": "Repository/source authority and user changes inventoried",
+      "result": "PASS",
+      "evidence": "reports/repository-inventory.json; reports/canon-inventory.json; checkpoints/00-baseline.json"
+    },
+    {
+      "id": "application",
+      "expected": "Current application builds and local preview runs",
+      "result": "PASS",
+      "evidence": "849.72 kB production build; local preview process started on 42761"
+    },
+    {
+      "id": "browser-baseline",
+      "expected": "Representative inputs and rendered replies captured in an actual browser",
+      "result": "PASS",
+      "evidence": "playthroughs/baseline-browser.md: six real browser turns at owner-provided localhost:4200; assisted, optional model off"
+    },
+    {
+      "id": "engine-baseline",
+      "expected": "Representative exact inputs/replies and known routes replayed without injected state",
+      "result": "PASS",
+      "evidence": "playthroughs/baseline-engine.json: 84 turns, four scenarios, both authored outcomes"
+    },
+    {
+      "id": "diagnosis",
+      "expected": "Prioritized reproducible failures separated by category",
+      "result": "PASS",
+      "evidence": "reports/failures.json; reports/assessment.md"
+    },
+    {
+      "id": "automated-validation",
+      "expected": "Current regression results captured without weakening checks",
+      "result": "PASS",
+      "evidence": "748/748 tests; game/scenario --check; structure check"
+    },
+    {
+      "id": "cli-probe",
+      "expected": "Authenticated configured model produces independently schema-validated output; state persists and runner stops",
+      "result": "BLOCKED",
+      "evidence": "One launch, exit 1; failed in-process app-server client initialization: Access is denied (os error 5)"
+    },
+    {
+      "id": "termination",
+      "expected": "Resume cannot advance past checkpoint or restart stopped execution",
+      "result": "PASS",
+      "evidence": "Actual game:resume printed STOP with launch count unchanged; direct checkpoint=01 rejected; 5 safety tests pass"
+    }
+  ],
+  "futureEngineeringTargets": {
+    "mandatoryCluesUnreachable": 0,
+    "unintendedCanonContradictions": 0,
+    "irreversibleDeadEnds": 0,
+    "prematureProtectedDisclosures": 0,
+    "uncaughtErrorsInTestedGameplay": 0,
+    "completeBrowserRoutesRequiredByCheckpoint02": 1,
+    "runtimeLLMDependency": false,
+    "note": "Targets are not claimed accomplished. Measure against explicit scenarios; preserve expected outcomes. Qualitative AI assessments are diagnostic only."
+  },
+  "nextStageAcceptance": {
+    "01": "Authorized timeline/truth/claims/evidence graph with deterministic reference/dependency/reachability validation; preserve authoritative source status.",
+    "02": "One complete actual-browser investigation with meaningful evidence confrontation and ending, plus regression checks; no file-only delivery.",
+    "03": "At most three measured repair/replay cycles, stop after two without improvement.",
+    "04": "Documented varied-player scenarios, protected-disclosure guards and recoverable mistakes.",
+    "05": "Stable human-playtesting candidate, reset/start instructions, non-spoiling questionnaire and honest limitations."
+  }
+}

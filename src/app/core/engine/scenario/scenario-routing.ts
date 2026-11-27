@@ -23,6 +23,12 @@ export function scenarioFamily(input: string): string | undefined {
         return undefined;
     if (/difference.*shutdown report.*current status/.test(t))
         return undefined;
+    if (/^(?:please )?(?:send|submit) (?:the |this )?report$/.test(t) || /^yes send (?:the )?report$/.test(t))
+        return "send-report";
+    if (/^(?:request|ask for|obtain|update) (?:the )?(?:readiness|signoff) review$/.test(t))
+        return "signatures";
+    if (/^(?:request|ask for|contact) (?:the )?(?:responsible|assigned|support) reviewer(?: to (?:check|review|examine) (?:the )?(?:sources|evidence|report))?$/.test(t))
+        return "clinical";
     if (/kell.*fals|report.*(?:lie|fraud)/.test(t))
         return "compare";
     if (/^(maintain support|submit separation witness|confirm operation|cancel|defer decision|resume review)$/.test(t))
@@ -31,7 +37,7 @@ export function scenarioFamily(input: string): string | undefined {
         /\b(closure|services|2001|004|stop events|live status|006|report|kell)\b/.test(t) &&
         !/survival|distress|raw|fallbac|witness|003/.test(t))
         return "compare";
-    if (/trace notifications|audit owner|message origin|notification origin|where.*(?:alerts|notification).*from|compare 003|003.*006|006.*003|ext 214|extension 214|night desk|call.*(?:person|reach|answer)|no answer/.test(t))
+    if (/trace notifications|compare.*(?:notification|delivery|destination).*(?:sources|records)|audit owner|message origin|notification origin|where.*(?:alerts|notification).*from|compare 003|003.*006|006.*003|ext 214|extension 214|night desk|call.*(?:person|reach|answer)|no answer/.test(t))
         return "trace";
     if (/report discrepancy|request safety|safety audit|report.*(?:problem|discrepancy|mismatch)|who owns.*service|is this safe/.test(t))
         return "report";
@@ -63,8 +69,12 @@ export function scenarioFamily(input: string): string | undefined {
         return "sign-navarro";
     if (/verify.*patel|patel.*verify|physical interlock/.test(t))
         return "sign-patel";
-    if (/show signatures|who signed|who authorized|signoffs|final review|medical.*readiness/.test(t))
+    if (/who signed|who authorized|show signatures|signoffs/.test(t))
+        return "signature-status";
+    if (/final review|medical.*readiness/.test(t))
         return "signatures";
+    if (/what.*(?:other people|others).*lose|who is harmed|will mara die|how many patients|who.*patients|\bmara\b|\btomas\b|\bnadia\b/.test(t))
+        return "risk-facts";
     if (/review risks|who is harmed|what.*(?:other people|others).*lose|patient.*(?:risk|forecast)|will mara die|how many patients|who.*patients|mara|tomas|nadia|witness packet|compare.*packet/.test(t))
         return "risks";
     if (/why me|why.*(?:letting me decide|my responsibility|ask me)|attestation|witness.*(?:do|mean)|choose for me|another (?:auditor|witness)|not my decision/.test(t))
